@@ -124,7 +124,7 @@ Cada tarea está dimensionada para **máximo 30 minutos**. Las tareas aparecen e
 
 - [x] **T-026 — Prohibir fuentes y scraping adicionales**
   - **RF:** RF-01, RF-03, RF-12
-  - **Hecho cuando:** test instrumentado confirma que no se piden URLs individuales, periódicos, Google Trends, Wikidata, APIs, `body`, `newspaper`, `author`, `url`, `image`, `date`, `hash`, `scraped_at`, recursos relacionados ni otras fuentes; solo se accede a la fuente única.
+  - **Hecho cuando:** test instrumentado confirma que no se piden URLs individuales, periódicos, Google Trends, Wikidata, APIs, `body`, `newspaper`, `author`, `url`, `image`, `date`, `hash`, recursos relacionados ni otras fuentes; solo se accede a la fuente única. `scraped_at` se lee del JSON recibido para filtrar noticias; no implica acceso adicional.
 
 - [x] **T-027 — Validar lista raíz y noticias**
   - **RF:** RF-01, RF-02, RF-11
@@ -140,7 +140,7 @@ Cada tarea está dimensionada para **máximo 30 minutos**. Las tareas aparecen e
 
 - [x] **T-030 — Extraer solo campos permitidos**
   - **RF:** RF-03, RF-12
-  - **Hecho cuando:** test con `body`, `newspaper`, `author`, `url`, `image`, `date`, `hash`, `scraped_at`, `tags`, `title`, `subtitle`, `subtitle`, `body`, `subtitle`, `title`, `id`, `url`, `schema`, `extra`, `body`, `title`, `subtitle`, `tags`, etc. confirma que `tags` solo construye catálogo; `title` y `subtitle` solo aportan conteos; nada más influye; no se crean tags desde contenido no listado.
+  - **Hecho cuando:** test con `body`, `newspaper`, `author`, `url`, `image`, `date`, `hash`, `scraped_at`, `tags`, `title`, `subtitle`, `subtitle`, `body`, `subtitle`, `title`, `id`, `url`, `schema`, `extra`, `body`, `title`, `subtitle`, `tags`, etc. confirma que `scraped_at` solo filtra por ventana; `tags` solo construye catálogo; `title` y `subtitle` solo aportan conteos; nada más influye; no se crean tags desde contenido no listado.
 
 ---
 
@@ -148,7 +148,7 @@ Cada tarea está dimensionada para **máximo 30 minutos**. Las tareas aparecen e
 
 - [x] **T-031 — Construir registro de observados**
   - **RF:** RF-04, RF-06
-  - **Hecho cuando:** todos los `tags` válidos de todas las noticias se incluyen; resueltos por clave canónica; deduplicados; con `title=0`, `subtitle=0`, `total=0`; `Rusia`, `RUSIA`, `Rusia`, `Rusia `, `Rusia\t`, `Rusia\n`, `Rusia\u00a0`, `Rusia  `, `Rusia`, `Rúsia`, `Rusia-Ucrania`, `Rusia-Ucrania`, etc. solo duplican si la normalización los equipara; `Rusia`, `Rusia-`, `Rusia -`, `Rusia -Ucrania`, `Rusia- Ucrania`, `Rusia -Ucrania`, `Rusia-Ucrania`, `Rusia - Ucrania`, `RusiaX`, `Rusia2`, `Rusiaé`, `Rusiañ`, `Rusia.`, `Rusia,`, `Rusia;`, `Rusia:`, `Rusia?`, `Rusia!`, `Rusia(`, `Rusia)`, `Rusia[`, `Rusia]`, `Rusia{`, `Rusia}`, `Rusia'`, `Rusia"`, `Rusia_`, etc. no se fusionan indebidamente.
+  - **Hecho cuando:** todos los `tags` válidos de todas las noticias incluidas se incluyen; resueltos por clave canónica; deduplicados; con `title=0`, `subtitle=0`, `total=0`; `Rusia`, `RUSIA`, `Rusia`, `Rusia `, `Rusia\t`, `Rusia\n`, `Rusia\u00a0`, `Rusia  `, `Rusia`, `Rúsia`, `Rusia-Ucrania`, `Rusia-Ucrania`, etc. solo duplican si la normalización los equipara; `Rusia`, `Rusia-`, `Rusia -`, `Rusia -Ucrania`, `Rusia- Ucrania`, `Rusia -Ucrania`, `Rusia-Ucrania`, `Rusia - Ucrania`, `RusiaX`, `Rusia2`, `Rusiaé`, `Rusiañ`, `Rusia.`, `Rusia,`, `Rusia;`, `Rusia:`, `Rusia?`, `Rusia!`, `Rusia(`, `Rusia)`, `Rusia[`, `Rusia]`, `Rusia{`, `Rusia}`, `Rusia'`, `Rusia"`, `Rusia_`, etc. no se fusionan indebidamente.
 
 - [x] **T-032 — Preservar primera forma observada limpia**
   - **RF:** RF-04, RF-06, RF-10
@@ -204,11 +204,11 @@ Cada tarea está dimensionada para **máximo 30 minutos**. Las tareas aparecen e
 
 - [x] **T-044 — Exportar informe `unreviewed`**
   - **RF:** RF-10, RF-12
-  - **Hecho cuando:** CSV UTF-8 con BOM; cabecera `observed_tag,normalized_tag,status`; una fila por `normalized_tag` no cubierto; `status=unreviewed`; `observed_tag` primera forma limpia; `normalized_tag` clave técnica; no `title()`; no inventa alias/fusión; orden; salida vacía con cabecera; si todo está cubierto o no hay tags, no hay filas; no se usan `body`, `newspaper`, `author`, `url`, `image`, `date`, `hash`, `scraped_at`, extras.
+  - **Hecho cuando:** CSV UTF-8 con BOM; cabecera `observed_tag,normalized_tag,status`; una fila por `normalized_tag` no cubierto; `status=unreviewed`; `observed_tag` primera forma limpia; `normalized_tag` clave técnica; no `title()`; no inventa alias/fusión; orden; salida vacía con cabecera; si todo está cubierto o no hay tags, no hay filas; no se usan `body`, `newspaper`, `author`, `url`, `image`, `date`, `hash`, extras; `scraped_at` solo decide noticias incluidas y no aparece en la salida.
 
 - [x] **T-045 — Crear resultado vacío completo**
   - **RF:** RF-01, RF-06, RF-08, RF-09, RF-10, RF-12
-  - **Hecho cuando:** lista raíz `[]`, o noticias válidas sin tags, genera JSON `{}`, CSV dictionary con cabecera sin filas, review con cabecera sin filas; resultado válido vacío sustituye outputs anteriores tras ejecución correcta; no se conserva output antiguo.
+  - **Hecho cuando:** lista raíz `[]`, ninguna noticia dentro de las últimas 24 horas, o noticias incluidas sin tags, genera JSON `{}`, CSV dictionary con cabecera sin filas, review con cabecera sin filas; resultado válido vacío sustituye outputs anteriores tras ejecución correcta; no se conserva output antiguo.
 
 - [x] **T-046 — Publicar las tres salidas de forma atómica**
   - **RF:** RF-11, RF-12
@@ -224,7 +224,7 @@ Cada tarea está dimensionada para **máximo 30 minutos**. Las tareas aparecen e
 
 - [x] **T-049 — Probar errores claros en español**
   - **RF:** RF-01, RF-02, RF-05, RF-11, RF-12
-  - **Hecho cuando:** mensajes/logs públicos son español; incluyen problema, contexto, entrada/clave/fichero/campo/índice relevante; conflictos alias identifican alias/forma + claves canónicas; no se ocultan errores; no se capturan errores genéricos sin contexto; no se abortan por `tags`,`title`,`subtitle`,`body`,`newspaper`,`author`,`url`,`image`,`date`,`hash`,`scraped_at`, extras permisivos.
+  - **Hecho cuando:** mensajes/logs públicos son español; incluyen problema, contexto, entrada/clave/fichero/campo/índice relevante; conflictos alias identifican alias/forma + claves canónicas; no se ocultan errores; no se capturan errores genéricos sin contexto; no se abortan por `tags`,`title`,`subtitle`,`body`,`newspaper`,`author`,`url`,`image`,`date`,`hash`, extras permisivos; `scraped_at` inválido excluye por ventana sin error.
 
 ---
 

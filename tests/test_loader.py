@@ -1,3 +1,4 @@
+from datetime import datetime, timedelta, timezone
 from typing import Any
 
 import pytest
@@ -5,6 +6,7 @@ import pytest
 from news_tags.loader import (
     FUENTE_URL,
     NoticiaValidada,
+    filtrar_noticias_24h,
     validar_noticias,
 )
 
@@ -145,5 +147,99 @@ def test_titulo_y_subtitulo_conservan_espacios_para_matching_pero_no_validan() -
 def test_fuente_unica_url() -> None:
     assert FUENTE_URL == (
         "https://raw.githubusercontent.com/Alfesito/ES-News-Topics/refs/heads/main/"
-        "news_json/noticias_72h.json"
+        "data/noticias_72h.json"
     )
+
+
+def test_filtrar_noticias_24h_solo_conserva_noticias_recientes() -> None:
+    ahora = datetime(2026, 12, 8, 12, 0, tzinfo=timezone.utc)
+
+    def noticia(scraped_at: object, tag: str) -> dict[str, object]:
+        return {
+            "scraped_at": scraped_at,
+            "tags": [tag],
+            "title": tag,
+            "subtitle": tag,
+        }
+
+    reciente = noticia((ahora - timedelta(hours=1)).isoformat(), "Rusia")
+    reciente_ahora = noticia(ahora.isoformat(), "Actual")
+    reciente_z = noticia((ahora - timedelta(minutes=30)).isoformat().replace("+00:00", "Z"), "IA")
+    reciente_con_zona = noticia((ahora - timedelta(hours=1)).astimezone(timezone(timedelta(hours=1))).isoformat(), "España")
+    antigua = noticia((ahora - timedelta(hours=24, microseconds=1)).isoformat(), "Europa")
+    exactamente_24h = noticia((ahora - timedelta(hours=24)).isoformat(), "Ucrania")
+    futura = noticia((ahora + timedelta(microseconds=1)).isoformat(), "Francia")
+    invalidas = [
+        noticia(None, "nula"),
+        noticia("", "vacia"),
+        noticia("no-es-fecha", "texto"),
+        noticia(123, "numero"),
+        noticia(True, "booleano"),
+        noticia({}, "objeto"),
+        noticia([], "lista"),
+    ]
+    sin_scraped_at = {"tags": ["Ausente"], "title": "Ausente", "subtitle": ""}
+    fecha_reciente_pero_scraped_at_antiguo = {
+        **antigua,
+        "date": (ahora - timedelta(minutes=1)).isoformat(),
+    }
+
+    resultado = filtrar_noticias_24h(
+        [
+            reciente,
+            reciente_ahora,
+            reciente_z,
+            reciente_con_zona,
+            antigua,
+            exactamente_24h,
+            futura,
+            *invalidas,
+            sin_scraped_at,
+            fecha_reciente_pero_scraped_at_antiguo,
+        ],
+        ahora=ahora,
+    )
+
+    assert resultado == [reciente, reciente_ahora, reciente_z, reciente_con_zona]
+
+
+def test_filtrar_noticias_24h_noticias_excluidas_no_requieren_otros_campos_validos() -> None:
+    ahora = datetime(2026, 12, 8, 12, tzinfo=timezone.utc)
+    antigua_malformada = {
+        "scraped_at": (ahora - timedelta(days=3)).isoformat(),
+        "tags": {"malformado": True},
+        "title": {"malformado": True},
+        "subtitle": 12,
+        "body": None,
+    }
+
+    assert filtrar_noticias_24h([antigua_malformada], ahora=ahora) == []
+
+
+def test_filtrar_noticias_24h_rechaza_raiz_no_lista_y_entradas_no_objeto() -> None:
+    ahora = datetime(2026, 12, 8, 12, tzinfo=timezone.utc)
+
+    for raiz in [None, {}, "", "[]", 1, True]:
+        with pytest.raises(ValueError, match="raíz|lista"):
+            filtrar_noticias_24h(raiz, ahora=ahora)
+
+    for entrada in [None, "", "Rusia", 1, 1.5, True, [], ["Rusia"]]:
+        with pytest.raises(ValueError, match="noticia|objeto|entrada"):
+            filtrar_noticias_24h([entrada], ahora=ahora)
+
+
+def test_filtrar_noticias_24h_marca_sin_zona_se_interpreta_como_utc() -> None:
+    ahora = datetime(2026, 12, 8, 12, tzinfo=timezone.utc)
+    noticia = {
+        "scraped_at": (ahora - timedelta(hours=1)).replace(tzinfo=None).isoformat(),
+        "tags": ["Rusia"],
+    }
+
+    assert filtrar_noticias_24h([noticia], ahora=ahora) == [noticia]
+
+
+def test_filtrar_noticias_24h_hora_referencia_sin_zona_se_interpreta_como_utc() -> None:
+    ahora = datetime(2026, 12, 8, 12, 0, tzinfo=timezone.utc)
+    noticia = {"scraped_at": (ahora - timedelta(hours=1)).isoformat()}
+
+    assert filtrar_noticias_24h([noticia], ahora=ahora.replace(tzinfo=None)) == [noticia]

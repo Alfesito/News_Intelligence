@@ -4,9 +4,9 @@
 
 Las noticias recientes pueden repetir la misma etiqueta con diferencias de capitalización, acentos, espacios, guiones, nombres alternativos o formas equivalentes. Además, una etiqueta puede aparecer en cualquier noticia aunque no sea la noticia que la declaró originalmente en su lista de tags.
 
-El objetivo de esta funcionalidad es construir, de forma reproducible, un **diccionario global de tags de las noticias de las últimas 72 horas**. Para cada etiqueta canónica se deben conocer sus apariciones en los títulos, sus apariciones en las entradillas o subtítulos, y su total. La funcionalidad también debe facilitar la revisión manual progresiva de tags observados que todavía no tienen equivalencias semánticas configuradas.
+El objetivo de esta funcionalidad es construir, de forma reproducible, un **diccionario global de tags de las noticias de las últimas 24 horas**. Para cada etiqueta canónica se deben conocer sus apariciones en los títulos, sus apariciones en las entradillas o subtítulos, y su total. La funcionalidad también debe facilitar la revisión manual progresiva de tags observados que todavía no tienen equivalencias semánticas configuradas.
 
-Se busca consolidar variantes técnicas y aliases explícitos sin fusionar conceptos distintos por parecido, relación temática, similitud semántica ni criterios automáticos. El resultado debe ser claro, verificable, determinista, utilizable sin servicios externos adicionales ni modelos de inteligencia artificial y repetible con la misma entrada y la misma configuración.
+Se busca consolidar variantes técnicas y aliases explícitos sin fusionar conceptos distintos por parecido, relación temática, similitud semántica ni criterios automáticos. El resultado debe ser claro, verificable, determinista, utilizable sin servicios externos adicionales ni modelos de inteligencia artificial y repetible con la misma entrada, la misma configuración y la misma hora de referencia.
 
 Esta especificación define **qué** debe hacerse y **por qué**, no el diseño interno ni el plan de implementación. No se escribe código como parte de este trabajo.
 
@@ -14,7 +14,7 @@ Esta especificación define **qué** debe hacerse y **por qué**, no el diseño 
 
 En las instrucciones existentes aparecen referencias contradictorias a `body`, `title`, `subtitle`, `tile`, `tag,body,subtitle,total` y otros nombres. Para esta funcionalidad se aplican las siguientes decisiones confirmadas:
 
-- Solo se analizan `title` y `subtitle`; no se analiza `body` ni ningún otro campo.
+- Para el conteo solo se analizan `title` y `subtitle`; no se analiza `body` ni ningún otro contenido. `scraped_at` se usa únicamente como filtro temporal.
 - Los contadores son `title`, `subtitle` y `total`.
 - La salida tabular usa las columnas `tag,title,subtitle,total`.
 - `title` se refiere al título de cada noticia; `subtitle`, a la entradilla o subtítulo; `body`, `tile` y otras variantes no forman parte del conteo.
@@ -28,22 +28,23 @@ En las instrucciones existentes aparecen referencias contradictorias a `body`, `
 Fuente única:
 
 ```text
-https://raw.githubusercontent.com/Alfesito/ES-News-Topics/refs/heads/main/news_json/noticias_72h.json
+https://raw.githubusercontent.com/Alfesito/ES-News-Topics/refs/heads/main/data/noticias_72h.json
 ```
 
-El recurso contiene una lista de noticias en JSON correspondientes a las últimas 72 horas. La aplicación solo debe descargar y procesar esta fuente. No debe visitar las URL individuales de las noticias, páginas de periódicos ni ninguna otra fuente. No debe scraping, extracción adicional ni enriquecimiento externo.
+El recurso contiene una lista de noticias en JSON. El nombre histórico `noticias_72h` no cambia la ventana aplicada por esta funcionalidad: solo se procesan noticias con menos de 24 horas. La aplicación solo debe descargar y procesar esta fuente. No debe visitar las URL individuales de las noticias, páginas de periódicos ni ninguna otra fuente. No debe scraping, extracción adicional ni enriquecimiento externo.
 
 ### Datos de cada noticia
 
-Cada entrada de la lista raíz debe ser un objeto de noticia. De cada noticia válida solo se utilizan:
+Cada entrada de la lista raíz debe ser un objeto de noticia. Antes de extraer contenido se filtran las noticias por `scraped_at`. Solo se incluyen entradas con una marca temporal ISO 8601 válida dentro de las últimas 24 horas respecto a la hora UTC de ejecución; con `R` como hora de referencia, la condición es `R - 24h < scraped_at <= R`. Las marcas sin zona horaria se interpretan como UTC. Un `scraped_at` ausente, nulo, no textual, no válido, antiguo, futuro o fuera de ventana excluye la noticia sin aviso. No se utiliza `date` como sustituto. La hora de referencia puede inyectarse en pruebas; la ejecución normal usa `datetime.now(timezone.utc)`. De cada noticia incluida solo se utilizan:
 
+- `scraped_at`: solo decide si la noticia pertenece a la ventana temporal; no afecta tags, conteos, formas visibles ni revisión.
 - `tags`: lista de etiquetas ya proporcionadas por la noticia. Sirven para construir el catálogo de tags observados. Solo las entradas que sean cadenas no vacías y contengan contenido distinto de espacios se consideran tags válidos.
 - `title`: texto en el que se buscan las formas canónicas y alias conocidos.
 - `subtitle`: texto en el que se buscan las formas canónicas y alias conocidos.
 
-No se usan `body`, `newspaper`, `author`, `url`, `image`, `date`, `hash`, `scraped_at`, ni otros campos para extraer, crear, clasificar, enriquecer o contar tags. La presencia o contenido de campos adicionales no afecta al resultado.
+No se usan `body`, `newspaper`, `author`, `url`, `image`, `date`, `hash`, ni otros campos para extraer, crear, clasificar, enriquecer o contar tags. Salvo `scraped_at` como filtro temporal, la presencia o contenido de campos adicionales no afecta al resultado. Las noticias excluidas por `scraped_at` no aportan contenido; si otros campos no permitidos están malformados, se ignoran. Una noticia excluida con `scraped_at` inválido no convierte en error su contenido permisivo, pero toda entrada de la lista raíz debe ser un objeto.
 
-El análisis es global: cada tag se busca en `title` y `subtitle` de **todas** las noticias válidas del conjunto descargado, no solo en la noticia que originalmente declaró el tag. Una noticia sin tags propios puede contar apariciones de tags procedentes de otras noticias. Los campos `title` y `subtitle` ausentes, nulos, vacíos o no textuales se tratan como texto vacío. Si `tags` está ausente, es nulo o no es una lista, se trata como lista vacía sin aviso. Si `tags` es una lista, las entradas que sean `null`, no textuales, cadenas vacías o cadenas con solo espacios se ignoran sin aviso; no se convierten a texto.
+El análisis es global: cada tag se busca en `title` y `subtitle` de **todas** las noticias incluidas del conjunto descargado, no solo en la noticia que originalmente declaró el tag. Una noticia sin tags propios puede contar apariciones de tags procedentes de otras noticias. Los campos `title` y `subtitle` ausentes, nulos, vacíos o no textuales se tratan como texto vacío. Si `tags` está ausente, es nulo o no es una lista, se trata como lista vacía sin aviso. Si `tags` es una lista, las entradas que sean `null`, no textuales, cadenas vacías o cadenas con solo espacios se ignoran sin aviso; no se convierten a texto.
 
 ### Configuración de equivalencias semánticas
 
@@ -86,11 +87,12 @@ El informe de revisión se ordena alfabéticamente por `normalized_tag`. Las sal
 
 ### RF-01 — Descargar la fuente única de noticias
 
-La funcionalidad debe obtener el documento JSON público de las últimas 72 horas desde la fuente única, con un timeout HTTP razonable, comprobar que la respuesta HTTP sea correcta y comprobar que el contenido pueda decodificarse como JSON.
+La funcionalidad debe obtener el documento JSON público desde la fuente única, con un timeout HTTP razonable, comprobar que la respuesta HTTP sea correcta y comprobar que el contenido pueda decodificarse como JSON. Sobre la lista recibida se aplica después el filtro de `scraped_at` de las últimas 24 horas.
 
 **Criterios de aceptación (EARS):**
 
-- **CUANDO** la fuente responde correctamente con un documento JSON válido, **el sistema deberá** procesar la lista completa de noticias recibida.
+- **CUANDO** la fuente responde correctamente con un documento JSON válido, **el sistema deberá** procesar todas las noticias recibidas que satisfagan el filtro de las últimas 24 horas.
+- **CUANDO** ninguna noticia recibida tiene `scraped_at` válido dentro de las últimas 24 horas, **el sistema deberá** generar un diccionario vacío y outputs vacíos correctos sin tratarlo como error.
 - **CUANDO** la respuesta contiene una lista vacía de noticias, **el sistema deberá** generar un diccionario sin tags observados, un CSV de diccionario sin filas y un informe de revisión con cabecera y sin filas, siempre que el resto de entradas sea válida.
 - **SI** falla la conexión, se agota el timeout, la respuesta HTTP no es correcta o el contenido no es JSON válido, **ENTONCES el sistema deberá** abortar con un error claro en español que indique qué ha fallado, sin modificar resultados anteriores ni crear resultados parciales.
 - **SI** la respuesta contiene una lista vacía, **ENTONCES el sistema deberá** no interpretarla como error; **MIENTRAS** no se haya descargado, validado y procesado correctamente la entrada, **el sistema deberá** no sobrescribir resultados anteriores.
@@ -104,10 +106,10 @@ La funcionalidad debe validar que el documento recibido tenga la estructura mín
 
 - **SI** la raíz del JSON no es una lista, **ENTONCES el sistema deberá** abortar con un error claro en español sin modificar resultados anteriores.
 - **SI** una entrada de la lista raíz no es un objeto de noticia, **ENTONCES el sistema deberá** abortar con un error claro en español que identifique la entrada problemática, sin procesar salidas parciales ni modificar resultados anteriores.
-- **CUANDO** una noticia válida no contiene `title`, **el sistema deberá** tratar `title` como texto vacío.
-- **CUANDO** una noticia válida no contiene `subtitle`, **el sistema deberá** tratar `subtitle` como texto vacío.
+- **CUANDO** una noticia incluida no contiene `title`, **el sistema deberá** tratar `title` como texto vacío.
+- **CUANDO** una noticia incluida no contiene `subtitle`, **el sistema deberá** tratar `subtitle` como texto vacío.
 - **SI** `title` o `subtitle` es nulo, no textual, numérico, booleano, lista, objeto, cadena vacía o cualquier otro valor no admisible como texto, **ENTONCES el sistema deberá** tratar ese campo como texto vacío.
-- **CUANDO** una noticia válida no contiene `tags`, **el sistema deberá** tratar `tags` como lista vacía.
+- **CUANDO** una noticia incluida no contiene `tags`, **el sistema deberá** tratar `tags` como lista vacía.
 - **SI** `tags` es nulo o tiene un tipo incorrecto, incluido texto, número, booleano u objeto, **ENTONCES el sistema deberá** tratar `tags` como lista vacía sin aviso, sin abortar por ese campo.
 - **CUANDO** `tags` es una lista, **el sistema deberá** procesar solo las entradas que sean cadenas con contenido distinto de espacios.
 - **SI** una entrada de `tags` es nula, no textual, vacía o contiene solo espacios, **ENTONCES el sistema deberá** ignorarla sin aviso, sin abortar y sin crear un tag.
@@ -121,10 +123,11 @@ La funcionalidad debe contar únicamente apariciones de tags en `title` y `subti
 
 - **MIENTRAS** se construye el diccionario, **el sistema deberá** no extraer tags nuevos a partir de `title`, `subtitle`, `body` ni ningún otro contenido.
 - **CUANDO** una palabra o frase aparece en `title` o `subtitle` pero no corresponde a una forma canónica o alias conocido, **el sistema deberá** no crear una nueva etiqueta por esa aparición.
-- **CUANDO** una etiqueta válida aparece en `tags`, **el sistema deberá** incluir su nombre canónico en el catálogo aunque no aparezca en `title`, `subtitle`, `body` ni otros campos. **MIENTRAS** el conjunto de salida se construye, **el sistema deberá** no incluir una etiqueta solo porque aparezca en `title` o `subtitle`.
-- **CUANDO** una etiqueta canónica o alias conocido aparece en `title` o `subtitle`, **el sistema deberá** contar la aparición aunque la noticia no tenga `tags` o sus `tags` no incluyan esa etiqueta; esto no incorpora una etiqueta nueva al conjunto de salida.
-- **CUANDO** una etiqueta canónica o alias conocido aparece en `title` o `subtitle` de cualquier noticia válida, **el sistema deberá** contabilizarla para el tag correspondiente en el análisis global.
-- **SI** aparecen campos como `body`, `newspaper`, `author`, `url`, `image`, `date`, `hash`, `scraped_at` o campos personalizados, **ENTONCES el sistema deberá** no utilizarlos para calcular frecuencias; `title` y `subtitle` son los únicos campos de texto permitidos. **EL SISTEMA DEBERÁ** no hacer scraping de ninguna URL.
+- **CUANDO** una etiqueta válida aparece en `tags` de una noticia incluida, **el sistema deberá** incluir su nombre canónico en el catálogo aunque no aparezca en `title`, `subtitle`, `body` ni otros campos. **MIENTRAS** el conjunto de salida se construye, **el sistema deberá** no incluir una etiqueta solo porque aparezca en `title` o `subtitle`.
+- **CUANDO** una etiqueta canónica o alias conocido aparece en `title` o `subtitle` de una noticia incluida, **el sistema deberá** contar la aparición aunque la noticia no tenga `tags` o sus `tags` no incluyan esa etiqueta; esto no incorpora una etiqueta nueva al conjunto de salida.
+- **CUANDO** una etiqueta canónica o alias conocido aparece en `title` o `subtitle` de cualquier noticia incluida, **el sistema deberá** contabilizarla para el tag correspondiente en el análisis global.
+- **SI** una noticia no pasa el filtro `scraped_at`, **ENTONCES el sistema deberá** no usar sus `tags`, `title`, `subtitle` ni otros contenidos.
+- **SI** aparecen campos como `body`, `newspaper`, `author`, `url`, `image`, `date`, `hash` o campos personalizados, **ENTONCES el sistema deberá** no utilizarlos para calcular frecuencias; `title` y `subtitle` son los únicos campos de texto permitidos. `scraped_at` no calcula frecuencias; solo filtra noticias. **EL SISTEMA DEBERÁ** no hacer scraping de ninguna URL.
 
 ### RF-04 — Normalizar técnicamente tags y texto sin perder la forma legible
 
@@ -172,21 +175,21 @@ Las equivalencias semánticas solo pueden provenir de la configuración explíci
 
 ### RF-06 — Construir el conjunto completo de tags observados, incluidos los de conteo cero
 
-El diccionario contiene todos los tags válidos observados en `tags`, canonicalizados mediante aliases y deduplicados por clave técnica/canónica, independientemente de si sus contadores son cero. No contiene claves canónicas configuradas que no hayan sido observadas ni aliases como entradas independientes.
+El diccionario contiene todos los tags válidos observados en `tags` de noticias incluidas, canonicalizados mediante aliases y deduplicados por clave técnica/canónica, independientemente de si sus contadores son cero. No contiene claves canónicas configuradas que no hayan sido observadas ni aliases como entradas independientes.
 
 **Criterios de aceptación (EARS):**
 
-- **CUANDO** una etiqueta válida procede del campo `tags` de al menos una noticia, **el sistema deberá** incluirla en el diccionario.
+- **CUANDO** una etiqueta válida procede del campo `tags` de al menos una noticia incluida, **el sistema deberá** incluirla en el diccionario.
 - **SI** una etiqueta incluida no tiene coincidencias en `title` ni en `subtitle`, **ENTONCES el sistema deberá** conservar sus contadores `title = 0`, `subtitle = 0`, `total = 0`.
-- **CUANDO** `tags` contiene `Rusia`, ` RUSIA `, `rusia`, `Rusia ` o variantes técnicas equivalentes, **el sistema deberá** generar una sola entrada.
+- **CUANDO** `tags` de noticias incluidas contiene `Rusia`, ` RUSIA `, `rusia`, `Rusia ` o variantes técnicas equivalentes, **el sistema deberá** generar una sola entrada.
 - **CUANDO** no hay tags válidos observados, **el sistema deberá** generar un diccionario vacío, incluso si hay configuración de aliases, siempre que la configuración sea válida.
 - **SI** una clave canónica de aliases no aparece en `tags` ni como alias observado, **ENTONCES el sistema deberá** no añadirla solo por estar configurada, haya o no coincidencias en `title`/`subtitle`.
-- **SI** un tag técnico no cubierto tiene duplicados en `tags`, **ENTONCES el sistema deberá** producir una fila por clave interna, usando la primera aparición limpia como nombre visible y sin sumar duplicados procedentes de la lista `tags`, porque `tags` no es un campo de frecuencia sobre `title`/`subtitle`.
-- **CUANDO** una etiqueta aparece una vez en `title` y una vez en `subtitle` en la misma noticia o en noticias distintas, **el sistema deberá** contar una aparición por campo en cada ocurrencia correspondiente, no eliminar duplicados entre campos ni entre noticias.
+- **SI** un tag técnico no cubierto tiene duplicados en `tags` de noticias incluidas, **ENTONCES el sistema deberá** producir una fila por clave interna, usando la primera aparición limpia como nombre visible y sin sumar duplicados procedentes de la lista `tags`, porque `tags` no es un campo de frecuencia sobre `title`/`subtitle`.
+- **CUANDO** una etiqueta aparece una vez en `title` y una vez en `subtitle` en la misma noticia incluida o en noticias incluidas distintas, **el sistema deberá** contar una aparición por campo en cada ocurrencia correspondiente, no eliminar duplicados entre campos ni entre noticias.
 
 ### RF-07 — Contar apariciones correctamente en `title` y `subtitle`
 
-Para cada tag canónica se cuentan todas las apariciones de su forma canónica y sus aliases configurados en todos los `title` y `subtitle`, con límites de palabra/frase, insensibilidad a mayúsculas, acentos, espacios y separadores cubiertos por normalización. No basta con una coincidencia por noticia.
+Para cada tag canónica se cuentan todas las apariciones de su forma canónica y sus aliases configurados en todos los `title` y `subtitle` de noticias incluidas, con límites de palabra/frase, insensibilidad a mayúsculas, acentos, espacios y separadores cubiertos por normalización. No basta con una coincidencia por noticia.
 
 **Criterios de aceptación (EARS):**
 
@@ -265,7 +268,7 @@ La ejecución debe abortar ante errores bloqueantes, con información suficiente
 
 - **SI** ocurre un error de red, timeout, respuesta HTTP no correcta, JSON inválido, estructura inesperada, noticia no objeto, tags de alias no válidos, error de lectura de aliases, alias conflictivo, clave canónica en conflicto, configuración inválida u otro error bloqueante, **ENTONCES el sistema deberá** detener el procesamiento con un mensaje claro en español que indique el problema y el contexto necesario.
 - **SI** hay un conflicto de alias, **ENTONCES el sistema deberá** identificar el alias o forma normalizada en conflicto y las claves canónicas implicadas.
-- **SI** hay error de estructura en una noticia, **ENTONCES el sistema deberá** indicar qué entrada o campo estructural no puede validarse; no se aplica esta exigencia a campos expresamente permisivos como `tags`, `title`, `subtitle`, tags inválidos dentro de `tags`, `body`, `newspaper`, `author`, `url`, `image`, `date`, `hash`, `scraped_at` o extras.
+- **SI** hay error de estructura en una noticia, **ENTONCES el sistema deberá** indicar qué entrada o campo estructural no puede validarse; no se aplica esta exigencia a campos expresamente permisivos como `tags`, `title`, `subtitle`, tags inválidos dentro de `tags`, `body`, `newspaper`, `author`, `url`, `image`, `date`, `hash` o extras. `scraped_at` inválido excluye la noticia por no poder verificar la ventana temporal; no es un error de estructura.
 - **SI** la ejecución termina con error, **ENTONCES el sistema deberá** no modificar resultados anteriores.
 - **SI** la ejecución termina con error, **ENTONCES el sistema deberá** no crear resultados parciales ni dejar un conjunto mezclado de salidas nuevas y antiguas.
 - **SI** la entrada no se ha descargado, validado y procesado correctamente, **ENTONCES el sistema deberá** no sobrescribir resultados anteriores.
@@ -276,16 +279,16 @@ La ejecución debe abortar ante errores bloqueantes, con información suficiente
 
 ### RF-12 — Garantizar resultado determinista, repetible y acotado
 
-La funcionalidad debe producir los mismos resultados para la misma entrada, configuración y orden estable de entrada, sin aleatoriedad, red adicional, memoria entre ejecuciones ni servicios externos. En particular, para la misma entrada exacta no puede haber resultados distintos.
+La funcionalidad debe producir los mismos resultados para la misma entrada, configuración, orden estable de entrada y hora de referencia, sin aleatoriedad, red adicional, memoria entre ejecuciones ni servicios externos. En particular, para la misma entrada exacta y la misma hora de referencia no puede haber resultados distintos. Ejecuciones reales en momentos distintos pueden excluir noticias que dejen de tener menos de 24 horas.
 
 **Criterios de aceptación (EARS):**
 
-- **CUANDO** se ejecuta la funcionalidad dos veces con la misma entrada y la misma configuración, **el sistema deberá** producir exactamente los mismos diccionarios, contadores, formas visibles, orden, escapado y contenido en las tres salidas.
-- **CUANDO** una ejecución se repite sobre resultados anteriores, **el sistema deberá** no acumular conteos; los resultados se derivan solo de la entrada actual y la configuración actual.
+- **CUANDO** se ejecuta la funcionalidad dos veces con la misma entrada, la misma configuración y la misma hora de referencia, **el sistema deberá** producir exactamente los mismos diccionarios, contadores, formas visibles, orden, escapado y contenido en las tres salidas.
+- **CUANDO** una ejecución se repite sobre resultados anteriores, **el sistema deberá** no acumular conteos; los resultados se derivan solo de la entrada actual, la configuración actual y la hora de referencia.
 - **CUANDO** hay empates, **el sistema deberá** usar los criterios de ordenación especificados; **CUANDO** hay duplicados, **el sistema deberá** usar la primera aparición limpia según el orden de la fuente.
 - **SI** hay variantes que no afectan a la clave interna, **ENTONCES el sistema deberá** contar todas sus apariciones en `title`/`subtitle`, pero no crear varias etiquetas.
 - **El sistema deberá** poder ejecutarse sin modelos de IA, clustering, embeddings, servicios externos, bases de datos, caché persistente ni API keys.
-- **CUANDO** se procesa `body` u otros campos si están presentes, **el sistema deberá** no influir en conteos, formas visibles, informe de revisión ni errores de contenido.
+- **CUANDO** se procesa `body`, `date`, `hash` u otros campos no permitidos si están presentes, **el sistema deberá** no influir en conteos, formas visibles, informe de revisión ni errores de contenido. `scraped_at`, en cambio, influye únicamente en el filtro temporal.
 - **SI** la configuración incluye equivalencias, **ENTONCES el sistema deberá** aplicar solo las explícitas; no generar aliases ni canonicalizaciones semánticas nuevas.
 
 ## Requisitos no funcionales
@@ -310,7 +313,7 @@ La funcionalidad debe producir los mismos resultados para la misma entrada, conf
 3. `tags` contiene `Guerra Rusia-Ucrania`, `Guerra Rusia - Ucrania`, ` Guerra   Rusia-Ucrania `; se consolidan tras normalización.
 4. `tags` contiene `Estados Unidos` y alias `EEUU`, `EE. UU.`, `EE. UU`, `USA`, `U.S.A.`, `EEUU.`, u otros alias; solo cuentan los alias configurados; `U.S.A.` no equivale a `USA` si no está en la misma equivalencia, puntos no se eliminan automáticamente.
 5. `tags` contiene `Europa`, `Unión Europea`, `UE`, `Rusia`, `Guerra Rusia-Ucrania`, `Inteligencia artificial`, `IA`, `AI`, `Artificial Intelligence`; no se fusiona nada salvo alias explícitos. `IA`, `AI`, `Artificial Intelligence` no son alias de `Inteligencia artificial` si no están configurados. `UE` no equivale a `Unión Europea` si no está configurado.
-6. `title`, `subtitle`, `title` + `subtitle`, `body`, `body` + `subtitle`, `title` + `body`, `newspaper`, `author`, `url`, `image`, `date`, `hash`, `scraped_at`, `subtitle` nulo, `subtitle` numérico, `subtitle` objeto, `title` vacío, `title` con espacios repetidos, `subtitle` con acentos o puntuación.
+6. `title`, `subtitle`, `title` + `subtitle`, `body`, `body` + `subtitle`, `title` + `body`, `newspaper`, `author`, `url`, `image`, `date`, `hash`, `scraped_at` reciente, `scraped_at` antiguo, `scraped_at` inválido, `subtitle` nulo, `subtitle` numérico, `subtitle` objeto, `title` vacío, `title` con espacios repetidos, `subtitle` con acentos o puntuación.
 7. Un tag aparece en `title` varias veces, en `subtitle` varias veces, en `title` y `subtitle`, en varias noticias, con puntuación antes/después, con acentos/capitalización/espacios/guiones variantes, con forma canónica + aliases, o con alias duplicado normalizado.
 8. Una forma aparece dentro de otra palabra: `IA` en `familia`, `IA` en `familiaIA`, `IA` en `IAmos`, `Rusia` en `RusiaX`, `Rusia` en `Rusia_`, `Rusia` en `Rusia2`, `Unión` en `UniónEuropea`, `Europa` en `EuropaX`, `Estados` en `EstadosUnidos`, `IA` en `IA_`, `IA` en `_IA`, `IA` en `IA2`, `IA` en `2IA`. `Rusia` en `Rusia-Ucrania`, en cambio, es una palabra completa separada por guion y coincide si `Rusia` es una etiqueta conocida; eso no convierte `Rusia` en alias de `Guerra Rusia-Ucrania`.
 9. Una frase completa aparece rodeada de puntos, comas, paréntesis, comillas, signos de exclamación, signos de interrogación, dos puntos, punto y coma, espacios o saltos de línea.
@@ -338,11 +341,11 @@ No implementar en esta funcionalidad:
 - Extracción automática de tags nuevos a partir del contenido, `title`, `subtitle`, `body` ni otros campos.
 - NER, Entity Linking, Wikidata, enriquecimiento externo ni verificación de entidades.
 - LLM, IA generativa, embeddings, modelos de clasificación ni decisiones asistidas por modelos.
-- Clustering, relaciones semánticas automáticas, fusión automática de conceptos, sugerencias de fusiones, sugerencias de aliases, detección de tendencias ni análisis histórico más allá de la entrada de noticias de las últimas 72 horas.
+- Clustering, relaciones semánticas automáticas, fusión automática de conceptos, sugerencias de fusiones, sugerencias de aliases, detección de tendencias ni análisis histórico más allá de la entrada de noticias de las últimas 24 horas.
 - Clasificación temática, creación automática de categorías, relevancia, sentimiento, ranking temático ni scoring distinto del orden por frecuencia.
 - Bases de datos, almacenamiento remoto, servicios externos, caché persistente, memoria entre ejecuciones ni reutilización de resultados anteriores como entrada.
 - Scraping de URL individuales de noticias, páginas de periódicos, enlaces, imágenes ni recursos relacionados.
-- Análisis de `body`, `newspaper`, `author`, `url`, `image`, `date`, `hash`, `scraped_at` ni otros campos para calcular frecuencias, crear tags, clasificar o completar aliases.
+- Análisis de `body`, `newspaper`, `author`, `url`, `image`, `date`, `hash` ni otros campos para calcular frecuencias, crear tags, clasificar o completar aliases. `scraped_at` se usa únicamente como filtro temporal.
 - Interfaces web, dashboards, aplicaciones gráficas, componentes visuales, APIs públicas, notificaciones ni automatizaciones recurrentes.
 - Modificar automáticamente la configuración de aliases, instrucciones del proyecto, la constitución, datos fuente ni esquemas existentes.
 - Añadir dependencias, servicios, capas o abstracciones no necesarias.
@@ -368,18 +371,18 @@ No implementar en esta funcionalidad:
 5. Se consolidan duplicados técnicos: Unicode, espacios, capitalización, acentos con excepción `ñ`, guiones y separadores cubiertos; no se fusiona `ñ` con `n`.
 6. Se consolidan aliases semánticos configurados hacia la clave canónica; el alias implícito incluye la propia clave; `{}` funciona; no se añaden aliases automáticamente.
 7. Se valida que `aliases` exista, pueda leerse, tenga formato válido, claves no vacías, valores lista, aliases no vacíos, aliases textuales, sin colisiones ni conflictos tras normalización; un conflicto identifica alias/forma y claves canónicas.
-8. Se buscan forma canónica y aliases como palabras/frases completas, en todas las noticias, en `title` y `subtitle`, con insensibilidad a mayúsculas, acentos cubiertos, espacios y separadores cubiertos, sin coincidencias dentro de otras palabras.
-9. No se deja pasar `body`, `newspaper`, `author`, `url`, `image`, `date`, `hash`, `scraped_at`, ni otros campos en el conteo.
+8. Se buscan forma canónica y aliases como palabras/frases completas, en todas las noticias incluidas, en `title` y `subtitle`, con insensibilidad a mayúsculas, acentos cubiertos, espacios y separadores cubiertos, sin coincidencias dentro de otras palabras.
+9. No se deja pasar `body`, `newspaper`, `author`, `url`, `image`, `date`, `hash`, ni otros campos en el conteo. `scraped_at` no añade conteos; solo filtra noticias de menos de 24 horas.
 10. Se cuentan todas las apariciones, no solo una por noticia; `title`, `subtitle`, `total`; total suma; no se deduplican apariciones reales entre noticias ni entre `title` y `subtitle`; no se doble cuenta una aparición por varias formas; no se excluye entre canónicos distintos; `IA` no coincide dentro de `familia`.
 11. Tags incompletos o inválidos en noticias se tratan según RF-02; noticias no objeto, JSON invalido, raíz no lista, errores remotos/HTTP/timeout, errores de aliases y conflictos según RF-11/RF-12.
 12. Se generan las tres salidas completas: diccionario JSON, diccionario CSV y revisión `unreviewed`.
 13. JSON UTF-8 indentado con caracteres españoles; CSV UTF-8 con BOM; columnas `tag,title,subtitle,total`; informe `observed_tag,normalized_tag,status`.
-14. Orden `total` descendente + `casefold()` del nombre; informe por `normalized_tag`; determinismo; misma entrada/configuración produce misma salida; ejecuciones no acumulan.
+14. Orden `total` descendente + `casefold()` del nombre; informe por `normalized_tag`; determinismo; misma entrada/configuración/hora de referencia produce misma salida; ejecuciones no acumulan.
 15. El informe contiene una fila por tag técnico no cubierto, no inventa alias; informe vacío con cabecera si no hay pendientes; no se usan datos excluidos para sugerir alias.
 16. Las salidas no se crean ni modifican ante error; no se escriben resultados parciales; no se sobrescriben resultados anteriores sin ejecución correcta; no se deja conjunto mezclado; resultados previos se conservan si la ejecución falla; ejecución válida vacía reemplaza por resultado vacío correcto.
 17. Mensajes de error y logs en español; errores claros, contextuales y bloqueantes donde corresponde; errores permisivos no bloqueantes solo para `tags` inválidos, `title`/`subtitle` no textual, `tags` no lista, `tags` ausente/nulo y `tags` invalidos dentro de lista.
 18. No se requieren API keys, modelos, bases de datos, servicios externos, dependencias de ejecución añadidas ni acceso más allá de la fuente única.
-19. Pruebas automatizadas deterministas sin red cubren normalización técnica, acentos con `ñ`, guiones, espacios, capitalización, deduplicación, puntuación, límites de palabra, frases, aliases, canonical + aliases, conflictos, `{}` aliases, ausencia/invalidez de aliases, canonical + alias conflicts, alias duplicados, tags invalidos, `title`/`subtitle` invalidos, `tags` invalidos, no objeto raíz, JSON invalido, estructura raíz invalida, campos `title`, `subtitle`, `tags`, campos no utilizados, varias noticias, varias apariciones, `title` + `subtitle`, contadores cero, `total`, orden, Unicode, CSV/JSON, informe vacío/no vacío, errores bloqueantes, preservación de resultados, no resultados parciales, repetibilidad, exclusión de `body`, `newspaper`, `author`, `url`, `image`, `date`, `hash`, `scraped_at`, no scraping, no creación automática, no conceptos relacionados fusionados y no exclusión global entre canónicos.
+19. Pruebas automatizadas deterministas sin red cubren normalización técnica, acentos con `ñ`, guiones, espacios, capitalización, deduplicación, puntuación, límites de palabra, frases, aliases, canonical + aliases, conflictos, `{}` aliases, ausencia/invalidez de aliases, canonical + alias conflicts, alias duplicados, tags invalidos, `title`/`subtitle` invalidos, `tags` invalidos, no objeto raíz, JSON invalido, estructura raíz invalida, campos `title`, `subtitle`, `tags`, campos no utilizados, varias noticias, varias apariciones, `title` + `subtitle`, contadores cero, `total`, orden, Unicode, CSV/JSON, informe vacío/no vacío, errores bloqueantes, preservación de resultados, no resultados parciales, repetibilidad, exclusión de `body`, `newspaper`, `author`, `url`, `image`, `date`, `hash`, filtro y no conteo de `scraped_at`, no scraping, no creación automática, no conceptos relacionados fusionados y no exclusión global entre canónicos.
 20. Se ejecuta toda la batería de pruebas.
 21. Se ejecuta con un fixture local representativo, sin red, y se verifica que se producen las tres salidas, que los recuentos coinciden con `title`, `subtitle`, `total`, que el orden es correcto, que `total = title + subtitle`, que no hay conteo desde `body`, que `title`/`subtitle` son los únicos textos analizados, que los invalidos se tratan correctamente y que una segunda ejecución no acumula.
 22. Se documenta, cuando toque implementar, cómo configurar aliases, cómo expresar `{}` alias vacío, qué formas normalizadas son equivalentes, qué campos no se usan, qué errores son bloqueantes, qué tags se ignoran, qué salidas se generan, qué significa `unreviewed`, qué ordenación se aplica y cómo ejecutar el programa desde el proyecto; no se documenta en esta spec el stack ni la arquitectura interna.

@@ -1,4 +1,5 @@
 import csv
+from datetime import datetime, timezone
 import json
 from pathlib import Path
 
@@ -24,6 +25,7 @@ def test_fixture_local_representativo_salidas_conteos_orden_repetible(
         encoding="utf-8",
     )
     salida = tmp_path / "data"
+    scraped_at_reciente = datetime.now(timezone.utc).isoformat()
 
     noticias = [
         {
@@ -56,20 +58,23 @@ def test_fixture_local_representativo_salidas_conteos_orden_repetible(
             "url": "https://ejemplo.invalid/Rusia",
             "date": "Rusia",
             "hash": "Rusia",
-            "scraped_at": "Rusia",
+            "scraped_at": scraped_at_reciente,
         },
         {
+            "scraped_at": scraped_at_reciente,
             "tags": ["Rusia", "Unión Europea", "Europa", "Unión Europea", "Guerra Rusia - Ucrania"],
             "title": "Rusia Unión Europea Europa Rusia - Ucrania Guerra Rusia-Ucrania",
             "subtitle": None,
             "body": "IA Estados Unidos Rusia",
         },
         {
+            "scraped_at": scraped_at_reciente,
             "tags": None,
             "title": "Rusia IA familia Rusia_ Rusia2 RusiaX Rusiaé Rusiañ",
             "subtitle": 12,
         },
         {
+            "scraped_at": scraped_at_reciente,
             "tags": ["Rusia", None, "", " ", 1, {}, []],
             "title": [],
             "subtitle": {},

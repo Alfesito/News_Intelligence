@@ -7,7 +7,7 @@ import sys
 
 from news_tags.counter import procesar_noticias
 from news_tags.exporter import exportar_salidas
-from news_tags.loader import cargar_noticias_fuente, validar_noticias
+from news_tags.loader import cargar_noticias_fuente, filtrar_noticias_24h, validar_noticias
 from news_tags.normalizer import cargar_aliases
 
 
@@ -65,7 +65,8 @@ def ejecutar(argumentos: Sequence[str] | None = None) -> int:
 
     try:
         aliases = cargar_aliases(RUTA_ALIASES)
-        noticias = validar_noticias(cargar_noticias_fuente())
+        noticias_recientes = filtrar_noticias_24h(cargar_noticias_fuente())
+        noticias = validar_noticias(noticias_recientes)
         resultado = procesar_noticias(noticias, aliases)
         exportar_salidas(resultado.diccionario, resultado.revision, RUTA_DATOS)
     except (ValueError, OSError, TypeError) as exc:

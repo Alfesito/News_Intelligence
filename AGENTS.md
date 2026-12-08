@@ -2,14 +2,14 @@
 
 ## 1. Objetivo del proyecto
 
-Desarrollar una aplicación pequeña en Python que descargue el JSON público de noticias de las últimas 72 horas y genere un diccionario global de los tags existentes.
+Desarrollar una aplicación pequeña en Python que descargue el JSON público de noticias de las últimas 24 horas y genere un diccionario global de los tags existentes.
 
 La aplicación debe:
 
 1. Leer los tags que ya proporciona cada noticia.
 2. Normalizarlos técnicamente para consolidar diferencias de formato y duplicados.
 3. Aplicar equivalencias semánticas explícitas definidas en `config/aliases.json`.
-4. Buscar las formas canónicas y sus alias en los campos `title` y `subtitle` de todas las noticias.
+4. Buscar las formas canónicas y sus alias en los campos `title` y `subtitle` de todas las noticias incluidas.
 5. Contabilizar las apariciones por campo y calcular el total.
 6. Exportar el diccionario a JSON y CSV.
 7. Generar un CSV de tags observados que todavía no tienen una equivalencia semántica configurada.
@@ -21,20 +21,23 @@ El resultado debe ser determinista, fácil de mantener y ejecutable sin servicio
 Fuente única:
 
 ```text
-https://raw.githubusercontent.com/Alfesito/ES-News-Topics/refs/heads/main/news_json/noticias_72h.json
+https://raw.githubusercontent.com/Alfesito/ES-News-Topics/refs/heads/main/data/noticias_72h.json
 ```
 
-El recurso contiene una lista de noticias en formato JSON. Los campos relevantes son:
+El recurso contiene una lista de noticias en formato JSON. El nombre histórico `noticias_72h` no cambia el ámbito de esta aplicación. Los campos relevantes son:
 
+- `scraped_at`: marca temporal UTC usada únicamente para incluir noticias con menos de 24 horas; no se utiliza para extraer, crear, clasificar por contenido ni calcular frecuencias de tags.
 - `tags`: lista de etiquetas que se utilizarán para construir el diccionario.
 - `title`: texto en el que se buscarán las etiquetas y sus alias.
 - `subtitle`: texto en el que se buscarán las etiquetas y sus alias.
 
-No utilizar otros campos para extraer, crear, clasificar o contar tags. En particular, no utilizar `body`, `newspaper`, `author`, `url`, `image`, `date`, `hash` ni `scraped_at` para calcular las frecuencias.
+Solo se incluyen noticias con `scraped_at` válido y dentro de las últimas 24 horas respecto a la hora UTC de ejecución. Las noticias con `scraped_at` ausente, no válido o fuera de la ventana se excluyen sin aviso. No se utiliza `date` para decidir la ventana temporal.
+
+No utilizar otros campos para extraer, crear, clasificar o contar tags. En particular, no utilizar `body`, `newspaper`, `author`, `url`, `image`, `date`, `hash` ni `scraped_at` para calcular las frecuencias; `scraped_at` solo filtra qué noticias se procesan.
 
 La aplicación solo debe descargar y procesar el JSON indicado. No debe visitar las URL de las noticias ni hacer scraping de las páginas de los periódicos.
 
-El análisis es global: cada tag se busca en los campos `title` y `subtitle` de todas las noticias del conjunto descargado, no solamente en la noticia que originalmente lo contiene.
+El análisis es global: cada tag se busca en los campos `title` y `subtitle` de todas las noticias incluidas del conjunto descargado, no solamente en la noticia que originalmente lo contiene.
 
 ## 3. Límites funcionales
 
@@ -44,7 +47,7 @@ El análisis es global: cada tag se busca en los campos `title` y `subtitle` de 
 - Validación básica del documento y de los campos utilizados.
 - Normalización técnica de tags y textos.
 - Normalización semántica mediante un fichero JSON editable.
-- Conteo de todas las apariciones de cada tag y sus alias en `title` y `subtitle`.
+- Conteo de todas las apariciones de cada tag y sus alias en `title` y `subtitle` de las noticias de menos de 24 horas.
 - Eliminación de duplicados en el catálogo de tags.
 - Exportación a JSON y CSV.
 - Informe CSV de tags sin equivalencia semántica configurada.
@@ -134,7 +137,7 @@ Cuando una etiqueta no tenga equivalencia semántica, utilizar su forma técnica
 
 ## 5. Reglas de contabilización
 
-Para cada etiqueta canónica:
+Para cada etiqueta canónica, considerando únicamente noticias con menos de 24 horas:
 
 - `title`: número de apariciones encontradas en el conjunto completo de campos `title`.
 - `subtitle`: número de apariciones encontradas en el conjunto completo de campos `subtitle`.
@@ -277,7 +280,7 @@ Requisitos de ejecución:
 - Cargar `config/aliases.json` desde una ruta estable relativa al proyecto, no desde el directorio de trabajo accidental.
 - Crear `data/` si no existe.
 - No sobrescribir los resultados hasta haber descargado, validado y procesado correctamente la entrada.
-- La ejecución debe ser repetible y producir los mismos resultados para la misma entrada y configuración.
+- La ejecución debe ser repetible y producir los mismos resultados para la misma entrada, configuración y hora de referencia.
 
 ## 9. Dependencias y restricciones técnicas
 
@@ -324,6 +327,9 @@ Cubrir como mínimo:
 - Conteo de alias y forma canónica sin duplicar una misma forma normalizada.
 - Campos ausentes o nulos.
 - Tag presente en la lista `tags` pero no encontrado en los textos: debe aparecer con contadores a cero.
+- Solo contribuyen noticias con `scraped_at` válido dentro de las últimas 24 horas; las antiguas, futuras, ausentes o no válidas no aportan tags, textos ni conteos.
+- Una noticia con `scraped_at` antiguo o no válido no provoca error si el resto de la estructura es válida; no se utiliza `date` como sustituto.
+- Una noticia con menos de 24 horas aporta sus tags y sus apariciones; una noticia con más de 24 horas no aporta ninguna, aunque contenga formas conocidas.
 
 ### Entrada y exportación
 
@@ -339,16 +345,17 @@ Cubrir como mínimo:
 El MVP se considera terminado cuando:
 
 1. Descarga correctamente el JSON de la URL configurada.
-2. Extrae únicamente los tags de `tags` y utiliza únicamente `title` y `subtitle` para los conteos.
-3. Consolida duplicados mediante normalización técnica.
-4. Consolida alias semánticos configurados en `aliases.json`.
-5. No fusiona automáticamente conceptos por similitud o relación temática.
-6. Busca las formas canónicas y sus alias como frases completas en todas las noticias.
-7. Calcula correctamente los contadores `title`, `subtitle` y `total`.
-8. Genera `tag_dictionary.json`, `tag_dictionary.csv` y `tags_to_review.csv`.
-9. Funciona sin API keys, modelos, bases de datos ni dependencias de ejecución externas.
-10. Incluye pruebas automatizadas que cubren las reglas obligatorias.
-11. Incluye instrucciones suficientes en `README.md` para instalar, configurar aliases y ejecutar el programa.
+2. Procesa únicamente noticias con `scraped_at` válido dentro de las últimas 24 horas.
+3. Extrae únicamente los tags de `tags` y utiliza únicamente `title` y `subtitle` para los conteos; `scraped_at` solo filtra noticias.
+4. Consolida duplicados mediante normalización técnica.
+5. Consolida alias semánticos configurados en `aliases.json`.
+6. No fusiona automáticamente conceptos por similitud o relación temática.
+7. Busca las formas canónicas y sus alias como frases completas en todas las noticias incluidas.
+8. Calcula correctamente los contadores `title`, `subtitle` y `total`.
+9. Genera `tag_dictionary.json`, `tag_dictionary.csv` y `tags_to_review.csv`.
+10. Funciona sin API keys, modelos, bases de datos ni dependencias de ejecución externas.
+11. Incluye pruebas automatizadas que cubren las reglas obligatorias.
+12. Incluye instrucciones suficientes en `README.md` para instalar, configurar aliases y ejecutar el programa.
 
 ## 12. Forma de trabajo del agente de programación
 

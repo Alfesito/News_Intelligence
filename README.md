@@ -2,7 +2,7 @@
 
 ## Diccionario global de tags
 
-Funcionalidad `001-tags-dic`: descarga las noticias públicas de las últimas 72 horas desde la fuente única configurada y genera un diccionario determinista de tags.
+Funcionalidad `001-tags-dic`: descarga la fuente pública única, conserva las noticias con menos de 24 horas y genera un diccionario determinista de tags.
 
 ### Instalación
 
@@ -49,19 +49,22 @@ Reglas:
 
 ### Datos utilizados
 
-Para cada noticia solo se usan:
+Primero se filtran las noticias por tiempo. Solo se incluyen entradas con `scraped_at` válido, en formato ISO 8601, cuya marca temporal esté dentro de las últimas 24 horas respecto a la hora UTC de ejecución. Las marcas sin zona horaria se interpretan como UTC. Una noticia con `scraped_at` ausente, nulo, no textual, no válido, antiguo, futuro o fuera de ventana se excluye sin aviso; no se usa `date` como sustituto. El resto de la estructura de una noticia excluida no invalida la ejecución, pero toda noticia incluida debe ser un objeto.
+
+Para cada noticia incluida solo se usan:
 
 - `tags`: etiquetas válidas ya proporcionadas; lista ausente, nula o mal tipada se trata como lista vacía; entradas nulas, vacías, no textuales o solo espacios se ignoran; entradas repetidas se deduplican tras normalización.
 - `title`: texto de búsqueda; ausente, nulo, no textual o vacío se trata como `""`.
 - `subtitle`: texto de búsqueda; ausente, nulo, no textual o vacío se trata como `""`.
+- `scraped_at`: se usa únicamente para la ventana temporal de 24 horas, no para calcular frecuencias ni crear, clasificar o canonicalizar tags.
 
-No se usan `body`, `newspaper`, `author`, `url`, `image`, `date`, `hash`, `scraped_at`, ni otros campos. No se crean tags nuevos desde `title`, `subtitle`, `body` ni otros contenidos. Una noticia que no es objeto, JSON inválido, raíz no lista, error remoto, error HTTP, timeout o error de procesamiento aborta sin modificar resultados anteriores.
+No se usan `body`, `newspaper`, `author`, `url`, `image`, `date`, `hash`, ni otros campos. No se crean tags nuevos desde `title`, `subtitle`, `body` ni otros contenidos. Una noticia que no es objeto, JSON inválido, raíz no lista, error remoto, error HTTP, timeout o error de procesamiento aborta sin modificar resultados anteriores. La noticia que no es objeto se aborta también antes de poder evaluar `scraped_at`.
 
 ### Conteo
 
-Cada tag observado en `tags`, canonicalizado mediante aliases, aparece en el resultado aunque tenga contadores cero. Se incluyen tags sin alias con su primera forma limpia observada; claves canónicas no observadas no se incluyen solo por estar configuradas.
+Cada tag observado en `tags` de una noticia incluida, canonicalizado mediante aliases, aparece en el resultado aunque tenga contadores cero. Se incluyen tags sin alias con su primera forma limpia observada; claves canónicas no observadas no se incluyen solo por estar configuradas. Los tags y textos de noticias antiguas, futuras, sin `scraped_at` válido o fuera de las últimas 24 horas no contribuyen.
 
-Para todas las noticias se buscan la forma canónica y sus aliases en `title` y `subtitle`, como palabras/frases completas. Se cuentan todas las apariciones, no solo una por noticia. No se distingue capitalización, acentos cubiertos, espacios repetidos, espacios alrededor de guiones, guiones Unicode equivalentes ni puntuación externa. No se cuentan coincidencias dentro de otra palabra; por ejemplo, `IA` no coincide en `familia`.
+Para todas las noticias incluidas se buscan la forma canónica y sus aliases en `title` y `subtitle`, como palabras/frases completas. Se cuentan todas las apariciones, no solo una por noticia. No se distingue capitalización, acentos cubiertos, espacios repetidos, espacios alrededor de guiones, guiones Unicode equivalentes ni puntuación externa. No se cuentan coincidencias dentro de otra palabra; por ejemplo, `IA` no coincide en `familia`.
 
 - `title`: apariciones en todos los `title`.
 - `subtitle`: apariciones en todos los `subtitle`.
