@@ -1,398 +1,378 @@
-# AGENTS.md — News Intelligence
+# AGENTS.md — Diccionario de tags de noticias
 
-## 1. Propósito del proyecto
+## 1. Objetivo del proyecto
 
-**News Intelligence** es un pipeline Python programado mediante GitHub Actions que transforma noticias públicas y señales complementarias de interés en un ranking de tags y tendencias para España. Reconoce entidades con spaCy y Wikidata, agrupa noticias relacionadas, calcula interés y evolución, y detecta acontecimientos de máxima importancia y posibles breaking news. Publica el resultado en un único contrato JSON, `tag_trends.json`, que consumen un frontend y una aplicación independiente de resumen de noticias. No utiliza bases de datos ni recopila contenido de redes sociales.
+Desarrollar una aplicación pequeña en Python que descargue el JSON público de noticias de las últimas 72 horas y genere un diccionario global de los tags existentes.
 
-## 2. Objetivos funcionales
+La aplicación debe:
 
-El producto tiene dos capacidades principales e independientes:
+1. Leer los tags que ya proporciona cada noticia.
+2. Normalizarlos técnicamente para consolidar diferencias de formato y duplicados.
+3. Aplicar equivalencias semánticas explícitas definidas en `config/aliases.json`.
+4. Buscar las formas canónicas y sus alias en los campos `title` y `subtitle` de todas las noticias.
+5. Contabilizar las apariciones por campo y calcular el total.
+6. Exportar el diccionario a JSON y CSV.
+7. Generar un CSV de tags observados que todavía no tienen una equivalencia semántica configurada.
 
-### 2.1. Trending Topics
+El resultado debe ser determinista, fácil de mantener y ejecutable sin servicios externos adicionales ni modelos de IA.
 
-Identificar y ordenar los temas que concentran mayor relevancia informativa en España durante un periodo configurable.
+## 2. Fuente y alcance de los datos
 
-Para cada tema se debe poder mostrar:
-
-- Nombre normalizado del tema.
-- Número de noticias relacionadas.
-- Número de medios o fuentes independientes.
-- Entidades relacionadas, cuando puedan identificarse con suficiente confianza.
-- Primera y última detección.
-- Evolución del volumen de noticias.
-- Señales externas de interés, cuando estén disponibles.
-- Puntuación de relevancia y nivel de confianza.
-
-El ranking debe priorizar la relevancia y la evolución, no solo el número bruto de artículos. Debe distinguir entre un tema amplio y persistente (por ejemplo, inteligencia artificial) y un acontecimiento concreto (por ejemplo, la aprobación de una nueva regulación).
-
-### 2.2. Breaking News
-
-Detectar acontecimientos nuevos o en rápida evolución que estén recibiendo una cobertura informativa inusual.
-
-El detector debe considerar, como mínimo:
-
-- **Novedad:** si el acontecimiento acaba de aparecer o representa un cambio significativo respecto a uno conocido.
-- **Velocidad:** aumento de noticias relacionadas dentro de ventanas temporales cortas.
-- **Diversidad:** presencia de medios realmente independientes, evitando contar como fuentes distintas artículos sindicados o copias de una misma nota.
-- **Recencia:** proximidad entre la publicación y el momento de detección.
-- **Impacto potencial:** consecuencias políticas, económicas, sociales, científicas o tecnológicas.
-- **Corroboración:** existencia de información coincidente en fuentes fiables o primarias.
-
-Estados conceptuales del acontecimiento:
-
-1. `emerging`: señal inicial o acontecimiento potencial.
-2. `developing`: la cobertura está creciendo, pero falta corroboración o contexto.
-3. `breaking`: acontecimiento reciente, relevante y con corroboración suficiente.
-4. `stable`: el ritmo de nuevas informaciones se ha estabilizado o reducido.
-
-No se debe clasificar un acontecimiento como `breaking` únicamente porque acumule muchas noticias. Un pico de publicaciones puede deberse a una noticia antigua que vuelve a circular, una nota de agencia replicada o una cobertura rutinaria.
-
-## 3. Fuentes de información y límites de alcance
-
-### 3.1. Fuente principal de noticias
-
-La fuente principal es el JSON público de ES-News-Topics:
+Fuente única:
 
 ```text
 https://raw.githubusercontent.com/Alfesito/ES-News-Topics/refs/heads/main/news_json/noticias_72h.json
 ```
 
-Este recurso debe implementarse como el conector principal de noticias. Su contenido se debe descargar, validar y transformar al modelo interno de tags y tendencias.
+El recurso contiene una lista de noticias en formato JSON. Los campos relevantes son:
 
-El repositorio documenta campos de noticia como `id`, `newspaper`, `date`, `tags`, `title`, `subtitle`, `url`, `author`, `image`, `body`, `scraped_at` y `hash`. El conector debe comprobar el contenido real recibido y tolerar campos opcionales, ausentes o nulos. No debe fallar todo el proceso por una noticia mal formada.
+- `tags`: lista de etiquetas que se utilizarán para construir el diccionario.
+- `title`: texto en el que se buscarán las etiquetas y sus alias.
+- `subtitle`: texto en el que se buscarán las etiquetas y sus alias.
 
-La aplicación debe conservar, cuando sea posible, la referencia a la noticia original y su URL. No debe presentar como propios los textos de los medios.
+No utilizar otros campos para extraer, crear, clasificar o contar tags. En particular, no utilizar `body`, `newspaper`, `author`, `url`, `image`, `date`, `hash` ni `scraped_at` para calcular las frecuencias.
 
-### 3.2. Fuentes complementarias
+La aplicación solo debe descargar y procesar el JSON indicado. No debe visitar las URL de las noticias ni hacer scraping de las páginas de los periódicos.
 
-Se podrán integrar conectores independientes para:
+El análisis es global: cada tag se busca en los campos `title` y `subtitle` de todas las noticias del conjunto descargado, no solamente en la noticia que originalmente lo contiene.
 
-- **Google Trends España:** señal de interés de búsqueda. URL de referencia:
-  `https://trends.google.com/trending?geo=ES&hl=es&sort=search-volume&hours={hours}` donde "{hours}" es un entero con las horas.
+## 3. Límites funcionales
 
-Las fuentes complementarias deben ser opcionales. La aplicación principal debe seguir funcionando aunque una de ellas no responda, cambie su estructura o no esté disponible.
+### Incluido
 
-Google Trends sirve para **señales de interés** e identificar una **breaking news**, no artículos periodísticos ni pruebas suficientes de que un hecho haya ocurrido. Las fuentes institucionales pueden actuar como fuentes primarias para confirmar anuncios o decisiones dentro de su ámbito.
+- Descarga HTTP del JSON.
+- Validación básica del documento y de los campos utilizados.
+- Normalización técnica de tags y textos.
+- Normalización semántica mediante un fichero JSON editable.
+- Conteo de todas las apariciones de cada tag y sus alias en `title` y `subtitle`.
+- Eliminación de duplicados en el catálogo de tags.
+- Exportación a JSON y CSV.
+- Informe CSV de tags sin equivalencia semántica configurada.
+- Pruebas automatizadas de las reglas principales.
 
-## 4. Principios de arquitectura
+### Fuera de alcance
 
-1. **Sin base de datos:** no utilizar SQLite, PostgreSQL, Redis, MongoDB ni otra base de datos.
-2. **JSON como artefacto principal:** `tag_trends.json` es la salida estructurada y el contrato de integración.
-3. **Ejecución programada:** GitHub Actions ejecuta periódicamente el pipeline.
-4. **Ejecución local reproducible:** el mismo comando debe poder ejecutarse localmente para desarrollo, pruebas y generación manual.
-5. **Sin servidor propio:** no introducir FastAPI, Flask ni servicios de backend para el MVP.
-6. **Sin almacenamiento de estado auxiliar:** no depender de bases de datos, ficheros de estado no versionados ni cachés del runner para recordar ejecuciones anteriores.
-7. **Histórico mediante Git:** cuando se necesite comparar con la ejecución anterior, leer el `tag_trends.json` versionado existente antes de sobrescribirlo. El historial de versiones del repositorio conserva las publicaciones anteriores.
-8. **Conectores desacoplados:** cada fuente debe poder activarse o desactivarse desde configuración.
-9. **Tolerancia a fallos:** la indisponibilidad de una fuente complementaria no debe impedir producir el resultado principal.
-10. **Trazabilidad:** los tags y acontecimientos deben incluir enlaces, medios, fechas y procedencia.
-11. **Configuración externa:** país, idioma, ventanas, pesos, umbrales y frecuencia se definen en configuración o en el workflow, no dispersos por el código.
-12. **Sin dependencia obligatoria de LLM:** la ingesta, normalización, resolución de entidades, agrupación y puntuación deben funcionar sin un modelo generativo.
-13. **Separación de consumidores:** el pipeline genera datos; el frontend y la aplicación de resumen deciden cómo presentarlos o consumirlos.
+No implementar en el MVP:
 
-## 5. Flujo de procesamiento
+- Extracción automática de tags nuevos a partir del contenido.
+- NER, Entity Linking o consultas a Wikidata.
+- LLM, IA generativa, embeddings o modelos de clasificación.
+- Clustering, relaciones semánticas automáticas o detección de tendencias.
+- Bases de datos, SQLite, caché persistente o almacenamiento remoto.
+- Scraping de las URL individuales de las noticias.
+- Interfaces web, dashboards o aplicaciones gráficas.
+- Clasificación temática o creación automática de categorías.
+
+No añadir estas capacidades salvo que el usuario amplíe expresamente el alcance.
+
+## 4. Reglas de normalización
+
+La normalización tendrá dos niveles independientes.
+
+### 4.1. Normalización técnica automática
+
+Debe realizarse sin configuración manual y aplicarse tanto a los tags como al texto en el que se buscan.
+
+Como mínimo:
+
+- Aplicar normalización Unicode (`NFKC` o una estrategia equivalente documentada).
+- Eliminar espacios iniciales y finales.
+- Convertir secuencias de espacios en blanco Unicode en un único espacio.
+- Comparar sin distinguir mayúsculas y minúsculas, preferiblemente mediante `casefold()`.
+- Ignorar diferencias de acentuación en la clave interna de búsqueda.
+- Tratar de forma uniforme los guiones y otros separadores de puntuación equivalentes.
+- Evitar coincidencias parciales dentro de otras palabras.
+
+La normalización usada para comparar no debe alterar innecesariamente la etiqueta legible que se exporta. Para tags sin equivalencia semántica, conservar una forma original limpia y estable como etiqueta visible. No aplicar `title()` de forma indiscriminada: podría alterar siglas y nombres propios.
+
+Ejemplos de equivalencia técnica esperada:
+
+- `Rusia`, ` RUSIA ` y `rusia` deben consolidarse.
+- `Guerra Rusia-Ucrania` y `Guerra Rusia - Ucrania` deben consolidarse.
+- Las diferencias de espacios repetidos no deben crear tags distintos.
+
+La normalización técnica no debe asumir que dos conceptos relacionados son equivalentes. Por ejemplo, `Europa` y `Unión Europea` son tags distintos.
+
+### 4.2. Normalización semántica mediante aliases.json
+
+Las equivalencias semánticas se mantienen manualmente en `config/aliases.json`. El formato será un objeto cuyo nombre de clave es la etiqueta canónica y cuyo valor es una lista de alias.
+
+Ejemplo:
+
+```json
+{
+  "Estados Unidos": [
+    "EEUU",
+    "EE. UU.",
+    "EE. UU",
+    "USA",
+    "U.S.A."
+  ],
+  "Inteligencia artificial": [
+    "IA",
+    "AI",
+    "Artificial Intelligence"
+  ],
+  "Guerra Rusia-Ucrania": [
+    "Guerra Rusia - Ucrania",
+    "Guerra de Rusia y Ucrania"
+  ]
+}
+```
+
+Reglas:
+
+- La clave siempre es el nombre canónico que se mostrará en los resultados.
+- El programa debe considerar también la propia clave canónica como una de las formas que debe buscar.
+- Los alias se comparan después de aplicar la normalización técnica.
+- Los alias no deben añadirse automáticamente al fichero: solo se incorporan mediante una modificación explícita de `aliases.json`.
+- Un alias no puede apuntar a dos nombres canónicos diferentes. Si se detecta un conflicto tras normalizar, detener el procesamiento con un error claro que identifique el alias y las claves en conflicto.
+- Las variantes técnicamente idénticas dentro de una misma equivalencia deben deduplicarse antes de contar.
+- No fusionar conceptos por mera relación temática. Por ejemplo, `Europa` no es alias de `Unión Europea`, ni `Rusia` es alias de `Guerra Rusia-Ucrania`.
+
+Cuando una etiqueta no tenga equivalencia semántica, utilizar su forma técnicamente normalizada como clave interna y conservar una etiqueta original limpia como nombre visible.
+
+## 5. Reglas de contabilización
+
+Para cada etiqueta canónica:
+
+- `title`: número de apariciones encontradas en el conjunto completo de campos `title`.
+- `subtitle`: número de apariciones encontradas en el conjunto completo de campos `subtitle`.
+- `total`: suma de `title` y `subtitle`.
+
+Se deben buscar la forma canónica y todos sus alias configurados. Para tags sin alias, se busca únicamente su propia forma normalizada.
+
+Reglas de búsqueda:
+
+- Contar todas las apariciones, no solo una aparición por noticia.
+- No distinguir mayúsculas y minúsculas.
+- No distinguir caracteres acentuados de sus equivalentes sin acento en la comparación.
+- Reconocer variantes de espacios y separadores cubiertas por la normalización técnica.
+- Exigir límites de palabra/frase para evitar falsos positivos. Por ejemplo, el tag `IA` no debe contar dentro de `familia`.
+- Contar coincidencias de frases completas, aunque estén seguidas o precedidas de signos de puntuación.
+- No contar coincidencias parciales de una etiqueta dentro de otra palabra.
+- Deduplicar las formas de búsqueda equivalentes de una misma etiqueta antes de contar.
+- Una aparición presente en `title` y también en `subtitle` cuenta una vez en cada campo. No eliminar duplicados entre campos: los contadores representan apariciones por campo.
+
+Los campos ausentes, nulos o no textuales de `title` y `subtitle` se tratarán como texto vacío. Si `tags` está ausente, es nulo o no es una lista, se tratará como lista vacía sin aviso. Las entradas de `tags` que sean nulas, vacías, no textuales o contengan solo espacios se ignorarán sin aviso.
+
+Si dos etiquetas canónicas diferentes coinciden con el mismo fragmento de texto, cada etiqueta puede contabilizar su propia coincidencia. No aplicar una exclusión global entre tags distintos.
+
+## 6. Formatos de salida
+
+Generar los siguientes ficheros en un directorio `data/`.
+
+### 6.1. `data/tag_dictionary.json`
+
+Objeto JSON en el que cada clave es el nombre canónico del tag y cada valor contiene sus contadores:
+
+```json
+{
+  "Unión Europea": {
+    "title": 2,
+    "subtitle": 14,
+    "total": 16
+  },
+  "Inteligencia artificial": {
+    "title": 5,
+    "subtitle": 9,
+    "total": 14
+  }
+}
+```
+
+Requisitos:
+
+- Codificación UTF-8.
+- Mantener caracteres españoles legibles (`ensure_ascii=False`).
+- JSON indentado para facilitar su lectura.
+- Ordenar las entradas por `total` descendente y, en caso de empate, por nombre canónico (`casefold()`).
+- Incluir tags aunque su frecuencia sea cero, siempre que procedan del campo `tags` de al menos una noticia.
+
+### 6.2. `data/tag_dictionary.csv`
+
+CSV tabular con estas columnas y en este orden:
 
 ```text
-ES-News-Topics JSON
-Google Trends (opcional)
-Wikimedia Pageviews (opcional)
-RSS institucional (opcional)
-          |
-          v
-      Collectors
-          |
-          v
- Validación y normalización
-          |
-          v
-  Deduplicación de noticias
-          |
-          v
- Extracción de tags y keywords
-          |
-          v
- NER + Entity Linking con Wikidata
-          |
-          v
- Normalización y agrupación semántica
-          |
-          v
- Cálculo de interés y evolución
-          |
-          +--------------------------+
-          |                          |
-          v                          v
- Ranking de tags             Detección de eventos
-          |                          |
-          +-------------+------------+
-                        |
-                        v
-           Construcción de tag_trends.json
-                        |
-                        v
-             GitHub Actions publica
-                        |
-             +----------+-----------+
-             |                      |
-             v                      v
-          Frontend          Aplicación de resúmenes
+tag,title,subtitle,total
 ```
 
-El ranking de tags y la detección de acontecimientos comparten las noticias y las entidades, pero son cálculos distintos. No se debe asumir que el tag con mayor frecuencia representa automáticamente el acontecimiento más importante.
+Debe utilizar codificación UTF-8 con BOM para compatibilidad con Excel y el mismo orden de clasificación que el JSON. Usar el módulo `csv` de la biblioteca estándar para escapar correctamente comas, comillas y saltos de línea.
 
-## 6. Reconocimiento y resolución de entidades
+### 6.3. `data/tags_to_review.csv`
 
-Separar dos tareas:
+Informe en codificación UTF-8 con BOM de tags observados que todavía no tienen equivalencia semántica explícita en `aliases.json`.
 
-- **NER:** detectar menciones de personas, organizaciones, lugares y otras entidades.
-- **Entity Linking:** decidir a qué entidad real corresponde cada mención.
-
-Tecnologías iniciales:
-
-- spaCy para NER en español y, cuando sea necesario, inglés.
-- Wikidata para identificadores QID, etiquetas, descripciones y alias.
-- Un diccionario en memoria construido durante la ejecución para reutilizar las resoluciones y alias ya consultados.
-- Sentence Transformers o técnicas de similitud para ayudar en la desambiguación contextual, como opción configurable.
-
-Proceso:
-
-1. Detectar la mención y conservar su texto original.
-2. Normalizar diferencias ortográficas irrelevantes sin destruir el texto original.
-3. Buscar primero en el diccionario de alias construido durante la ejecución.
-4. Si no existe coincidencia, consultar `wbsearchentities` de Wikidata.
-5. Recuperar etiquetas, descripciones, alias y propiedades útiles de los candidatos.
-6. Desambiguar mediante idioma, tipo de entidad, contexto y otras entidades presentes en el texto.
-7. Asignar QID solo cuando la confianza sea suficiente.
-8. Si existe ambigüedad, conservar la mención sin resolver; no asignar automáticamente el primer resultado.
-
-No utilizar coincidencias textuales aisladas como prueba de identidad. Por ejemplo, `Apple` puede referirse a una empresa o a una fruta.
-
-Utilizar la API de búsqueda de Wikidata para consultas textuales y reservar SPARQL para consultas estructuradas sobre entidades ya identificadas. Implementar pausas, timeout, un `User-Agent` identificable y tratamiento de errores. No es necesario mantener una caché persistente entre ejecuciones para el MVP.
-
-## 7. Normalización de tags y keywords
-
-El ranking debe combinar:
-
-1. Tags originales proporcionados por las noticias.
-2. Entidades reconocidas en titulares, subtítulos y texto disponible.
-3. Keywords o expresiones relevantes extraídas de titulares y contenido permitido.
-4. Señales de búsqueda de Google Trends, cuando estén disponibles.
-5. Entidades o páginas con aumentos de visitas en Wikimedia, cuando estén disponibles.
-
-La normalización debe:
-
-- Unificar mayúsculas/minúsculas, espacios, signos y variantes Unicode.
-- Resolver acentos y variantes ortográficas solo en campos auxiliares; conservar el texto original.
-- Unificar sinónimos y traducciones cuando representen el mismo concepto.
-- Mantener un nombre canónico legible para mostrar en el frontend.
-- Distinguir entidades, tags temáticos y keywords.
-- Reducir stopwords, nombres demasiado genéricos y términos sin valor informativo.
-- Evitar fusionar homónimos con significados diferentes.
-
-Mantener el diccionario de equivalencias y reglas de normalización en ficheros versionados del repositorio, por ejemplo `config/tag_aliases.yaml`. No se necesita una base de datos para ello.
-
-## 8. Agrupación de temas y acontecimientos
-
-Distinguir:
-
-- **Tag/keyword:** palabra o expresión que describe el contenido.
-- **Topic:** tema amplio que puede persistir en el tiempo.
-- **Event:** acontecimiento concreto, delimitado por contexto y tiempo.
-
-No agrupar todas las noticias que comparten una entidad. Que varios artículos mencionen al Gobierno, al BCE o a una empresa no significa que hablen del mismo acontecimiento.
-
-Combinar tags normalizados, entidades compartidas, similitud semántica y proximidad temporal. Los umbrales deben ser configurables y validarse con ejemplos reales.
-
-Sentence Transformers puede utilizarse para embeddings multilingües. El modelo, versión y licencia deben documentarse. El sistema básico debe poder ejecutarse con reglas, TF-IDF o similitud léxica si el modelo de embeddings no está instalado.
-
-Los identificadores de eventos deben ser estables entre ejecuciones cuando el acontecimiento sea el mismo. Pueden construirse mediante un hash de una representación canónica de título, entidades principales y fecha aproximada, evitando incluir valores que cambien en cada ejecución.
-
-## 9. Cálculo de interés y ranking
-
-Cada tag recibirá un `interest_score` normalizado entre 0 y 100. El cálculo inicial podrá combinar:
-
-- `article_count`: cantidad de artículos únicos asociados.
-- `mention_count`: frecuencia de menciones, con límites para evitar que un artículo largo domine.
-- `source_diversity`: número y diversidad de medios independientes.
-- `growth`: aceleración o aumento de cobertura frente a ventanas anteriores.
-- `recency`: proximidad temporal de las noticias.
-- `external_interest`: señales de Google Trends y Wikimedia, si están disponibles.
-- `semantic_relevance`: relevancia contextual del tag respecto a las noticias asociadas.
-
-Pesos iniciales orientativos:
-
-```yaml
-interest_weights:
-  article_count: 0.25
-  source_diversity: 0.20
-  growth: 0.20
-  recency: 0.15
-  external_interest: 0.10
-  semantic_relevance: 0.10
-```
-
-Los pesos deben sumar 1 y vivir en `config/config.yaml`. Deben calibrarse con datos reales. Si una fuente opcional no está disponible, recalcular los pesos sobre los indicadores disponibles o marcar el score como parcial; no tratar datos ausentes como cero.
-
-Controles de calidad:
-
-- Deduplicar artículos antes de contar.
-- No contar republicaciones como medios independientes.
-- Limitar el peso de tags genéricos.
-- No permitir que el volumen bruto sea el único factor.
-- Calcular `trend_direction` (`rising`, `stable`, `falling`) a partir de la evolución del interest_score`tag_trends.json` anterior con respecto al nuevo. Para ello se debe descargar en la URL: xxxxxxxx
-- Ordenar `tags` siempre por `interest_score` descendente; resolver empates de forma determinista.
-
-Si el histórico de ejecuciones es insuficiente, indicar que la variación no está disponible. No inventar crecimiento.
-
-## 10. Detección de noticias muy importantes y Breaking News
-
-El pipeline agrupará artículos en eventos y calculará al menos dos puntuaciones independientes:
-
-- `importance_score`: consecuencias e impacto potencial.
-- `confidence_score`: fiabilidad y corroboración de la evidencia.
-
-Para decidir urgencia, calcular también:
-
-- `growth_score`: aceleración de noticias dentro de ventanas temporales.
-- `source_diversity_score`: diversidad de fuentes independientes.
-
-Ventanas configurables iniciales: 15, 60, 360 y 1440 minutos.
-
-Usar una referencia estadística robusta —por ejemplo, mediana y MAD— cuando haya observaciones suficientes. Si no existe histórico, aplicar reglas de arranque y no afirmar que existe una anomalía estadística fiable.
-
-Un evento podrá aparecer en `priority_events` si supera el umbral de importancia configurado. `summary_recommended` solo será `true` si también alcanza el nivel mínimo de confianza y corroboración. Se puede definir una excepción para comunicados de fuentes primarias oficiales cuando el hecho esté dentro de su competencia.
-
-Como valores iniciales orientativos:
-
-```yaml
-priority_events:
-  min_importance_score: 80
-  min_confidence_score: 75
-  min_independent_sources: 6
-  allow_verified_primary_source_override: true
-```
-
-Los valores deben calibrarse con ejemplos históricos. Un evento importante pero poco corroborado puede mostrarse como `developing`, pero no debe recomendarse para un resumen factual definitivo.
-
-## 11. Contrato de salida: `tag_trends.json`
-
-### 11.1. Requisitos generales
-
-- El fichero se llamará exactamente `tag_trends.json`.
-- Se ubicará en la raíz del repositorio, salvo que una integración existente exija una ruta pública concreta.
-- Será JSON UTF-8 válido.
-- Tendrá `schema_version` para gestionar cambios compatibles.
-- Incluirá `generated_at` en ISO 8601 UTC.
-- Contendrá las fuentes usadas y su estado de ejecución.
-- `tags` estará siempre ordenado de mayor a menor `interest_score`.
-- `priority_events` contendrá los acontecimientos de mayor importancia y sus referencias a noticias.
-- No incluirá artículos completos ni cuerpos enteros de noticias.
-- Mantendrá enlaces a las fuentes originales.
-- No incluirá secretos, tokens ni credenciales.
-
-### 11.2. Estructura orientativa
-
-Debera ser la minima imprescindible para poder hacer funcionar la logica.
-
-## 12. GitHub Actions y actualización periódica
-
-GitHub Actions será el scheduler y entorno de ejecución del pipeline.
-
-Workflow previsto:
+Columnas mínimas:
 
 ```text
-.github/workflows/update-tag-trends.yml
+observed_tag,normalized_tag,status
 ```
 
-Debe:
+- Una fila por tag técnico distinto no cubierto por una clave canónica o alias configurado.
+- `observed_tag`: forma legible observada en la fuente.
+- `normalized_tag`: representación utilizada para comparaciones técnicas.
+- `status`: valor fijo `unreviewed`.
+- Ordenar alfabéticamente por `normalized_tag`.
+- Si todos los tags observados están cubiertos por `aliases.json`, generar igualmente el fichero con cabecera y sin filas.
 
-1. Activarse mediante `schedule` y `workflow_dispatch` para permitir ejecuciones manuales.
-2. Ejecutarse en la rama predeterminada.
-3. Hacer checkout del repositorio, incluido el `tag_trends.json` de la ejecución anterior.
-4. Preparar una versión de Python fijada por configuración del proyecto.
-5. Instalar dependencias.
-6. Ejecutar el comando de generación.
-7. Validar que el JSON nuevo cumple el esquema y los invariantes.
-8. No sobrescribir el último JSON válido si falla la descarga de la fuente principal, el resultado está vacío de forma anómala o no supera las validaciones.
-9. Publicar el fichero actualizado mediante un commit automatizado en la rama predeterminada, si el contenido ha cambiado.
-10. No provocar ejecuciones recursivas: el workflow no debe activarse por el commit que él mismo realiza.
+Este informe no debe inventar equivalencias ni sugerir fusiones automáticas. Su función es facilitar la revisión manual y la ampliación progresiva de `aliases.json`.
 
-Frecuencia inicial sugerida: cada 1 hora.
+## 7. Arquitectura y estructura recomendada
 
-## 13. Comparación temporal sin base de datos
+Mantener una arquitectura pequeña. No introducir capas, patrones o abstracciones que no aporten valor al alcance descrito.
 
-No debe introducirse una base de datos para comparar ejecuciones.
+Estructura objetivo:
 
-Antes de generar el nuevo fichero, el pipeline puede leer el `tag_trends.json` existente en el checkout. Utilizarlo como snapshot anterior para calcular:
+```text
+News_Intelligence/
+├── AGENTS.md
+├── README.md
+├── pyproject.toml
+├── config/
+│   └── aliases.json
+├── src/
+│   └── news_tags/
+│       ├── __init__.py
+│       ├── __main__.py
+│       ├── cli.py
+│       ├── loader.py
+│       ├── normalizer.py
+│       ├── counter.py
+│       └── exporter.py
+├── tests/
+│   ├── test_loader.py
+│   ├── test_normalizer.py
+│   ├── test_counter.py
+│   └── test_exporter.py
+└── data/
+```
 
-- Cambio de puntuación de interés por tag.
-- Cambio de posición en el ranking.
-- Tags nuevos, desaparecidos o en crecimiento.
-- Cambios de estado de acontecimientos.
-- Evolución de eventos ya identificados.
+Responsabilidades:
 
-El `tag_trends.json` publicado puede contener los campos de comparación de la última ejecución, como `previous_interest_score`, `score_change` y `trend_direction`.
+- `loader.py`: descargar el JSON, decodificarlo y validar la estructura mínima.
+- `normalizer.py`: normalización técnica, carga/validación de aliases y resolución de nombres canónicos.
+- `counter.py`: preparar las formas de búsqueda y calcular los contadores `title`, `subtitle` y `total`.
+- `exporter.py`: generar los tres ficheros de salida.
+- `cli.py`: coordinar el flujo y proporcionar una interfaz de línea de comandos sencilla.
+- `__main__.py`: permitir la ejecución mediante `python -m news_tags` delegando en `cli.py`.
 
-La detección de aceleración dentro de la ventana actual debe calcularse también con las fechas reales de publicación de los artículos. La comparación con el JSON anterior es una señal adicional, no un sustituto de las fechas ni de la corroboración.
+No duplicar reglas de normalización en varios módulos. Mantener una única implementación reutilizable.
 
-No crear ficheros de base de datos, históricos paralelos ni cachés persistentes en el runner. Si en el futuro se necesita un histórico más largo o granular, primero proponer una evolución explícita del contrato JSON; no introducir almacenamiento nuevo unilateralmente.
+## 8. Ejecución y configuración
 
-## 14. Configuración
+La aplicación debe poder ejecutarse desde la raíz del proyecto mediante un comando documentado en el README. Preferencia:
 
-Los parámetros deben definirse en `config/config.yaml`.
+```bash
+python -m news_tags
+```
 
-La configuración es una plantilla, no una obligación de activar todas las fuentes. El código debe validar tipos, rangos, pesos y disponibilidad de conectores al arrancar.
+Si se utiliza un `src/` layout, configurar correctamente el paquete en `pyproject.toml` para que ese comando funcione después de instalar el proyecto. También puede ofrecerse un comando de consola equivalente.
 
-Los alias y equivalencias de tags pueden mantenerse en `config/tag_aliases.yaml`, versionado junto al código.
+Requisitos de ejecución:
 
-## 16. Dependencias recomendadas
+- La URL de origen debe estar definida en un único punto de configuración, no repetida por varios módulos.
+- Permitir un timeout HTTP razonable.
+- Comprobar el código HTTP y mostrar errores comprensibles ante fallos de red, JSON inválido o estructura inesperada.
+- Cargar `config/aliases.json` desde una ruta estable relativa al proyecto, no desde el directorio de trabajo accidental.
+- Crear `data/` si no existe.
+- No sobrescribir los resultados hasta haber descargado, validado y procesado correctamente la entrada.
+- La ejecución debe ser repetible y producir los mismos resultados para la misma entrada y configuración.
 
-Se definen en el requirements.txt
+## 9. Dependencias y restricciones técnicas
 
-## 18. Calidad, pruebas y robustez
+- Utilizar Python 3.11 o superior.
+- Priorizar la biblioteca estándar de Python (`json`, `urllib`, `unicodedata`, `re`, `csv`, `argparse`, `pathlib`, `collections`, `logging`, etc.).
+- No añadir dependencias de ejecución externas para el MVP.
+- Se permite utilizar `pytest` como dependencia de desarrollo si se justifica; alternativamente, utilizar `unittest`.
+- No introducir frameworks web, bases de datos ni servicios de terceros.
+- Añadir type hints a funciones y estructuras públicas.
+- Mantener funciones pequeñas, con responsabilidades claras y nombres descriptivos.
+- Gestionar errores de entrada y red explícitamente; evitar capturar excepciones genéricas sin registrar contexto.
+- Utilizar `logging` o mensajes de CLI claros; evitar `print()` dispersos por la lógica de negocio.
 
-Todo conector debe:
+## 10. Pruebas obligatorias
 
-- Tener timeout de red.
-- Manejar errores HTTP, JSON inválido y cambios de esquema.
-- Aplicar reintentos limitados con backoff para fallos transitorios.
-- Respetar límites de frecuencia.
-- Registrar estado, duración y número de registros obtenidos.
-- Devolver resultados parciales o un error controlado sin detener otros conectores opcionales.
+Las pruebas deben utilizar fixtures locales y no depender de la disponibilidad de GitHub ni de la red.
 
-Pruebas mínimas:
+Cubrir como mínimo:
 
-- JSON de entrada válido, vacío, incompleto y con registros mal formados.
-- Campos opcionales ausentes o nulos.
-- Fechas con formatos y zonas horarias diferentes.
-- Deduplicación exacta y aproximada.
-- Normalización de tags, sinónimos y variantes lingüísticas.
-- Resolución y desambiguación de entidades Wikidata.
-- Agrupación de noticias de un mismo acontecimiento frente a acontecimientos diferentes.
-- Cálculo de ranking y desempates deterministas.
-- Recalcular pesos cuando una fuente opcional no está disponible.
-- Comparación con el `tag_trends.json` anterior.
-- Detección de crecimiento y falsos positivos de Breaking News.
-- Validación del esquema y orden descendente de `tags`.
-- Comportamiento ante caída o datos obsoletos de la fuente principal.
-- Conservación del último JSON válido cuando falle la generación.
+### Normalización técnica
 
-Las pruebas unitarias no deben depender de Internet. Utilizar fixtures locales y respuestas simuladas. Reservar las pruebas online para ejecuciones explícitas.
+- Diferencias de mayúsculas/minúsculas.
+- Espacios iniciales, finales y repetidos.
+- Diferencias entre caracteres acentuados y no acentuados.
+- Variantes de guiones y espacios alrededor de guiones.
+- Deduplicación de tags técnicamente equivalentes.
+- Conservación de una etiqueta visible legible.
 
-## 19. Reglas de desarrollo para agentes de código
+### Normalización semántica
 
-Al trabajar en este repositorio:
+- Resolución de varios alias al mismo nombre canónico.
+- Búsqueda de la forma canónica además de sus alias.
+- Detección de alias duplicados que apuntan a canónicos distintos.
+- No fusionar conceptos distintos que solo están relacionados.
+- Funcionamiento con `aliases.json` vacío.
 
-1. Leer primero `docs/constitution.md` este `AGENTS.md`, el `README.md`, la configuración y el código existente.
-2. Inspeccionar una muestra real del JSON de ES-News-Topics y validar su esquema antes de fijar contratos internos.
-3. No introducir SQLite, bases de datos, Redis, almacenamiento externo ni históricos paralelos.
-4. Mantener `tag_trends.json` como salida principal y contrato estable para los consumidores.
-5. Implementar primero el flujo mínimo con ES-News-Topics, normalización de tags, ranking y validación del JSON.
-6. No declarar un evento como `breaking` sin aplicar criterios de novedad, velocidad, diversidad, actualidad y corroboración.
-7. Mantener separadas importancia, urgencia y confianza.
-8. Conservar enlaces y procedencia para que los consumidores puedan verificar los resultados.
-9. Añadir o actualizar pruebas cuando cambie la normalización, el clustering, el scoring, la detección o el esquema JSON.
-10. Mantener pesos, umbrales, ventanas, conectores y límites configurables.
-11. No generar resúmenes editoriales ni publicar contenido desde este pipeline: debe ofrecer datos estructurados a la aplicación consumidora.
-12. Actualizar el README cuando cambien instalación, configuración, comandos, fuentes, esquema o workflow.
-13. Al finalizar cada cambio, indicar archivos modificados, decisiones, pruebas ejecutadas y limitaciones conocidas.
+### Conteo
+
+- Varias apariciones del mismo tag en un `title`.
+- Apariciones en varios `title` y `subtitle`.
+- Cálculo correcto de `total`.
+- Búsqueda sin distinguir mayúsculas ni acentos.
+- Coincidencias de frases completas y rechazo de coincidencias dentro de otras palabras (por ejemplo, `IA` dentro de `familia`).
+- Conteo de alias y forma canónica sin duplicar una misma forma normalizada.
+- Campos ausentes o nulos.
+- Tag presente en la lista `tags` pero no encontrado en los textos: debe aparecer con contadores a cero.
+
+### Entrada y exportación
+
+- JSON válido con varias noticias.
+- JSON inválido o estructura raíz inesperada.
+- Campos `tags` ausentes, nulos o de tipo incorrecto.
+- Generación de JSON y CSV con acentos y caracteres especiales.
+- Orden por frecuencia y desempate alfabético.
+- Generación del informe de revisión vacío y no vacío.
+
+## 11. Criterios de aceptación
+
+El MVP se considera terminado cuando:
+
+1. Descarga correctamente el JSON de la URL configurada.
+2. Extrae únicamente los tags de `tags` y utiliza únicamente `title` y `subtitle` para los conteos.
+3. Consolida duplicados mediante normalización técnica.
+4. Consolida alias semánticos configurados en `aliases.json`.
+5. No fusiona automáticamente conceptos por similitud o relación temática.
+6. Busca las formas canónicas y sus alias como frases completas en todas las noticias.
+7. Calcula correctamente los contadores `title`, `subtitle` y `total`.
+8. Genera `tag_dictionary.json`, `tag_dictionary.csv` y `tags_to_review.csv`.
+9. Funciona sin API keys, modelos, bases de datos ni dependencias de ejecución externas.
+10. Incluye pruebas automatizadas que cubren las reglas obligatorias.
+11. Incluye instrucciones suficientes en `README.md` para instalar, configurar aliases y ejecutar el programa.
+
+## 12. Forma de trabajo del agente de programación
+
+Antes de implementar:
+
+1. Inspeccionar el repositorio y respetar los archivos y convenciones existentes.
+2. Comprobar la estructura real del JSON de origen usando una muestra o fixture; no asumir que todas las noticias tienen todos los campos.
+3. Proponer un plan breve y señalar cualquier contradicción con este documento.
+4. Mantener el alcance del MVP. No añadir funcionalidades no solicitadas.
+
+Durante la implementación:
+
+1. Implementar primero la normalización técnica y sus pruebas.
+2. Añadir después la resolución de aliases y validar conflictos.
+3. Implementar el conteo global y sus pruebas.
+4. Implementar las exportaciones.
+5. Integrar todo mediante la CLI.
+6. Actualizar el README con las instrucciones reales de ejecución.
+
+Al finalizar:
+
+1. Ejecutar toda la batería de pruebas.
+2. Ejecutar el programa con un fixture local representativo.
+3. Verificar que se producen los tres ficheros de salida y que sus recuentos son coherentes.
+4. Informar de los archivos creados o modificados, las pruebas ejecutadas y cualquier limitación conocida.
+
+Si una decisión no está especificada, elegir la opción más sencilla que respete este documento. No introducir dependencias o complejidad adicional sin una justificación concreta.
