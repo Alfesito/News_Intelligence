@@ -145,7 +145,10 @@ Cuando una etiqueta no tenga equivalencia semántica, utilizar su forma técnica
 - `mas`, que incluye `más`;
 - `anos`;
 - `años`;
-- `sobre`.
+- `sobre`;
+- `dos`;
+- `primera`;
+- `electoral`.
 
 Las variantes de mayúsculas, minúsculas, acentos y espacios contempladas por `normalizar_clave` se comparan tras normalización. No se excluyen tags que solo contengan estas palabras dentro de una frase o de otra palabra. Los tags excluidos no entran en el catálogo, no se buscan en `title`/`subtitle`, no generan contadores ni aparecen en `tags_to_review`.
 
@@ -341,7 +344,7 @@ Cubrir como mínimo:
 - Conteo de alias y forma canónica sin duplicar una misma forma normalizada.
 - Campos ausentes o nulos.
 - Tag no excluido presente en la lista `tags` pero no encontrado en los textos: debe aparecer con contadores a cero.
-- Los tags normalizados incluidos en `TAGS_EXCLUIDOS`, como `qué`, `una`, `más`, `anos`, `años` y `sobre`, no aparecen en el diccionario ni en la revisión, aunque existan en `tags`, `title` o `subtitle`.
+- Los tags normalizados incluidos en `TAGS_EXCLUIDOS`, como `qué`, `una`, `más`, `anos`, `años`, `sobre`, `dos`, `primera` y `electoral`, no aparecen en el diccionario ni en la revisión, aunque existan en `tags`, `title` o `subtitle`.
 - Una noticia con menos de 24 horas aporta sus tags no excluidos y sus apariciones; una noticia con más de 24 horas no aporta ninguna, aunque contenga formas conocidas.
 - Solo contribuyen noticias con `scraped_at` válido dentro de las últimas 24 horas; las antiguas, futuras, ausentes o no válidas no aportan tags, textos ni conteos.
 - Una noticia con `scraped_at` antiguo o no válido no provoca error si el resto de la estructura es válida; no se utiliza `date` como sustituto.

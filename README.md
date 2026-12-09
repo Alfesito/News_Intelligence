@@ -62,7 +62,7 @@ No se usan `body`, `newspaper`, `author`, `url`, `image`, `date`, `hash`, ni otr
 
 ### Filtro local explícito
 
-`TAGS_EXCLUIDOS`, en `src/news_tags/counter.py`, es un conjunto explícito de formas normalizadas que no deben aparecer como tags. Actualmente excluye `que` (`qué`), `una`, `mas` (`más`), `anos`, `años` y `sobre`. El filtro se aplica después de resolver aliases canónicos, usando `normalizar_clave(nombre_salida)`. Los tags excluidos no entran en `tag_dictionary`, no se buscan en `title`/`subtitle`, no generan contadores y no aparecen en `tags_to_review`. No se excluyen frases u otras palabras que solo contengan esas formas. Las variantes técnicas contempladas por `normalizar_clave`, como capitalización, acentos y espacios, se comparan tras normalización.
+`TAGS_EXCLUIDOS`, en `src/news_tags/counter.py`, es un conjunto explícito de formas normalizadas que no deben aparecer como tags. Actualmente excluye `que` (`qué`), `una`, `mas` (`más`), `anos`, `años`, `sobre`, `dos`, `primera` y `electoral`. El filtro se aplica después de resolver aliases canónicos, usando `normalizar_clave(nombre_salida)`. Los tags excluidos no entran en `tag_dictionary`, no se buscan en `title`/`subtitle`, no generan contadores y no aparecen en `tags_to_review`. No se excluyen frases u otras palabras que solo contengan esas formas. Las variantes técnicas contempladas por `normalizar_clave`, como capitalización, acentos y espacios, se comparan tras normalización.
 
 ### Conteo
 

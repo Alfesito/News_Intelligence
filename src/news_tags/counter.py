@@ -44,6 +44,9 @@ TAGS_EXCLUIDOS: Final[frozenset[str]] = frozenset(
         "anos",
         "años",
         "sobre",
+        "dos",
+        "primera",
+        "electoral",
     }
 )
 
