@@ -58,7 +58,7 @@ def test_filtro_local_excluye_tags_indicados_con_normalizacion() -> None:
                     "electoral",
                     "ELECTORAL",
                     "Rusia",
-                    "una cosa",
+                    "Rusia una cosa",
                 ],
                 "qué una más años sobre Rusia",
                 "que una mas anos años sobre Rusia",
@@ -67,10 +67,41 @@ def test_filtro_local_excluye_tags_indicados_con_normalizacion() -> None:
         {},
     )
 
-    assert set(resultado.diccionario) == {"Rusia", "una cosa"}
+    assert set(resultado.diccionario) == {"Rusia", "Rusia una cosa"}
     assert resultado.diccionario["Rusia"] == {"title": 1, "subtitle": 1, "total": 2}
-    assert resultado.diccionario["una cosa"] == {"title": 0, "subtitle": 0, "total": 0}
-    assert {fila["observed_tag"] for fila in resultado.revision} == {"Rusia", "una cosa"}
+    assert resultado.diccionario["Rusia una cosa"] == {"title": 0, "subtitle": 0, "total": 0}
+    assert {fila["observed_tag"] for fila in resultado.revision} == {"Rusia", "Rusia una cosa"}
+
+
+def test_filtro_local_excluye_cualquier_tag_con_primera_letra_minuscula() -> None:
+    resultado = procesar_noticias(
+        [
+            n(
+                [
+                    "dos",
+                    "otroTag",
+                    "otro tag",
+                    "ámbito",
+                    "ñandú",
+                    "café",
+                    "(auxiliar)",
+                    "¿qué pasa?",
+                    "123 ejemplo",
+                    "Rusia",
+                    "Una cosa",
+                    "Rusia una cosa",
+                    "123",
+                    "¿Qué pasa?",
+                ],
+                "",
+                "",
+            )
+        ],
+        {},
+    )
+
+    assert set(resultado.diccionario) == {"Rusia", "Una cosa", "Rusia una cosa", "123", "¿Qué pasa?"}
+    assert {fila["observed_tag"] for fila in resultado.revision} == set(resultado.diccionario)
 
 
 def test_alias_y_canonica_buscan_sin_duplicar_forma_normalizada() -> None:
@@ -281,14 +312,14 @@ def test_informe_unreviewed_vacio_y_no_vacio() -> None:
 def test_orden_por_total_desc_y_nombre_casefold() -> None:
     resultado = procesar_noticias(
         [
-            n(["zeta", "Rusia", "España", "alfa"], "Rusia Rusia España zeta alfa", ""),
+            n(["Zeta", "Rusia", "España", "Alfa"], "Rusia Rusia España zeta alfa", ""),
             n(["Rusia", "España"], "Rusia España", "Rusia España"),
-            n(["alfa"], "", ""),
+            n(["Alfa"], "", ""),
         ],
         {},
     )
 
-    assert list(resultado.diccionario) == ["Rusia", "España", "alfa", "zeta"]
+    assert list(resultado.diccionario) == ["Rusia", "España", "Alfa", "Zeta"]
 
 
 def test_repetible_no_acumula_y_no_usa_resultados_anteriores() -> None:

@@ -138,7 +138,7 @@ Cuando una etiqueta no tenga equivalencia semántica, utilizar su forma técnica
 
 ### 4.3. Filtro local explícito
 
-`TAGS_EXCLUIDOS`, en `src/news_tags/counter.py`, contiene formas normalizadas que no deben aparecer como tags. El filtro se aplica a `normalizar_clave(nombre_salida)`, después de resolver aliases canónicos. Las formas excluidas actuales son:
+`TAGS_EXCLUIDOS`, en `src/news_tags/counter.py`, contiene formas normalizadas adicionales que no deben aparecer como tags. `_tag_excluido(nombre_salida)` se aplica después de resolver aliases canónicos. Un tag se excluye si `normalizar_clave(nombre_salida)` pertenece a `TAGS_EXCLUIDOS` **o** `_empieza_por_minuscula(nombre_salida)`. Esta última condición excluye todo tag cuyo primer carácter alfabético esté en minúscula. Las formas incluidas expresamente en `TAGS_EXCLUIDOS` son:
 
 - `que`, que incluye `qué`;
 - `una`;
@@ -150,7 +150,7 @@ Cuando una etiqueta no tenga equivalencia semántica, utilizar su forma técnica
 - `primera`;
 - `electoral`.
 
-Las variantes de mayúsculas, minúsculas, acentos y espacios contempladas por `normalizar_clave` se comparan tras normalización. No se excluyen tags que solo contengan estas palabras dentro de una frase o de otra palabra. Los tags excluidos no entran en el catálogo, no se buscan en `title`/`subtitle`, no generan contadores ni aparecen en `tags_to_review`.
+Para las formas incluidas explícitamente, las variantes de mayúsculas, minúsculas, acentos y espacios contempladas por `normalizar_clave` se comparan tras normalización. No se excluyen por coincidencia parcial palabras interiores; la exclusión por minúscula inicial mira la primera letra del tag completo. Los tags excluidos no entran en el catálogo, no se buscan en `title`/`subtitle`, no generan contadores ni aparecen en `tags_to_review`.
 
 ## 5. Reglas de contabilización
 
@@ -207,7 +207,7 @@ Requisitos:
 - Mantener caracteres españoles legibles (`ensure_ascii=False`).
 - JSON indentado para facilitar su lectura.
 - Ordenar las entradas por `total` descendente y, en caso de empate, por nombre canónico (`casefold()`).
-- Incluir tags aunque su frecuencia sea cero, siempre que procedan del campo `tags` de al menos una noticia, excepto los excluidos por `TAGS_EXCLUIDOS`.
+- Incluir tags aunque su frecuencia sea cero, siempre que procedan del campo `tags` de al menos una noticia, excepto los excluidos por `_tag_excluido`.
 
 ### 6.2. `data/tag_dictionary.csv`
 
@@ -344,7 +344,7 @@ Cubrir como mínimo:
 - Conteo de alias y forma canónica sin duplicar una misma forma normalizada.
 - Campos ausentes o nulos.
 - Tag no excluido presente en la lista `tags` pero no encontrado en los textos: debe aparecer con contadores a cero.
-- Los tags normalizados incluidos en `TAGS_EXCLUIDOS`, como `qué`, `una`, `más`, `anos`, `años`, `sobre`, `dos`, `primera` y `electoral`, no aparecen en el diccionario ni en la revisión, aunque existan en `tags`, `title` o `subtitle`.
+- Los tags excluidos por `_tag_excluido`, incluidos `qué`, `una`, `más`, `anos`, `años`, `sobre`, `dos`, `primera`, `electoral`, cualquier tag con primera letra minúscula y los incluidos en `TAGS_EXCLUIDOS`, no aparecen en el diccionario ni en la revisión, aunque existan en `tags`, `title` o `subtitle`.
 - Una noticia con menos de 24 horas aporta sus tags no excluidos y sus apariciones; una noticia con más de 24 horas no aporta ninguna, aunque contenga formas conocidas.
 - Solo contribuyen noticias con `scraped_at` válido dentro de las últimas 24 horas; las antiguas, futuras, ausentes o no válidas no aportan tags, textos ni conteos.
 - Una noticia con `scraped_at` antiguo o no válido no provoca error si el resto de la estructura es válida; no se utiliza `date` como sustituto.

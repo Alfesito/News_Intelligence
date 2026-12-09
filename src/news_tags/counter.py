@@ -36,6 +36,7 @@ class ResultadoDiccionario:
 
 
 # Filtro local explícito, aplicado a la forma normalizada del tag de salida.
+# Además se excluyen todos los tags cuya primera letra sea minúscula.
 TAGS_EXCLUIDOS: Final[frozenset[str]] = frozenset(
     {
         "que",  # incluye qué/que
@@ -53,6 +54,22 @@ TAGS_EXCLUIDOS: Final[frozenset[str]] = frozenset(
 
 def _contadores_vacios() -> Contadores:
     return {"title": 0, "subtitle": 0, "total": 0}
+
+
+def _empieza_por_minuscula(texto: str) -> bool:
+    """Indica si el primer carácter alfabético está en minúscula."""
+
+    for caracter in texto:
+        if caracter.islower():
+            return True
+        if caracter.isupper():
+            return False
+    return False
+
+
+def _tag_excluido(nombre_salida: str) -> bool:
+    clave = normalizar_clave(nombre_salida)
+    return clave in TAGS_EXCLUIDOS or _empieza_por_minuscula(nombre_salida)
 
 
 def _compilar_patron(formas: list[str]) -> re.Pattern[str]:
@@ -99,7 +116,7 @@ def procesar_noticias(
             else:
                 nombre_salida = tag_limpio
 
-            if normalizar_clave(nombre_salida) in TAGS_EXCLUIDOS:
+            if _tag_excluido(nombre_salida):
                 continue
 
             if nombre_canonico is not None:

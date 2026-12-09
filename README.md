@@ -53,7 +53,7 @@ Primero se filtran las noticias por tiempo. Solo se incluyen entradas con `scrap
 
 Para cada noticia incluida solo se usan:
 
-- `tags`: etiquetas válidas ya proporcionadas; lista ausente, nula o mal tipada se trata como lista vacía; entradas nulas, vacías, no textuales o solo espacios se ignoran; entradas repetidas se deduplican tras normalización. Los tags cuya clave normalizada de salida pertenece a `TAGS_EXCLUIDOS` se omiten.
+- `tags`: etiquetas válidas ya proporcionadas; lista ausente, nula o mal tipada se trata como lista vacía; entradas nulas, vacías, no textuales o solo espacios se ignoran; entradas repetidas se deduplican tras normalización. Los tags rechazados por `_tag_excluido` se omiten.
 - `title`: texto de búsqueda; ausente, nulo, no textual o vacío se trata como `""`.
 - `subtitle`: texto de búsqueda; ausente, nulo, no textual o vacío se trata como `""`.
 - `scraped_at`: se usa únicamente para la ventana temporal de 24 horas, no para calcular frecuencias ni crear, clasificar o canonicalizar tags.
@@ -62,11 +62,11 @@ No se usan `body`, `newspaper`, `author`, `url`, `image`, `date`, `hash`, ni otr
 
 ### Filtro local explícito
 
-`TAGS_EXCLUIDOS`, en `src/news_tags/counter.py`, es un conjunto explícito de formas normalizadas que no deben aparecer como tags. Actualmente excluye `que` (`qué`), `una`, `mas` (`más`), `anos`, `años`, `sobre`, `dos`, `primera` y `electoral`. El filtro se aplica después de resolver aliases canónicos, usando `normalizar_clave(nombre_salida)`. Los tags excluidos no entran en `tag_dictionary`, no se buscan en `title`/`subtitle`, no generan contadores y no aparecen en `tags_to_review`. No se excluyen frases u otras palabras que solo contengan esas formas. Las variantes técnicas contempladas por `normalizar_clave`, como capitalización, acentos y espacios, se comparan tras normalización.
+`_tag_excluido`, en `src/news_tags/counter.py`, es el filtro local explícito. Un tag no puede aparecer si `normalizar_clave(nombre_salida)` pertenece a `TAGS_EXCLUIDOS` **o** si `_empieza_por_minuscula(nombre_salida)`. Por tanto se excluyen **todos los tags cuya primera letra/carácter alfabético sea minúscula**, además de `que` (`qué`), `una`, `mas` (`más`), `anos`, `años`, `sobre`, `dos`, `primera`, `electoral` y las formas incluidas en `TAGS_EXCLUIDOS`. El filtro se aplica después de resolver aliases canónicos. Los tags excluidos no entran en `tag_dictionary`, no se buscan en `title`/`subtitle`, no generan contadores y no aparecen en `tags_to_review`. La exclusión por minúscula inicial no busca palabras interiores; los tags con primera letra mayúscula que contengan formas excluidas no se rechazan por esa coincidencia. Las variantes técnicas contempladas por `normalizar_clave`, como capitalización, acentos y espacios, se comparan tras normalización para las formas incluidas explícitamente.
 
 ### Conteo
 
-Cada tag observado en `tags` de una noticia incluida, canonicalizado mediante aliases, aparece en el resultado aunque tenga contadores cero, salvo los excluidos por `TAGS_EXCLUIDOS`. Se incluyen tags sin alias con su primera forma limpia observada; claves canónicas no observadas no se incluyen solo por estar configuradas. Los tags y textos de noticias antiguas, futuras, sin `scraped_at` válido o fuera de las últimas 24 horas no contribuyen.
+Cada tag observado en `tags` de una noticia incluida, canonicalizado mediante aliases, aparece en el resultado aunque tenga contadores cero, salvo los excluidos por `_tag_excluido`. Se incluyen tags sin alias con su primera forma limpia observada; claves canónicas no observadas no se incluyen solo por estar configuradas. Los tags y textos de noticias antiguas, futuras, sin `scraped_at` válido o fuera de las últimas 24 horas no contribuyen.
 
 Para todas las noticias incluidas se buscan la forma canónica y sus aliases en `title` y `subtitle`, como palabras/frases completas. Se cuentan todas las apariciones, no solo una por noticia. No se distingue capitalización, acentos cubiertos, espacios repetidos, espacios alrededor de guiones, guiones Unicode equivalentes ni puntuación externa. No se cuentan coincidencias dentro de otra palabra; por ejemplo, `IA` no coincide en `familia`.
 
