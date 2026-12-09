@@ -2,7 +2,7 @@ from __future__ import annotations
 
 import re
 from dataclasses import dataclass
-from typing import TypeAlias, TypedDict
+from typing import Final, TypeAlias, TypedDict
 
 from news_tags.loader import NoticiaValidada
 from news_tags.normalizer import (
@@ -33,6 +33,19 @@ EntradaDiccionario: TypeAlias = tuple[AliasCanonico, Contadores]
 class ResultadoDiccionario:
     diccionario: dict[str, Contadores]
     revision: list[EntradaRevision]
+
+
+# Filtro local explícito, aplicado a la forma normalizada del tag de salida.
+TAGS_EXCLUIDOS: Final[frozenset[str]] = frozenset(
+    {
+        "que",  # incluye qué/que
+        "una",
+        "mas",  # incluye más/mas
+        "anos",
+        "años",
+        "sobre",
+    }
+)
 
 
 def _contadores_vacios() -> Contadores:
@@ -78,13 +91,19 @@ def procesar_noticias(
             nombre_canonico = mapa.por_forma.get(clave_observada)
             if nombre_canonico is not None:
                 nombre_salida = nombre_canonico
-                formas_por_salida[nombre_salida] = list(
-                    mapa.formas_por_canonico[nombre_canonico]
-                )
             elif clave_observada in salida_por_clave:
                 nombre_salida = salida_por_clave[clave_observada]
             else:
                 nombre_salida = tag_limpio
+
+            if normalizar_clave(nombre_salida) in TAGS_EXCLUIDOS:
+                continue
+
+            if nombre_canonico is not None:
+                formas_por_salida[nombre_salida] = list(
+                    mapa.formas_por_canonico[nombre_canonico]
+                )
+            elif clave_observada not in salida_por_clave:
                 salida_por_clave[clave_observada] = nombre_salida
                 formas_por_salida[nombre_salida] = [clave_observada]
                 revision_pendiente[clave_observada] = {

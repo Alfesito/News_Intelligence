@@ -49,6 +49,7 @@ El análisis es global: cada tag se busca en los campos `title` y `subtitle` de 
 - Normalización semántica mediante un fichero JSON editable.
 - Conteo de todas las apariciones de cada tag y sus alias en `title` y `subtitle` de las noticias de menos de 24 horas.
 - Eliminación de duplicados en el catálogo de tags.
+- Filtro local explícito de tags no deseados.
 - Exportación a JSON y CSV.
 - Informe CSV de tags sin equivalencia semántica configurada.
 - Pruebas automatizadas de las reglas principales.
@@ -135,6 +136,19 @@ Reglas:
 
 Cuando una etiqueta no tenga equivalencia semántica, utilizar su forma técnicamente normalizada como clave interna y conservar una etiqueta original limpia como nombre visible.
 
+### 4.3. Filtro local explícito
+
+`TAGS_EXCLUIDOS`, en `src/news_tags/counter.py`, contiene formas normalizadas que no deben aparecer como tags. El filtro se aplica a `normalizar_clave(nombre_salida)`, después de resolver aliases canónicos. Las formas excluidas actuales son:
+
+- `que`, que incluye `qué`;
+- `una`;
+- `mas`, que incluye `más`;
+- `anos`;
+- `años`;
+- `sobre`.
+
+Las variantes de mayúsculas, minúsculas, acentos y espacios contempladas por `normalizar_clave` se comparan tras normalización. No se excluyen tags que solo contengan estas palabras dentro de una frase o de otra palabra. Los tags excluidos no entran en el catálogo, no se buscan en `title`/`subtitle`, no generan contadores ni aparecen en `tags_to_review`.
+
 ## 5. Reglas de contabilización
 
 Para cada etiqueta canónica, considerando únicamente noticias con menos de 24 horas:
@@ -190,7 +204,7 @@ Requisitos:
 - Mantener caracteres españoles legibles (`ensure_ascii=False`).
 - JSON indentado para facilitar su lectura.
 - Ordenar las entradas por `total` descendente y, en caso de empate, por nombre canónico (`casefold()`).
-- Incluir tags aunque su frecuencia sea cero, siempre que procedan del campo `tags` de al menos una noticia.
+- Incluir tags aunque su frecuencia sea cero, siempre que procedan del campo `tags` de al menos una noticia, excepto los excluidos por `TAGS_EXCLUIDOS`.
 
 ### 6.2. `data/tag_dictionary.csv`
 
@@ -204,7 +218,7 @@ Debe utilizar codificación UTF-8 con BOM para compatibilidad con Excel y el mis
 
 ### 6.3. `data/tags_to_review.csv`
 
-Informe en codificación UTF-8 con BOM de tags observados que todavía no tienen equivalencia semántica explícita en `aliases.json`.
+Informe en codificación UTF-8 con BOM de tags observados no excluidos que todavía no tienen equivalencia semántica explícita en `aliases.json`.
 
 Columnas mínimas:
 
@@ -212,12 +226,12 @@ Columnas mínimas:
 observed_tag,normalized_tag,status
 ```
 
-- Una fila por tag técnico distinto no cubierto por una clave canónica o alias configurado.
+- Una fila por tag técnico distinto no excluido y no cubierto por una clave canónica o alias configurado.
 - `observed_tag`: forma legible observada en la fuente.
 - `normalized_tag`: representación utilizada para comparaciones técnicas.
 - `status`: valor fijo `unreviewed`.
 - Ordenar alfabéticamente por `normalized_tag`.
-- Si todos los tags observados están cubiertos por `aliases.json`, generar igualmente el fichero con cabecera y sin filas.
+- Si todos los tags observados están excluidos o cubiertos por `aliases.json`, generar igualmente el fichero con cabecera y sin filas.
 
 Este informe no debe inventar equivalencias ni sugerir fusiones automáticas. Su función es facilitar la revisión manual y la ampliación progresiva de `aliases.json`.
 
@@ -326,10 +340,11 @@ Cubrir como mínimo:
 - Coincidencias de frases completas y rechazo de coincidencias dentro de otras palabras (por ejemplo, `IA` dentro de `familia`).
 - Conteo de alias y forma canónica sin duplicar una misma forma normalizada.
 - Campos ausentes o nulos.
-- Tag presente en la lista `tags` pero no encontrado en los textos: debe aparecer con contadores a cero.
+- Tag no excluido presente en la lista `tags` pero no encontrado en los textos: debe aparecer con contadores a cero.
+- Los tags normalizados incluidos en `TAGS_EXCLUIDOS`, como `qué`, `una`, `más`, `anos`, `años` y `sobre`, no aparecen en el diccionario ni en la revisión, aunque existan en `tags`, `title` o `subtitle`.
+- Una noticia con menos de 24 horas aporta sus tags no excluidos y sus apariciones; una noticia con más de 24 horas no aporta ninguna, aunque contenga formas conocidas.
 - Solo contribuyen noticias con `scraped_at` válido dentro de las últimas 24 horas; las antiguas, futuras, ausentes o no válidas no aportan tags, textos ni conteos.
 - Una noticia con `scraped_at` antiguo o no válido no provoca error si el resto de la estructura es válida; no se utiliza `date` como sustituto.
-- Una noticia con menos de 24 horas aporta sus tags y sus apariciones; una noticia con más de 24 horas no aporta ninguna, aunque contenga formas conocidas.
 
 ### Entrada y exportación
 

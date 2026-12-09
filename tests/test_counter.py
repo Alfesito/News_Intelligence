@@ -34,6 +34,38 @@ def test_entrada_vacia_y_sin_tags() -> None:
     assert procesar_noticias([n([], "Rusia", "Rusia")], {}).diccionario == {}
 
 
+def test_filtro_local_excluye_tags_indicados_con_normalizacion() -> None:
+    resultado = procesar_noticias(
+        [
+            n(
+                [
+                    "qué",
+                    " QUE ",
+                    "una",
+                    "UNA",
+                    "más",
+                    "MAS",
+                    "años",
+                    "AÑOS",
+                    "anos",
+                    "sobre",
+                    "Sobre",
+                    "Rusia",
+                    "una cosa",
+                ],
+                "qué una más años sobre Rusia",
+                "que una mas anos años sobre Rusia",
+            )
+        ],
+        {},
+    )
+
+    assert set(resultado.diccionario) == {"Rusia", "una cosa"}
+    assert resultado.diccionario["Rusia"] == {"title": 1, "subtitle": 1, "total": 2}
+    assert resultado.diccionario["una cosa"] == {"title": 0, "subtitle": 0, "total": 0}
+    assert {fila["observed_tag"] for fila in resultado.revision} == {"Rusia", "una cosa"}
+
+
 def test_alias_y_canonica_buscan_sin_duplicar_forma_normalizada() -> None:
     aliases = {
         "Estados Unidos": ["EEUU", "EE. UU.", "EE. UU", "USA", "U.S.A.", "Estados Unidos", "EEUU"],

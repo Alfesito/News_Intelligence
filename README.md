@@ -53,16 +53,20 @@ Primero se filtran las noticias por tiempo. Solo se incluyen entradas con `scrap
 
 Para cada noticia incluida solo se usan:
 
-- `tags`: etiquetas válidas ya proporcionadas; lista ausente, nula o mal tipada se trata como lista vacía; entradas nulas, vacías, no textuales o solo espacios se ignoran; entradas repetidas se deduplican tras normalización.
+- `tags`: etiquetas válidas ya proporcionadas; lista ausente, nula o mal tipada se trata como lista vacía; entradas nulas, vacías, no textuales o solo espacios se ignoran; entradas repetidas se deduplican tras normalización. Los tags cuya clave normalizada de salida pertenece a `TAGS_EXCLUIDOS` se omiten.
 - `title`: texto de búsqueda; ausente, nulo, no textual o vacío se trata como `""`.
 - `subtitle`: texto de búsqueda; ausente, nulo, no textual o vacío se trata como `""`.
 - `scraped_at`: se usa únicamente para la ventana temporal de 24 horas, no para calcular frecuencias ni crear, clasificar o canonicalizar tags.
 
 No se usan `body`, `newspaper`, `author`, `url`, `image`, `date`, `hash`, ni otros campos. No se crean tags nuevos desde `title`, `subtitle`, `body` ni otros contenidos. Una noticia que no es objeto, JSON inválido, raíz no lista, error remoto, error HTTP, timeout o error de procesamiento aborta sin modificar resultados anteriores. La noticia que no es objeto se aborta también antes de poder evaluar `scraped_at`.
 
+### Filtro local explícito
+
+`TAGS_EXCLUIDOS`, en `src/news_tags/counter.py`, es un conjunto explícito de formas normalizadas que no deben aparecer como tags. Actualmente excluye `que` (`qué`), `una`, `mas` (`más`), `anos`, `años` y `sobre`. El filtro se aplica después de resolver aliases canónicos, usando `normalizar_clave(nombre_salida)`. Los tags excluidos no entran en `tag_dictionary`, no se buscan en `title`/`subtitle`, no generan contadores y no aparecen en `tags_to_review`. No se excluyen frases u otras palabras que solo contengan esas formas. Las variantes técnicas contempladas por `normalizar_clave`, como capitalización, acentos y espacios, se comparan tras normalización.
+
 ### Conteo
 
-Cada tag observado en `tags` de una noticia incluida, canonicalizado mediante aliases, aparece en el resultado aunque tenga contadores cero. Se incluyen tags sin alias con su primera forma limpia observada; claves canónicas no observadas no se incluyen solo por estar configuradas. Los tags y textos de noticias antiguas, futuras, sin `scraped_at` válido o fuera de las últimas 24 horas no contribuyen.
+Cada tag observado en `tags` de una noticia incluida, canonicalizado mediante aliases, aparece en el resultado aunque tenga contadores cero, salvo los excluidos por `TAGS_EXCLUIDOS`. Se incluyen tags sin alias con su primera forma limpia observada; claves canónicas no observadas no se incluyen solo por estar configuradas. Los tags y textos de noticias antiguas, futuras, sin `scraped_at` válido o fuera de las últimas 24 horas no contribuyen.
 
 Para todas las noticias incluidas se buscan la forma canónica y sus aliases en `title` y `subtitle`, como palabras/frases completas. Se cuentan todas las apariciones, no solo una por noticia. No se distingue capitalización, acentos cubiertos, espacios repetidos, espacios alrededor de guiones, guiones Unicode equivalentes ni puntuación externa. No se cuentan coincidencias dentro de otra palabra; por ejemplo, `IA` no coincide en `familia`.
 
@@ -80,7 +84,7 @@ En `data/`, una ejecución correcta reemplaza las tres salidas completas; no se 
 
 1. **Diccionario JSON**, UTF-8, indentado, `ensure_ascii=False`, claves canónicas, contadores `title`, `subtitle`, `total`. Orden `total` descendente + nombre `casefold()`. Incluye español `á é í ó ú ñ ü`, acentos, siglas, puntuación, `España`, `Niño`, `Pingüino`, `Unión Europea`, `Guerra Rusia-Ucrania`, `Estados Unidos`, `Inteligencia artificial`, `IA`, `EE. UU.`.
 2. **Diccionario CSV**, UTF-8 con BOM, columnas `tag,title,subtitle,total`, mismo orden, escapado CSV; salida vacía incluye cabecera.
-3. **Informe CSV**, UTF-8 con BOM, columnas `observed_tag,normalized_tag,status`. Una fila por tag técnico observado no cubierto por clave canónica o alias. `status` siempre `unreviewed`. `observed_tag` conserva forma limpia; `normalized_tag` es la clave interna. Orden por `normalized_tag`. Informe vacío incluye cabecera. No inventa aliases, fusiones, categorías ni correcciones.
+3. **Informe CSV**, UTF-8 con BOM, columnas `observed_tag,normalized_tag,status`. Una fila por tag técnico observado no excluido y no cubierto por clave canónica o alias. `status` siempre `unreviewed`. `observed_tag` conserva forma limpia; `normalized_tag` es la clave interna. Orden por `normalized_tag`. Informe vacío incluye cabecera. No inventa aliases, fusiones, categorías ni correcciones.
 
 ### Pruebas
 
