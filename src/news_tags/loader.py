@@ -9,7 +9,7 @@ from typing import Any
 
 
 FUENTE_URL = (
-    "https://raw.githubusercontent.com/Alfesito/ES-News-Topics/refs/heads/main/data/noticias_72h.json"
+    "https://raw.githubusercontent.com/Alfesito/ES-News-Topics/refs/heads/main/data/noticias_24h.json"
 )
 TIMEOUT_HTTP = 30.0
 VENTANA_24H = timedelta(hours=24)
