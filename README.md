@@ -62,7 +62,7 @@ No se usan `body`, `newspaper`, `author`, `url`, `image`, `date`, `hash`, ni otr
 
 ### Filtro local explícito
 
-`_tag_excluido`, en `src/news_tags/counter.py`, es el filtro local explícito. Un tag no puede aparecer si `normalizar_clave(nombre_salida)` pertenece a `TAGS_EXCLUIDOS` **o** si `_empieza_por_minuscula(nombre_salida)`. Por tanto se excluyen **todos los tags cuya primera letra/carácter alfabético sea minúscula**, además de `que` (`qué`), `una`, `mas` (`más`), `anos`, `años`, `sobre`, `dos`, `primera`, `electoral` y las formas incluidas en `TAGS_EXCLUIDOS`. El filtro se aplica después de resolver aliases canónicos. Los tags excluidos no entran en `tag_dictionary`, no se buscan en `title`/`subtitle`, no generan contadores y no aparecen en `tags_to_review`. La exclusión por minúscula inicial no busca palabras interiores; los tags con primera letra mayúscula que contengan formas excluidas no se rechazan por esa coincidencia. Las variantes técnicas contempladas por `normalizar_clave`, como capitalización, acentos y espacios, se comparan tras normalización para las formas incluidas explícitamente.
+`_tag_excluido`, en `src/news_tags/counter.py`, es el filtro local explícito. Un tag no puede aparecer si `normalizar_clave(nombre_salida)` pertenece a `TAGS_EXCLUIDOS`, si `_empieza_por_minuscula(nombre_salida)`, o si el tag está compuesto solo por números (`^\d+$`). Por tanto se excluyen **todos los tags cuya primera letra/carácter alfabético sea minúscula**, **los tags numéricos** (p. ej. `1`, `2024`) y además `que` (`qué`), `una`, `mas` (`más`), `anos`/`años`, `sobre`, `dos`, `primera`, `electoral`, `gobierno` y `politica` (`política`). El filtro se aplica después de resolver aliases canónicos. Los tags excluidos no entran en `tag_dictionary`, no se buscan en `title`/`subtitle`, no generan contadores y no aparecen en `tags_to_review` ni en `tags_top20.json`. La exclusión por minúscula inicial no busca palabras interiores; los tags con primera letra mayúscula que contengan formas excluidas no se rechazan por esa coincidencia. Las variantes técnicas contempladas por `normalizar_clave`, como capitalización, acentos y espacios, se comparan tras normalización para las formas incluidas explícitamente.
 
 ### Conteo
 
@@ -80,11 +80,13 @@ Para todas las noticias incluidas se buscan la forma canónica y sus aliases en 
 
 ### Salidas
 
-En `data/`, una ejecución correcta reemplaza las tres salidas completas; no se acumulan resultados. Una ejecución correcta vacía sustituye outputs anteriores por resultado vacío. Ante cualquier error, no se crean resultados parciales, no se modifican resultados anteriores, no se borra output previo y no se publica conjunto mezclado.
+En `data/`, una ejecución correcta reemplaza las cuatro salidas completas; no se acumulan resultados. Una ejecución correcta vacía sustituye outputs anteriores por resultado vacío. Ante cualquier error, no se crean resultados parciales, no se modifican resultados anteriores, no se borra output previo y no se publica conjunto mezclado.
 
 1. **Diccionario JSON**, UTF-8, indentado, `ensure_ascii=False`, claves canónicas, contadores `title`, `subtitle`, `total`. Orden `total` descendente + nombre `casefold()`. Incluye español `á é í ó ú ñ ü`, acentos, siglas, puntuación, `España`, `Niño`, `Pingüino`, `Unión Europea`, `Guerra Rusia-Ucrania`, `Estados Unidos`, `Inteligencia artificial`, `IA`, `EE. UU.`.
 2. **Diccionario CSV**, UTF-8 con BOM, columnas `tag,title,subtitle,total`, mismo orden, escapado CSV; salida vacía incluye cabecera.
 3. **Informe CSV**, UTF-8 con BOM, columnas `observed_tag,normalized_tag,status`. Una fila por tag técnico observado no excluido y no cubierto por clave canónica o alias. `status` siempre `unreviewed`. `observed_tag` conserva forma limpia; `normalized_tag` es la clave interna. Orden por `normalized_tag`. Informe vacío incluye cabecera. No inventa aliases, fusiones, categorías ni correcciones.
+
+4. **Top 20 JSON** (`tags_top20.json`), UTF-8, indentado, `ensure_ascii=False`. Contiene los 20 tags más utilizados del diccionario, con el mismo formato de objeto (`tag -> {title, subtitle, total}`) y el mismo orden (`total` descendente + nombre `casefold()`). Si hay menos de 20 tags, incluye todos. Si el resultado está vacío, se genera `{}`.
 
 ### Pruebas
 

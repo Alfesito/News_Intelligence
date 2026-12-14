@@ -147,7 +147,7 @@ def test_titulo_y_subtitulo_conservan_espacios_para_matching_pero_no_validan() -
 def test_fuente_unica_url() -> None:
     assert FUENTE_URL == (
         "https://raw.githubusercontent.com/Alfesito/ES-News-Topics/refs/heads/main/"
-        "data/noticias_72h.json"
+        "data/noticias_24h.json"
     )
 
 

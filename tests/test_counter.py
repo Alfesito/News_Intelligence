@@ -57,11 +57,17 @@ def test_filtro_local_excluye_tags_indicados_con_normalizacion() -> None:
                     "PRIMERA",
                     "electoral",
                     "ELECTORAL",
+                    "gobierno",
+                    "Gobierno",
+                    "GOBIERNO",
+                    "política",
+                    "Politica",
+                    "POLÍTICA",
                     "Rusia",
                     "Rusia una cosa",
                 ],
-                "qué una más años sobre Rusia",
-                "que una mas anos años sobre Rusia",
+                "qué una más años sobre gobierno política Rusia",
+                "que una mas anos años sobre Gobierno Politica Rusia",
             )
         ],
         {},
@@ -71,6 +77,24 @@ def test_filtro_local_excluye_tags_indicados_con_normalizacion() -> None:
     assert resultado.diccionario["Rusia"] == {"title": 1, "subtitle": 1, "total": 2}
     assert resultado.diccionario["Rusia una cosa"] == {"title": 0, "subtitle": 0, "total": 0}
     assert {fila["observed_tag"] for fila in resultado.revision} == {"Rusia", "Rusia una cosa"}
+
+
+def test_filtro_local_excluye_tags_solo_numericos() -> None:
+    resultado = procesar_noticias(
+        [
+            n(
+                ["1", "23", "2024", " 7 ", "001", "Rusia", "Rusia 2024"],
+                "1 23 2024 7 001 Rusia",
+                "1 23 Rusia",
+            )
+        ],
+        {},
+    )
+
+    assert set(resultado.diccionario) == {"Rusia", "Rusia 2024"}
+    assert resultado.diccionario["Rusia"] == {"title": 1, "subtitle": 1, "total": 2}
+    assert resultado.diccionario["Rusia 2024"] == {"title": 0, "subtitle": 0, "total": 0}
+    assert {fila["observed_tag"] for fila in resultado.revision} == {"Rusia", "Rusia 2024"}
 
 
 def test_filtro_local_excluye_cualquier_tag_con_primera_letra_minuscula() -> None:
@@ -100,7 +124,7 @@ def test_filtro_local_excluye_cualquier_tag_con_primera_letra_minuscula() -> Non
         {},
     )
 
-    assert set(resultado.diccionario) == {"Rusia", "Una cosa", "Rusia una cosa", "123", "¿Qué pasa?"}
+    assert set(resultado.diccionario) == {"Rusia", "Una cosa", "Rusia una cosa", "¿Qué pasa?"}
     assert {fila["observed_tag"] for fila in resultado.revision} == set(resultado.diccionario)
 
 

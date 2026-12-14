@@ -76,6 +76,7 @@ def test_cli_procesa_fixture_local_sin_red(
     capturado = capsys.readouterr()
     assert codigo == 0, capturado.err
     assert (salida / "tag_dictionary.json").is_file()
+    assert (salida / "tags_top20.json").is_file()
     assert (salida / "tag_dictionary.csv").is_file()
     assert (salida / "tags_to_review.csv").is_file()
 
@@ -88,7 +89,15 @@ def test_cli_error_spanish_y_no_toca_outputs(
     salida = tmp_path / "data"
     salida.mkdir()
     (tmp_path / "aliases.json").write_text("{}", encoding="utf-8")
-    outputs = [salida / nombre for nombre in ["tag_dictionary.json", "tag_dictionary.csv", "tags_to_review.csv"]]
+    outputs = [
+        salida / nombre
+        for nombre in [
+            "tag_dictionary.json",
+            "tags_top20.json",
+            "tag_dictionary.csv",
+            "tags_to_review.csv",
+        ]
+    ]
     for ruta in outputs:
         ruta.write_bytes(b"anterior\x00")
     previos = {ruta: ruta.read_bytes() for ruta in outputs}
@@ -129,12 +138,16 @@ def test_cli_repetible_no_acumula(tmp_path: Path, monkeypatch: pytest.MonkeyPatc
 
     assert cli.ejecutar([]) == 0
     primero = (salida / "tag_dictionary.json").read_bytes()
+    primero_top = (salida / "tags_top20.json").read_bytes()
     assert cli.ejecutar([]) == 0
     segundo = (salida / "tag_dictionary.json").read_bytes()
+    segundo_top = (salida / "tags_top20.json").read_bytes()
 
     assert primero == segundo
+    assert primero_top == segundo_top
     assert b'"total": 2' in segundo
     assert b'"total": 4' not in segundo
+    assert json.loads(segundo_top) == json.loads(segundo)
 
 
 def test_cli_omite_noticias_sin_menos_de_24_horas(

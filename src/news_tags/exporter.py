@@ -17,6 +17,8 @@ CABECERA_REVISION = ["observed_tag", "normalized_tag", "status"]
 NOMBRE_JSON = "tag_dictionary.json"
 NOMBRE_CSV = "tag_dictionary.csv"
 NOMBRE_REVISION = "tags_to_review.csv"
+NOMBRE_TOP20 = "tags_top20.json"
+TOP_TAGS = 20
 
 
 def _ordenado(diccionario: dict[str, Contadores]) -> list[tuple[str, Contadores]]:
@@ -26,11 +28,26 @@ def _ordenado(diccionario: dict[str, Contadores]) -> list[tuple[str, Contadores]
     )
 
 
+def seleccionar_top_n(
+    diccionario: dict[str, Contadores],
+    n: int = TOP_TAGS,
+) -> dict[str, Contadores]:
+    """Selecciona los `n` tags más utilizados con el orden determinista del diccionario."""
+
+    return dict(_ordenado(diccionario)[:n])
+
+
 def serializar_json_diccionario(diccionario: dict[str, Contadores]) -> str:
     """Serializa el dictionary ordenado en JSON UTF-8 legible."""
 
     ordenado = dict(_ordenado(diccionario))
     return json.dumps(ordenado, ensure_ascii=False, indent=2) + "\n"
+
+
+def serializar_json_top20(diccionario: dict[str, Contadores], n: int = TOP_TAGS) -> str:
+    """Serializa el top `n` de tags más utilizados en JSON UTF-8 legible."""
+
+    return json.dumps(seleccionar_top_n(diccionario, n=n), ensure_ascii=False, indent=2) + "\n"
 
 
 def serializar_csv_diccionario(diccionario: dict[str, Contadores]) -> str:
@@ -109,7 +126,7 @@ def exportar_salidas(
     revision: list[EntradaRevision],
     directorio_salida: Path,
 ) -> None:
-    """Publica tres salidas completas, preservando resultados anteriores ante error."""
+    """Publica cuatro salidas completas, preservando resultados anteriores ante error."""
 
     # Toda serialización se completa antes de tocar cualquier output.
     contenidos: list[tuple[Path, bytes]] = []
@@ -117,6 +134,9 @@ def exportar_salidas(
     salida = Path(directorio_salida)
     contenidos.append(
         (salida / NOMBRE_JSON, serializar_json_diccionario(diccionario).encode("utf-8"))
+    )
+    contenidos.append(
+        (salida / NOMBRE_TOP20, serializar_json_top20(diccionario).encode("utf-8"))
     )
     contenidos.append(
         (

@@ -36,7 +36,9 @@ class ResultadoDiccionario:
 
 
 # Filtro local explícito, aplicado a la forma normalizada del tag de salida.
-# Además se excluyen todos los tags cuya primera letra sea minúscula.
+# Además se excluyen todos los tags cuya primera letra sea minúscula y los que
+# contienen solo números.
+_SOLO_NUMEROS_RE = re.compile(r"^\d+$")
 TAGS_EXCLUIDOS: Final[frozenset[str]] = frozenset(
     {
         "que",  # incluye qué/que
@@ -48,6 +50,8 @@ TAGS_EXCLUIDOS: Final[frozenset[str]] = frozenset(
         "dos",
         "primera",
         "electoral",
+        "gobierno",
+        "politica",  # incluye política/politica
     }
 )
 
@@ -69,7 +73,11 @@ def _empieza_por_minuscula(texto: str) -> bool:
 
 def _tag_excluido(nombre_salida: str) -> bool:
     clave = normalizar_clave(nombre_salida)
-    return clave in TAGS_EXCLUIDOS or _empieza_por_minuscula(nombre_salida)
+    return (
+        clave in TAGS_EXCLUIDOS
+        or _empieza_por_minuscula(nombre_salida)
+        or bool(_SOLO_NUMEROS_RE.fullmatch(nombre_salida.strip()))
+    )
 
 
 def _compilar_patron(formas: list[str]) -> re.Pattern[str]:

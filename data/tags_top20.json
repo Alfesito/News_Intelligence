@@ -1,0 +1,102 @@
+{
+  "Partido Popular": {
+    "title": 18,
+    "subtitle": 21,
+    "total": 39
+  },
+  "Israel": {
+    "title": 23,
+    "subtitle": 13,
+    "total": 36
+  },
+  "Donald Trump": {
+    "title": 25,
+    "subtitle": 4,
+    "total": 29
+  },
+  "España": {
+    "title": 23,
+    "subtitle": 6,
+    "total": 29
+  },
+  "Alberto Núñez Feijóo": {
+    "title": 19,
+    "subtitle": 8,
+    "total": 27
+  },
+  "Pedro Sánchez": {
+    "title": 19,
+    "subtitle": 6,
+    "total": 25
+  },
+  "Pasqual Maragall": {
+    "title": 16,
+    "subtitle": 6,
+    "total": 22
+  },
+  "Heridos": {
+    "title": 9,
+    "subtitle": 10,
+    "total": 19
+  },
+  "Vox": {
+    "title": 13,
+    "subtitle": 6,
+    "total": 19
+  },
+  "Cuba": {
+    "title": 12,
+    "subtitle": 5,
+    "total": 17
+  },
+  "Barcelona": {
+    "title": 6,
+    "subtitle": 10,
+    "total": 16
+  },
+  "Madrid": {
+    "title": 10,
+    "subtitle": 6,
+    "total": 16
+  },
+  "Estados Unidos": {
+    "title": 6,
+    "subtitle": 9,
+    "total": 15
+  },
+  "Serbia": {
+    "title": 11,
+    "subtitle": 2,
+    "total": 13
+  },
+  "Unión Europea": {
+    "title": 8,
+    "subtitle": 5,
+    "total": 13
+  },
+  "Cataluña": {
+    "title": 6,
+    "subtitle": 6,
+    "total": 12
+  },
+  "Guerra": {
+    "title": 7,
+    "subtitle": 5,
+    "total": 12
+  },
+  "Ucrania": {
+    "title": 4,
+    "subtitle": 8,
+    "total": 12
+  },
+  "PSOE": {
+    "title": 6,
+    "subtitle": 5,
+    "total": 11
+  },
+  "Benjamín Netanyahu": {
+    "title": 8,
+    "subtitle": 1,
+    "total": 9
+  }
+}
