@@ -17,8 +17,8 @@ CABECERA_REVISION = ["observed_tag", "normalized_tag", "status"]
 NOMBRE_JSON = "tag_dictionary.json"
 NOMBRE_CSV = "tag_dictionary.csv"
 NOMBRE_REVISION = "tags_to_review.csv"
-NOMBRE_TOP20 = "tags_top20.json"
-TOP_TAGS = 20
+NOMBRE_TOP30 = "tags_top30.json"
+TOP_TAGS = 30
 
 
 def _ordenado(diccionario: dict[str, Contadores]) -> list[tuple[str, Contadores]]:
@@ -44,7 +44,7 @@ def serializar_json_diccionario(diccionario: dict[str, Contadores]) -> str:
     return json.dumps(ordenado, ensure_ascii=False, indent=2) + "\n"
 
 
-def serializar_json_top20(diccionario: dict[str, Contadores], n: int = TOP_TAGS) -> str:
+def serializar_json_top30(diccionario: dict[str, Contadores], n: int = TOP_TAGS) -> str:
     """Serializa el top `n` de tags más utilizados en JSON UTF-8 legible."""
 
     return json.dumps(seleccionar_top_n(diccionario, n=n), ensure_ascii=False, indent=2) + "\n"
@@ -136,7 +136,7 @@ def exportar_salidas(
         (salida / NOMBRE_JSON, serializar_json_diccionario(diccionario).encode("utf-8"))
     )
     contenidos.append(
-        (salida / NOMBRE_TOP20, serializar_json_top20(diccionario).encode("utf-8"))
+        (salida / NOMBRE_TOP30, serializar_json_top30(diccionario).encode("utf-8"))
     )
     contenidos.append(
         (

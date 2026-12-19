@@ -8,14 +8,14 @@ import pytest
 from news_tags.exporter import (
     CABECERA_DICCIONARIO,
     CABECERA_REVISION,
-    NOMBRE_TOP20,
+    NOMBRE_TOP30,
     TOP_TAGS,
     exportar_salidas,
     seleccionar_top_n,
     serializar_csv_diccionario,
     serializar_csv_revision,
     serializar_json_diccionario,
-    serializar_json_top20,
+    serializar_json_top30,
 )
 
 
@@ -104,13 +104,13 @@ def test_seleccionar_top_n_respeta_orden_limite_y_empates() -> None:
     assert top["alfa"] == {"title": 1, "subtitle": 0, "total": 1}
 
 
-def test_serializar_json_top20_limita_a_20_y_conserva_formato() -> None:
+def test_serializar_json_top30_limita_a_30_y_conserva_formato() -> None:
     diccionario = {
         f"Tag {indice:02d}": {"title": indice, "subtitle": 0, "total": indice}
-        for indice in range(30)
+        for indice in range(40)
     }
 
-    contenido = serializar_json_top20(diccionario)
+    contenido = serializar_json_top30(diccionario)
 
     assert contenido.endswith("\n")
     assert "\n  \"" in contenido
@@ -118,31 +118,31 @@ def test_serializar_json_top20_limita_a_20_y_conserva_formato() -> None:
 
     datos = json.loads(contenido)
     assert len(datos) == TOP_TAGS
-    assert list(datos)[0] == "Tag 29"
+    assert list(datos)[0] == "Tag 39"
     assert list(datos)[-1] == "Tag 10"
-    assert datos["Tag 29"] == {"title": 29, "subtitle": 0, "total": 29}
+    assert datos["Tag 39"] == {"title": 39, "subtitle": 0, "total": 39}
 
 
-def test_serializar_json_top20_con_menos_de_20() -> None:
-    contenido = serializar_json_top20(DICCIONARIO)
+def test_serializar_json_top30_con_menos_de_top_tags() -> None:
+    contenido = serializar_json_top30(DICCIONARIO)
     datos = json.loads(contenido)
 
     assert list(datos) == list(DICCIONARIO)
     assert datos == DICCIONARIO
 
 
-def test_exportar_las_cuatro_salidas_utf8_bom_y_top20(tmp_path: Path) -> None:
+def test_exportar_las_cuatro_salidas_utf8_bom_y_top30(tmp_path: Path) -> None:
     salida = tmp_path / "data"
 
     exportar_salidas(DICCIONARIO, REVISION, salida)
 
     dictionary_json = salida / "tag_dictionary.json"
-    top20_json = salida / NOMBRE_TOP20
+    top30_json = salida / NOMBRE_TOP30
     dictionary_csv = salida / "tag_dictionary.csv"
     revision_csv = salida / "tags_to_review.csv"
 
     assert dictionary_json.is_file()
-    assert top20_json.is_file()
+    assert top30_json.is_file()
     assert dictionary_csv.is_file()
     assert revision_csv.is_file()
 
@@ -150,10 +150,10 @@ def test_exportar_las_cuatro_salidas_utf8_bom_y_top20(tmp_path: Path) -> None:
     assert not contenido_json.startswith(b"\xef\xbb\xbf")
     assert contenido_json.decode("utf-8") == serializar_json_diccionario(DICCIONARIO)
 
-    contenido_top20 = top20_json.read_bytes()
-    assert not contenido_top20.startswith(b"\xef\xbb\xbf")
-    assert contenido_top20.decode("utf-8") == serializar_json_top20(DICCIONARIO)
-    assert json.loads(contenido_top20) == DICCIONARIO
+    contenido_top30 = top30_json.read_bytes()
+    assert not contenido_top30.startswith(b"\xef\xbb\xbf")
+    assert contenido_top30.decode("utf-8") == serializar_json_top30(DICCIONARIO)
+    assert json.loads(contenido_top30) == DICCIONARIO
 
     contenido_csv = dictionary_csv.read_bytes()
     assert contenido_csv.startswith(b"\xef\xbb\xbf")
@@ -171,7 +171,7 @@ def test_exportar_vacio_y_reemplaza_resultado_vacio(tmp_path: Path) -> None:
     exportar_salidas({}, [], salida)
 
     assert json.loads((salida / "tag_dictionary.json").read_text(encoding="utf-8")) == {}
-    assert json.loads((salida / NOMBRE_TOP20).read_text(encoding="utf-8")) == {}
+    assert json.loads((salida / NOMBRE_TOP30).read_text(encoding="utf-8")) == {}
     assert (salida / "tag_dictionary.csv").read_bytes().decode("utf-8-sig").strip() == (
         "tag,title,subtitle,total"
     )
@@ -210,7 +210,7 @@ def test_no_deja_parciales_ni_mezcla_si_falla_fsync(
 
     rutas = [salida / nombre for nombre in [
         "tag_dictionary.json",
-        NOMBRE_TOP20,
+        NOMBRE_TOP30,
         "tag_dictionary.csv",
         "tags_to_review.csv",
     ]]
@@ -239,7 +239,7 @@ def test_no_deja_parciales_ni_mezcla_si_falla_escritura(
 
     rutas = [salida / nombre for nombre in [
         "tag_dictionary.json",
-        NOMBRE_TOP20,
+        NOMBRE_TOP30,
         "tag_dictionary.csv",
         "tags_to_review.csv",
     ]]
@@ -280,7 +280,7 @@ def test_no_deja_parciales_ni_mezcla_si_falla_restauracion(
 
     rutas = [salida / nombre for nombre in [
         "tag_dictionary.json",
-        NOMBRE_TOP20,
+        NOMBRE_TOP30,
         "tag_dictionary.csv",
         "tags_to_review.csv",
     ]]
@@ -327,5 +327,5 @@ def test_no_crea_outputs_si_falla_escritura_en_destino_nuevo(
     with pytest.raises(OSError):
         exportar_salidas(DICCIONARIO, REVISION, salida)
 
-    for nombre in ["tag_dictionary.json", NOMBRE_TOP20, "tag_dictionary.csv", "tags_to_review.csv"]:
+    for nombre in ["tag_dictionary.json", NOMBRE_TOP30, "tag_dictionary.csv", "tags_to_review.csv"]:
         assert not (salida / nombre).exists()

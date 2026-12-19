@@ -76,7 +76,7 @@ def test_cli_procesa_fixture_local_sin_red(
     capturado = capsys.readouterr()
     assert codigo == 0, capturado.err
     assert (salida / "tag_dictionary.json").is_file()
-    assert (salida / "tags_top20.json").is_file()
+    assert (salida / "tags_top30.json").is_file()
     assert (salida / "tag_dictionary.csv").is_file()
     assert (salida / "tags_to_review.csv").is_file()
 
@@ -93,7 +93,7 @@ def test_cli_error_spanish_y_no_toca_outputs(
         salida / nombre
         for nombre in [
             "tag_dictionary.json",
-            "tags_top20.json",
+            "tags_top30.json",
             "tag_dictionary.csv",
             "tags_to_review.csv",
         ]
@@ -138,10 +138,10 @@ def test_cli_repetible_no_acumula(tmp_path: Path, monkeypatch: pytest.MonkeyPatc
 
     assert cli.ejecutar([]) == 0
     primero = (salida / "tag_dictionary.json").read_bytes()
-    primero_top = (salida / "tags_top20.json").read_bytes()
+    primero_top = (salida / "tags_top30.json").read_bytes()
     assert cli.ejecutar([]) == 0
     segundo = (salida / "tag_dictionary.json").read_bytes()
-    segundo_top = (salida / "tags_top20.json").read_bytes()
+    segundo_top = (salida / "tags_top30.json").read_bytes()
 
     assert primero == segundo
     assert primero_top == segundo_top

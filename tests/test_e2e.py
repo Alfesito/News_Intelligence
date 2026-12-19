@@ -88,12 +88,12 @@ def test_fixture_local_representativo_salidas_conteos_orden_repetible(
     assert cli.ejecutar([]) == 0
 
     dictionary_path = salida / "tag_dictionary.json"
-    top20_path = salida / "tags_top20.json"
+    top30_path = salida / "tags_top30.json"
     csv_path = salida / "tag_dictionary.csv"
     revision_path = salida / "tags_to_review.csv"
 
     assert dictionary_path.is_file()
-    assert top20_path.is_file()
+    assert top30_path.is_file()
     assert csv_path.is_file()
     assert revision_path.is_file()
 
@@ -108,9 +108,9 @@ def test_fixture_local_representativo_salidas_conteos_orden_repetible(
     )
     assert list(diccionario) == claves_ordenadas
 
-    top20 = json.loads(top20_path.read_text(encoding="utf-8"))
-    assert list(top20) == claves_ordenadas[:20]
-    assert top20 == {k: diccionario[k] for k in claves_ordenadas[:20]}
+    top30 = json.loads(top30_path.read_text(encoding="utf-8"))
+    assert list(top30) == claves_ordenadas[:30]
+    assert top30 == {k: diccionario[k] for k in claves_ordenadas[:30]}
 
     with csv_path.open(encoding="utf-8-sig", newline="") as fichero:
         filas_csv = list(csv.DictReader(fichero))
@@ -144,13 +144,13 @@ def test_fixture_local_representativo_salidas_conteos_orden_repetible(
     assert diccionario["Rusia"]["total"] > 0
 
     primera = dictionary_path.read_bytes()
-    primera_top20 = top20_path.read_bytes()
+    primera_top30 = top30_path.read_bytes()
     primera_csv = csv_path.read_bytes()
     primera_revision = revision_path.read_bytes()
 
     assert cli.ejecutar([]) == 0
 
     assert dictionary_path.read_bytes() == primera
-    assert top20_path.read_bytes() == primera_top20
+    assert top30_path.read_bytes() == primera_top30
     assert csv_path.read_bytes() == primera_csv
     assert revision_path.read_bytes() == primera_revision

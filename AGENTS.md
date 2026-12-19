@@ -12,7 +12,7 @@ La aplicación debe:
 4. Buscar las formas canónicas y sus alias en los campos `title` y `subtitle` de todas las noticias incluidas.
 5. Contabilizar las apariciones por campo y calcular el total.
 6. Exportar el diccionario a JSON y CSV.
-7. Generar un JSON con los 20 tags más utilizados (`tags_top20.json`).
+7. Generar un JSON con los 30 tags más utilizados (`tags_top30.json`).
 8. Generar un CSV de tags observados que todavía no tienen una equivalencia semántica configurada.
 
 El resultado debe ser determinista, fácil de mantener y ejecutable sin servicios externos adicionales ni modelos de IA.
@@ -153,7 +153,7 @@ Cuando una etiqueta no tenga equivalencia semántica, utilizar su forma técnica
 - `gobierno`;
 - `politica`, que incluye `política`.
 
-Para las formas incluidas explícitamente, las variantes de mayúsculas, minúsculas, acentos y espacios contempladas por `normalizar_clave` se comparan tras normalización. No se excluyen por coincidencia parcial palabras interiores; la exclusión por minúscula inicial mira la primera letra del tag completo. Los tags excluidos no entran en el catálogo, no se buscan en `title`/`subtitle`, no generan contadores ni aparecen en `tags_to_review`, `tag_dictionary.json/csv` ni `tags_top20.json`.
+Para las formas incluidas explícitamente, las variantes de mayúsculas, minúsculas, acentos y espacios contempladas por `normalizar_clave` se comparan tras normalización. No se excluyen por coincidencia parcial palabras interiores; la exclusión por minúscula inicial mira la primera letra del tag completo. Los tags excluidos no entran en el catálogo, no se buscan en `title`/`subtitle`, no generan contadores ni aparecen en `tags_to_review`, `tag_dictionary.json/csv` ni `tags_top30.json`.
 
 ## 5. Reglas de contabilización
 
@@ -241,16 +241,16 @@ observed_tag,normalized_tag,status
 
 Este informe no debe inventar equivalencias ni sugerir fusiones automáticas. Su función es facilitar la revisión manual y la ampliación progresiva de `aliases.json`.
 
-### 6.4. `data/tags_top20.json`
+### 6.4. `data/tags_top30.json`
 
-JSON con los 20 tags más utilizados del diccionario global.
+JSON con los 30 tags más utilizados del diccionario global.
 
 Requisitos:
 
 - Mismo formato que `tag_dictionary.json`: objeto JSON donde cada clave es el nombre canónico del tag y cada valor contiene `title`, `subtitle` y `total`.
 - Codificación UTF-8, indentado, `ensure_ascii=False`.
 - Mismo orden de clasificación que el diccionario completo: `total` descendente y, en caso de empate, por nombre canónico (`casefold()`).
-- Contener como máximo 20 entradas. Si el diccionario tiene menos de 20 tags, incluir todos.
+- Contener como máximo 30 entradas. Si el diccionario tiene menos de 30 tags, incluir todos.
 - Si no hay tags, generar `{}`.
 - Debe derivarse del mismo resultado ya ordenado; no recalcular contadores ni aplicar reglas distintas.
 
@@ -360,7 +360,7 @@ Cubrir como mínimo:
 - Conteo de alias y forma canónica sin duplicar una misma forma normalizada.
 - Campos ausentes o nulos.
 - Tag no excluido presente en la lista `tags` pero no encontrado en los textos: debe aparecer con contadores a cero.
-- Los tags excluidos por `_tag_excluido`, incluidos `qué`, `una`, `más`, `anos`, `años`, `sobre`, `dos`, `primera`, `electoral`, `gobierno`, `política`, cualquier tag con primera letra minúscula, cualquier tag compuesto solo por números y los incluidos en `TAGS_EXCLUIDOS`, no aparecen en el diccionario, en la revisión ni en `tags_top20.json`, aunque existan en `tags`, `title` o `subtitle`.
+- Los tags excluidos por `_tag_excluido`, incluidos `qué`, `una`, `más`, `anos`, `años`, `sobre`, `dos`, `primera`, `electoral`, `gobierno`, `política`, cualquier tag con primera letra minúscula, cualquier tag compuesto solo por números y los incluidos en `TAGS_EXCLUIDOS`, no aparecen en el diccionario, en la revisión ni en `tags_top30.json`, aunque existan en `tags`, `title` o `subtitle`.
 - Una noticia con menos de 24 horas aporta sus tags no excluidos y sus apariciones; una noticia con más de 24 horas no aporta ninguna, aunque contenga formas conocidas.
 - Solo contribuyen noticias con `scraped_at` válido dentro de las últimas 24 horas; las antiguas, futuras, ausentes o no válidas no aportan tags, textos ni conteos.
 - Una noticia con `scraped_at` antiguo o no válido no provoca error si el resto de la estructura es válida; no se utiliza `date` como sustituto.
@@ -386,7 +386,7 @@ El MVP se considera terminado cuando:
 6. No fusiona automáticamente conceptos por similitud o relación temática.
 7. Busca las formas canónicas y sus alias como frases completas en todas las noticias incluidas.
 8. Calcula correctamente los contadores `title`, `subtitle` y `total`.
-9. Genera `tag_dictionary.json`, `tag_dictionary.csv`, `tags_to_review.csv` y `tags_top20.json`.
+9. Genera `tag_dictionary.json`, `tag_dictionary.csv`, `tags_to_review.csv` y `tags_top30.json`.
 10. Funciona sin API keys, modelos, bases de datos ni dependencias de ejecución externas.
 11. Incluye pruebas automatizadas que cubren las reglas obligatorias.
 12. Incluye instrucciones suficientes en `README.md` para instalar, configurar aliases y ejecutar el programa.
@@ -413,7 +413,7 @@ Al finalizar:
 
 1. Ejecutar toda la batería de pruebas.
 2. Ejecutar el programa con un fixture local representativo.
-3. Verificar que se producen los cuatro ficheros de salida y que sus recuentos son coherentes (incluido `tags_top20.json` como top 20 del diccionario).
+3. Verificar que se producen los cuatro ficheros de salida y que sus recuentos son coherentes (incluido `tags_top30.json` como top 30 del diccionario).
 4. Informar de los archivos creados o modificados, las pruebas ejecutadas y cualquier limitación conocida.
 
 Si una decisión no está especificada, elegir la opción más sencilla que respete este documento. No introducir dependencias o complejidad adicional sin una justificación concreta.

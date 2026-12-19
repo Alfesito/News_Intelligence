@@ -1,0 +1,152 @@
+{
+  "Vox": {
+    "title": 65,
+    "subtitle": 30,
+    "total": 95
+  },
+  "Partido Popular": {
+    "title": 34,
+    "subtitle": 34,
+    "total": 68
+  },
+  "Alberto Núñez Feijóo": {
+    "title": 39,
+    "subtitle": 17,
+    "total": 56
+  },
+  "Donald Trump": {
+    "title": 35,
+    "subtitle": 13,
+    "total": 48
+  },
+  "Pedro Sánchez": {
+    "title": 24,
+    "subtitle": 15,
+    "total": 39
+  },
+  "España": {
+    "title": 24,
+    "subtitle": 14,
+    "total": 38
+  },
+  "Navidad": {
+    "title": 23,
+    "subtitle": 13,
+    "total": 36
+  },
+  "Congreso de los Diputados": {
+    "title": 20,
+    "subtitle": 15,
+    "total": 35
+  },
+  "Fiscalía General del Estado": {
+    "title": 13,
+    "subtitle": 17,
+    "total": 30
+  },
+  "Millones": {
+    "title": 16,
+    "subtitle": 14,
+    "total": 30
+  },
+  "Ceuta": {
+    "title": 19,
+    "subtitle": 10,
+    "total": 29
+  },
+  "Seguridad": {
+    "title": 8,
+    "subtitle": 20,
+    "total": 28
+  },
+  "Estados Unidos": {
+    "title": 14,
+    "subtitle": 13,
+    "total": 27
+  },
+  "Datos": {
+    "title": 13,
+    "subtitle": 13,
+    "total": 26
+  },
+  "PSOE": {
+    "title": 19,
+    "subtitle": 7,
+    "total": 26
+  },
+  "Investigación": {
+    "title": 12,
+    "subtitle": 11,
+    "total": 23
+  },
+  "Ucrania": {
+    "title": 15,
+    "subtitle": 7,
+    "total": 22
+  },
+  "Inteligencia artificial": {
+    "title": 14,
+    "subtitle": 7,
+    "total": 21
+  },
+  "Parlamento": {
+    "title": 11,
+    "subtitle": 10,
+    "total": 21
+  },
+  "Europa": {
+    "title": 12,
+    "subtitle": 8,
+    "total": 20
+  },
+  "China": {
+    "title": 13,
+    "subtitle": 6,
+    "total": 19
+  },
+  "Policía": {
+    "title": 11,
+    "subtitle": 8,
+    "total": 19
+  },
+  "Fiscalía Europea": {
+    "title": 9,
+    "subtitle": 9,
+    "total": 18
+  },
+  "AfD": {
+    "title": 13,
+    "subtitle": 4,
+    "total": 17
+  },
+  "Cuba": {
+    "title": 11,
+    "subtitle": 6,
+    "total": 17
+  },
+  "Francia": {
+    "title": 11,
+    "subtitle": 6,
+    "total": 17
+  },
+  "Madrid": {
+    "title": 9,
+    "subtitle": 8,
+    "total": 17
+  },
+  "Parlamento Europeo": {
+    "title": 11,
+    "subtitle": 6,
+    "total": 17
+  },
+  "Rusia": {
+    "title": 14,
+    "subtitle": 3,
+    "total": 17
+  },
+  "Renfe": {
+    "title": 11,
+    "subtitle": 5,
+    "total": 16
+  }
+}
