@@ -1,6 +1,6 @@
 ﻿observed_tag,normalized_tag,status
 """Cloacas del PSOE""","""cloacas del psoe""",unreviewed
-Accidente tren Toledo,accidente tren toledo,unreviewed
+Accidentes de tráfico,accidentes de trafico,unreviewed
 Actores,actores,unreviewed
 Actrices,actrices,unreviewed
 AD ABC,ad abc,unreviewed
@@ -12,10 +12,6 @@ Adolfo Suárez,adolfo suarez,unreviewed
 Aena,aena,unreviewed
 AEPD,aepd,unreviewed
 AfD,afd,unreviewed
-AFD Alternativa para Alemania,afd alternativa para alemania,unreviewed
-AfD extrema derecha Alemania Bundesrat länder prohibir partido,afd extrema derecha alemania bundesrat lander prohibir partido,unreviewed
-Agresiones,agresiones,unreviewed
-Agresiones sexuales,agresiones sexuales,unreviewed
 Agrupación Nacional (RN),agrupacion nacional (rn),unreviewed
 Aitor Esteban,aitor esteban,unreviewed
 Alan Cumming,alan cumming,unreviewed
@@ -23,21 +19,19 @@ Alan Cumming,alan cumming,unreviewed
 Alberto Nadal,alberto nadal,unreviewed
 Alejo Vidal-Quadras,alejo vidal-quadras,unreviewed
 Aleksandr Lukashenko,aleksandr lukashenko,unreviewed
-Alemania.,alemania.,unreviewed
-Alerta roja,alerta roja,unreviewed
 Algeciras,algeciras,unreviewed
 Aliança Catalana,alianca catalana,unreviewed
 Alimentación,alimentacion,unreviewed
 Alma Ezcurra,alma ezcurra,unreviewed
 Almendralejo,almendralejo,unreviewed
+Almería (Provincia),almeria (provincia),unreviewed
 Alquiler,alquiler,unreviewed
 Alquileres viviendas,alquileres viviendas,unreviewed
-Alta velocidad,alta velocidad,unreviewed
 Alta velocidad ferroviaria,alta velocidad ferroviaria,unreviewed
 Alternativa para Alemania (AfD),alternativa para alemania (afd),unreviewed
 Alumnos,alumnos,unreviewed
 Álvaro García,alvaro garcia,unreviewed
-Álvaro García Ortiz,alvaro garcia ortiz,unreviewed
+Alvaro García Ortiz,alvaro garcia ortiz,unreviewed
 Alvise Pérez,alvise perez,unreviewed
 Amazon Prime Video,amazon prime video,unreviewed
 América,america,unreviewed
@@ -50,7 +44,7 @@ Andy Burnham,andy burnham,unreviewed
 Animales,animales,unreviewed
 Antártida,antartida,unreviewed
 Anticapitalistas,anticapitalistas,unreviewed
-Antonio Guterres,antonio guterres,unreviewed
+António Guterres,antonio guterres,unreviewed
 Antonio Hernando,antonio hernando,unreviewed
 Anuncios,anuncios,unreviewed
 Arabes,arabes,unreviewed
@@ -58,6 +52,7 @@ Arabia Saudí,arabia saudi,unreviewed
 Aragón.,aragon.,unreviewed
 Argentina,argentina,unreviewed
 Arnaldo Otegi,arnaldo otegi,unreviewed
+Arnaldo Otegi Mondragón,arnaldo otegi mondragon,unreviewed
 Arquitectura,arquitectura,unreviewed
 Artistas,artistas,unreviewed
 Artur Mas,artur mas,unreviewed
@@ -75,21 +70,23 @@ Ataques informáticos,ataques informaticos,unreviewed
 Ataques militares,ataques militares,unreviewed
 Atentado,atentado,unreviewed
 Atentados terroristas,atentados terroristas,unreviewed
+Atlético de Madrid,atletico de madrid,unreviewed
 Atletismo,atletismo,unreviewed
 Audiencia Nacional,audiencia nacional,unreviewed
 Aung San Suu Kyi,aung san suu kyi,unreviewed
+Australia,australia,unreviewed
 Autónomos,autonomos,unreviewed
 AVE,ave,unreviewed
 Aviación,aviacion,unreviewed
 Avión,avion,unreviewed
 Aviones de combate,aviones de combate,unreviewed
-Aviso amarillo,aviso amarillo,unreviewed
 Ayuntamientos,ayuntamientos,unreviewed
 B30M,b30m,unreviewed
 B50M,b50m,unreviewed
 Badajoz,badajoz,unreviewed
 Badajoz (Provincia),badajoz (provincia),unreviewed
 Baleares,baleares,unreviewed
+Baloncesto,baloncesto,unreviewed
 Banca,banca,unreviewed
 Banco de España,banco de españa,unreviewed
 Bancos,bancos,unreviewed
@@ -98,19 +95,15 @@ Barbie,barbie,unreviewed
 Barcelona,barcelona,unreviewed
 Barrios,barrios,unreviewed
 Baza,baza,unreviewed
-BBC,bbc,unreviewed
 Bebés,bebes,unreviewed
 Begoña Gómez,begoña gomez,unreviewed
-Bélgica,belgica,unreviewed
 Berlín,berlin,unreviewed
-Betis,betis,unreviewed
 Bielorrusia,bielorrusia,unreviewed
 Bienestar,bienestar,unreviewed
 Bilbao,bilbao,unreviewed
 Biodiversidad,biodiversidad,unreviewed
 Bizkaia,bizkaia,unreviewed
 Blanqueo de capitales,blanqueo de capitales,unreviewed
-Bombardeos,bombardeos,unreviewed
 Bonoloto,bonoloto,unreviewed
 Borrasca,borrasca,unreviewed
 Branded Content,branded content,unreviewed
@@ -125,26 +118,22 @@ Campo de Gibraltar,campo de gibraltar,unreviewed
 Canarias.,canarias.,unreviewed
 Canciones,canciones,unreviewed
 Cándido Conde-Pumpido Tourón,candido conde-pumpido touron,unreviewed
-Cantabria,cantabria,unreviewed
-Cárcel,carcel,unreviewed
 Caribe,caribe,unreviewed
 Carles Puigdemont,carles puigdemont,unreviewed
+Carmen Fúnez,carmen funez,unreviewed
 Carmen machi,carmen machi,unreviewed
-Carreteras,carreteras,unreviewed
+Carrefour,carrefour,unreviewed
 Carta del Director,carta del director,unreviewed
-Casas Reales,casas reales,unreviewed
-Caso Gürtel,caso gurtel,unreviewed
 Castilla y León,castilla y leon,unreviewed
-Castilla y León.,castilla y leon.,unreviewed
 Catalán,catalan,unreviewed
 Cataluña.,cataluña.,unreviewed
-CDU,cdu,unreviewed
 Censura,censura,unreviewed
 Central Nuclear Almaraz,central nuclear almaraz,unreviewed
 Central nuclear de Cofrentes,central nuclear de cofrentes,unreviewed
 Centrales nucleares,centrales nucleares,unreviewed
 Ceuta,ceuta,unreviewed
 Ceuta.,ceuta.,unreviewed
+Chaco,chaco,unreviewed
 Chile,chile,unreviewed
 China,china,unreviewed
 CIA,cia,unreviewed
@@ -156,7 +145,8 @@ Ciencia,ciencia,unreviewed
 Ciencias naturales,ciencias naturales,unreviewed
 Cine,cine,unreviewed
 Cine español,cine español,unreviewed
-Ciudad del Vaticano,ciudad del vaticano,unreviewed
+Cirugía,cirugia,unreviewed
+Cirugía Plástica,cirugia plastica,unreviewed
 Ciudadanos País Vasco,ciudadanos pais vasco,unreviewed
 Claire Danes,claire danes,unreviewed
 CNI,cni,unreviewed
@@ -172,14 +162,10 @@ Competiciones,competiciones,unreviewed
 Comunicación,comunicacion,unreviewed
 Comunidad de Madrid,comunidad de madrid,unreviewed
 Comunidad educativa,comunidad educativa,unreviewed
-Comunidad Valenciana.,comunidad valenciana.,unreviewed
 Comunidades autónomas,comunidades autonomas,unreviewed
 Comunismo,comunismo,unreviewed
 Conciertos,conciertos,unreviewed
 Condenado,condenado,unreviewed
-Conflictos,conflictos,unreviewed
-Conflictos armados,conflictos armados,unreviewed
-Conflictos internacionales,conflictos internacionales,unreviewed
 Congreso Diputados,congreso diputados,unreviewed
 Cono Sur.,cono sur.,unreviewed
 Consejo de Ministros,consejo de ministros,unreviewed
@@ -189,9 +175,7 @@ Consultorio.,consultorio.,unreviewed
 CONSUMO.,consumo.,unreviewed
 Contaminación,contaminacion,unreviewed
 Contraopa.,contraopa.,unreviewed
-Contratos trabajo,contratos trabajo,unreviewed
 Cope,cope,unreviewed
-Coplas y Canciones,coplas y canciones,unreviewed
 Córdoba,cordoba,unreviewed
 Corralito,corralito,unreviewed
 Corrupción,corrupcion,unreviewed
@@ -201,9 +185,7 @@ CPI,cpi,unreviewed
 Crímenes,crimenes,unreviewed
 Crisis,crisis,unreviewed
 Crisis económica,crisis economica,unreviewed
-Crisis Ucrania,crisis ucrania,unreviewed
 Cristianismo,cristianismo,unreviewed
-Cristina Narbona,cristina narbona,unreviewed
 Crónica.,cronica.,unreviewed
 Crónicas deportivas,cronicas deportivas,unreviewed
 CSIC - Consejo Superior de Investigaciones Científicas,csic-consejo superior de investigaciones cientificas,unreviewed
@@ -211,24 +193,24 @@ Cuba,cuba,unreviewed
 Cultura,cultura,unreviewed
 Curiosidades,curiosidades,unreviewed
 Datos,datos,unreviewed
-Declaración de la Renta,declaracion de la renta,unreviewed
 Delcy Rodríguez,delcy rodriguez,unreviewed
+Delincuencia,delincuencia,unreviewed
 Delincuentes,delincuentes,unreviewed
 Delitos,delitos,unreviewed
 Delitos informáticos,delitos informaticos,unreviewed
 Delitos odio,delitos odio,unreviewed
 Delitos sexuales,delitos sexuales,unreviewed
-Dentistas,dentistas,unreviewed
 Deportes,deportes,unreviewed
 Derecho laboral,derecho laboral,unreviewed
 Desahucios,desahucios,unreviewed
-Desigualdad de género,desigualdad de genero,unreviewed
 Despidos,despidos,unreviewed
 Desplazados,desplazados,unreviewed
 Detenciones,detenciones,unreviewed
 Deuda Pública,deuda publica,unreviewed
+DIA,dia,unreviewed
 Dictadura,dictadura,unreviewed
 Dictadura franquista,dictadura franquista,unreviewed
+Diego Pablo Simeone,diego pablo simeone,unreviewed
 Diego Rubio,diego rubio,unreviewed
 Dinero,dinero,unreviewed
 Dinero público,dinero publico,unreviewed
@@ -242,7 +224,6 @@ Drogas,drogas,unreviewed
 Drones,drones,unreviewed
 EAJ-PNV,eaj-pnv,unreviewed
 Economía,economia,unreviewed
-Ecuador,ecuador,unreviewed
 Educación,educacion,unreviewed
 EE UU,ee uu,unreviewed
 EE.UU.,ee.uu.,unreviewed
@@ -251,13 +232,14 @@ Egipto,egipto,unreviewed
 El Gordo,el gordo,unreviewed
 El Gordo de la Lotería de Navidad,el gordo de la loteria de navidad,unreviewed
 El Hormiguero,el hormiguero,unreviewed
+El Niño,el niño,unreviewed
+El Rastreador,el rastreador,unreviewed
 El Salvador,el salvador,unreviewed
 El tiempo,el tiempo,unreviewed
 Elecciones,elecciones,unreviewed
 Elecciones Municipales,elecciones municipales,unreviewed
 Eleccions Municipals,eleccions municipals,unreviewed
 Electricidad,electricidad,unreviewed
-Elma Saiz,elma saiz,unreviewed
 Embajadas,embajadas,unreviewed
 Emiratos Árabes Unidos,emiratos arabes unidos,unreviewed
 Emmanuel Macron,emmanuel macron,unreviewed
@@ -273,13 +255,11 @@ Enseñanza pública,enseñanza publica,unreviewed
 Entrenadores,entrenadores,unreviewed
 Equipaje de mano.,equipaje de mano.,unreviewed
 Era,era,unreviewed
-ERC Esquerra Republicana de Cataluña,erc esquerra republicana de cataluña,unreviewed
 Ernest Urtasun,ernest urtasun,unreviewed
 Eslovaquia,eslovaquia,unreviewed
 España.,españa.,unreviewed
 Español,español,unreviewed
 Espionaje,espionaje,unreviewed
-Estados Unidos.,estados unidos.,unreviewed
 Estafas,estafas,unreviewed
 Estatutos de autonomía,estatutos de autonomia,unreviewed
 Esther López,esther lopez,unreviewed
@@ -296,10 +276,8 @@ Extremadura,extremadura,unreviewed
 Fallecimientos,fallecimientos,unreviewed
 Familia,familia,unreviewed
 Famosos,famosos,unreviewed
-Farmacias,farmacias,unreviewed
 Felipe González,felipe gonzalez,unreviewed
 Feminismo,feminismo,unreviewed
-Fenómenos costeros,fenomenos costeros,unreviewed
 Fernando de la Rúa,fernando de la rua,unreviewed
 Fernando Grande-Marlaska,fernando grande-marlaska,unreviewed
 Ferraz,ferraz,unreviewed
@@ -307,8 +285,6 @@ Ficción,ficcion,unreviewed
 Fidel Castro,fidel castro,unreviewed
 Filmin,filmin,unreviewed
 Financiación de partidos,financiacion de partidos,unreviewed
-Financiación ilegal,financiacion ilegal,unreviewed
-Financiación partidos,financiacion partidos,unreviewed
 Finanzas,finanzas,unreviewed
 Fiscalía Anticorrupción,fiscalia anticorrupcion,unreviewed
 Fiscalía Europea,fiscalia europea,unreviewed
@@ -319,6 +295,7 @@ Fondos buitre,fondos buitre,unreviewed
 Fondos de inversión,fondos de inversion,unreviewed
 Fondos Next Generation,fondos next generation,unreviewed
 Formación Profesional,formacion profesional,unreviewed
+Formosa,formosa,unreviewed
 Francia,francia,unreviewed
 Francina Armengol,francina armengol,unreviewed
 Francisco Martínez,francisco martinez,unreviewed
@@ -328,13 +305,10 @@ Franquismo,franquismo,unreviewed
 Fraudes,fraudes,unreviewed
 Frente Amplio,frente amplio,unreviewed
 Frigiliana,frigiliana,unreviewed
-Frontera de Ceuta,frontera de ceuta,unreviewed
-Frontera de Melilla,frontera de melilla,unreviewed
 Fuengirola,fuengirola,unreviewed
 Fuerzas Armadas,fuerzas armadas,unreviewed
 Fundación Disenso,fundacion disenso,unreviewed
 Fútbol,futbol,unreviewed
-Fútbol Internacional,futbol internacional,unreviewed
 Fútbol.,futbol.,unreviewed
 Futbolistas,futbolistas,unreviewed
 G-20,g-20,unreviewed
@@ -343,6 +317,7 @@ Gadgets,gadgets,unreviewed
 Gadi Eisenkot,gadi eisenkot,unreviewed
 Gadi Eisenkot​,gadi eisenkot​,unreviewed
 Galicia,galicia,unreviewed
+Galicia.,galicia.,unreviewed
 Gaza,gaza,unreviewed
 Generalitat Cataluña,generalitat cataluña,unreviewed
 Generalitat de Cataluña,generalitat de cataluña,unreviewed
@@ -356,18 +331,19 @@ Gijón,gijon,unreviewed
 Gijón.,gijon.,unreviewed
 Giorgia Meloni,giorgia meloni,unreviewed
 Gipuzkoa,gipuzkoa,unreviewed
+Gobierno vasco,gobierno vasco,unreviewed
 Golfo Pérsico,golfo persico,unreviewed
 Google,google,unreviewed
-Gran angular.,gran angular.,unreviewed
+Gran Angular.,gran angular.,unreviewed
 Gran Canaria,gran canaria,unreviewed
 Granada (Provincia),granada (provincia),unreviewed
 Grecia,grecia,unreviewed
 Grupo Bimbo,grupo bimbo,unreviewed
+Grupos musicales,grupos musicales,unreviewed
 Grupos parlamentarios,grupos parlamentarios,unreviewed
 Guardia Civil,guardia civil,unreviewed
 Guerra,guerra,unreviewed
 Guerra civil,guerra civil,unreviewed
-Guerra de Rusia en Ucrania,guerra de rusia en ucrania,unreviewed
 Guerra en Ucrania.,guerra en ucrania.,unreviewed
 Guerra híbrida,guerra hibrida,unreviewed
 Guerra Ucrania,guerra ucrania,unreviewed
@@ -376,6 +352,7 @@ Guinea,guinea,unreviewed
 Hablando sobre España,hablando sobre españa,unreviewed
 Hamás,hamas,unreviewed
 HBO,hbo,unreviewed
+Hezbolá,hezbola,unreviewed
 Hijos,hijos,unreviewed
 Historia,historia,unreviewed
 Homicidios,homicidios,unreviewed
@@ -385,9 +362,7 @@ Huelgas,huelgas,unreviewed
 Iberdrola,iberdrola,unreviewed
 Ibiza,ibiza,unreviewed
 ICE,ice,unreviewed
-Iglesia.,iglesia.,unreviewed
 Ignacio Garriga,ignacio garriga,unreviewed
-Igualdad,igualdad,unreviewed
 Ildefonso Castro,ildefonso castro,unreviewed
 Impuestos,impuestos,unreviewed
 Incendios,incendios,unreviewed
@@ -406,6 +381,7 @@ Inmigrantes Ceuta,inmigrantes ceuta,unreviewed
 Instagram,instagram,unreviewed
 Internacional,internacional,unreviewed
 Internacional.,internacional.,unreviewed
+Intervención,intervencion,unreviewed
 Inundaciones,inundaciones,unreviewed
 Investigación,investigacion,unreviewed
 Investigación judicial,investigacion judicial,unreviewed
@@ -428,13 +404,13 @@ Javier Calvo,javier calvo,unreviewed
 Javier Pérez Dolset,javier perez dolset,unreviewed
 JD Vance,jd vance,unreviewed
 Jeffrey Epstein,jeffrey epstein,unreviewed
+Joan Laporta i Estruch,joan laporta i estruch,unreviewed
 Joaquín Almunia,joaquin almunia,unreviewed
 Jonathan Andic,jonathan andic,unreviewed
 Jordan Bardella,jordan bardella,unreviewed
 Jorge Buxadé,jorge buxade,unreviewed
 Jorge Buxadé Villalba,jorge buxade villalba,unreviewed
 Jorge Fernández Díaz,jorge fernandez diaz,unreviewed
-José Bono,jose bono,unreviewed
 José Daniel Ortega Saavedra,jose daniel ortega saavedra,unreviewed
 José Luis Ábalos,jose luis abalos,unreviewed
 José Luis Calama,jose luis calama,unreviewed
@@ -444,9 +420,9 @@ José Manuel Villarejo,jose manuel villarejo,unreviewed
 José Montilla Aguilera,jose montilla aguilera,unreviewed
 "José Ramón Prado Bugallo ""Sito Miñanco""","jose ramon prado bugallo ""sito miñanco""",unreviewed
 José Villarejo,jose villarejo,unreviewed
+Joseph Biden,joseph biden,unreviewed
 Juan Bravo,juan bravo,unreviewed
 Juan Carlos I,juan carlos i,unreviewed
-Juan Carlos I de España,juan carlos i de españa,unreviewed
 Juan Carlos Peinado,juan carlos peinado,unreviewed
 Juan García-Gallardo,juan garcia-gallardo,unreviewed
 Juan Jesús Vivas,juan jesus vivas,unreviewed
@@ -475,21 +451,20 @@ La Tercera de ABC,la tercera de abc,unreviewed
 LaLiga EA Sports,laliga ea sports,unreviewed
 LaLiga.,laliga.,unreviewed
 Lamine Yamal,lamine yamal,unreviewed
-Lampedusa,lampedusa,unreviewed
 Latinoamérica,latinoamerica,unreviewed
 Lawfare,lawfare,unreviewed
 Legislación,legislacion,unreviewed
 Leire Díez,leire diez,unreviewed
 León (Provincia),leon (provincia),unreviewed
 Letonia,letonia,unreviewed
-Ley de Memoria Democrática,ley de memoria democratica,unreviewed
-Ley de nietos,ley de nietos,unreviewed
 Ley de Transparencia,ley de transparencia,unreviewed
 Libano,libano,unreviewed
+Líbano.,libano.,unreviewed
 Libia,libia,unreviewed
 Libre de marca.,libre de marca.,unreviewed
 Libros,libros,unreviewed
 Liga de Fútbol Profesional,liga de futbol profesional,unreviewed
+Liga Endesa,liga endesa,unreviewed
 Likud,likud,unreviewed
 Lisboa,lisboa,unreviewed
 Literatura,literatura,unreviewed
@@ -497,16 +472,14 @@ Lituania,lituania,unreviewed
 Lluvia,lluvia,unreviewed
 Logroño,logroño,unreviewed
 Londres,londres,unreviewed
-Los Ángeles,los angeles,unreviewed
 Los Javis,los javis,unreviewed
-Lotería,loteria,unreviewed
 Lotería de Navidad,loteria de navidad,unreviewed
+Lotería Nacional,loteria nacional,unreviewed
 Loterías,loterias,unreviewed
 Loterías y Apuestas del Estado,loterias y apuestas del estado,unreviewed
 Loterías y Apuestas del Estado (LAE),loterias y apuestas del estado (lae),unreviewed
-Lucha contra ETA,lucha contra eta,unreviewed
+Lugo,lugo,unreviewed
 Luis Tosar,luis tosar,unreviewed
-Lukoil,lukoil,unreviewed
 Machismo,machismo,unreviewed
 Macroeconomía,macroeconomia,unreviewed
 Madrid,madrid,unreviewed
@@ -518,13 +491,11 @@ Malena Alterio,malena alterio,unreviewed
 Mali,mali,unreviewed
 Mallorca,mallorca,unreviewed
 Mallorca.,mallorca.,unreviewed
-Malversación de fondos,malversacion de fondos,unreviewed
-Manchester United,manchester united,unreviewed
+Maltrato animal,maltrato animal,unreviewed
 Mango,mango,unreviewed
 Manifestación,manifestacion,unreviewed
 Manifestaciones,manifestaciones,unreviewed
 Manuela Bergerot,manuela bergerot,unreviewed
-Mar,mar,unreviewed
 Mar Mediterráneo,mar mediterraneo,unreviewed
 Mar Negro,mar negro,unreviewed
 Marc Márquez,marc marquez,unreviewed
@@ -533,7 +504,6 @@ Marcas Ñ,marcas ñ,unreviewed
 Marco Rubio,marco rubio,unreviewed
 Margarita Robles,margarita robles,unreviewed
 María Chivite,maria chivite,unreviewed
-María Dolores de Cospedal,maria dolores de cospedal,unreviewed
 María Tardón,maria tardon,unreviewed
 Mariano Rajoy,mariano rajoy,unreviewed
 Marruecos,marruecos,unreviewed
@@ -545,22 +515,19 @@ Médicos,medicos,unreviewed
 Medidas seguridad,medidas seguridad,unreviewed
 Medio Ambiente,medio ambiente,unreviewed
 Melania Trump,melania trump,unreviewed
-Melilla,melilla,unreviewed
 Memoria Histórica,memoria historica,unreviewed
 Mercado laboral,mercado laboral,unreviewed
-Mesa del Congreso,mesa del congreso,unreviewed
+Mercadona,mercadona,unreviewed
 Meteorología,meteorologia,unreviewed
 México,mexico,unreviewed
 Miami,miami,unreviewed
 Michael Connelly,michael connelly,unreviewed
-Migración,migracion,unreviewed
 Miguel Díaz-Canel,miguel diaz-canel,unreviewed
 Millonarios,millonarios,unreviewed
 Minería,mineria,unreviewed
 Ministerio de Asuntos Exteriores y Cooperación,ministerio de asuntos exteriores y cooperacion,unreviewed
 Ministerio de Ciencia e Innovación,ministerio de ciencia e innovacion,unreviewed
 Ministerio de Sanidad,ministerio de sanidad,unreviewed
-Ministerio Fiscal,ministerio fiscal,unreviewed
 Ministerio para la Transformación Digital y de la Función Pública,ministerio para la transformacion digital y de la funcion publica,unreviewed
 Minorías religiosas,minorias religiosas,unreviewed
 Mohamed VI,mohamed vi,unreviewed
@@ -568,11 +535,11 @@ Monica Bellucci,monica bellucci,unreviewed
 Mónica García,monica garcia,unreviewed
 Montserrat Lluis,montserrat lluis,unreviewed
 Monumentos,monumentos,unreviewed
+Moscú,moscu,unreviewed
 Mossos d'Esquadra,mossos d'esquadra,unreviewed
 Movistar +,movistar +,unreviewed
 Movistar plus,movistar plus,unreviewed
-Muerte,muerte,unreviewed
-Mujer e igualdad,mujer e igualdad,unreviewed
+Multas,multas,unreviewed
 Mundo,mundo,unreviewed
 Municipios,municipios,unreviewed
 Museos,museos,unreviewed
@@ -580,6 +547,7 @@ Música,musica,unreviewed
 Muxía,muxia,unreviewed
 Myanmar,myanmar,unreviewed
 Nacionalismo,nacionalismo,unreviewed
+Narcos,narcos,unreviewed
 Narcotraficantes,narcotraficantes,unreviewed
 Narcotráfico,narcotrafico,unreviewed
 Natación,natacion,unreviewed
@@ -593,7 +561,7 @@ Newsletter,newsletter,unreviewed
 Nicaragua,nicaragua,unreviewed
 Nicolás Maduro,nicolas maduro,unreviewed
 Nieve,nieve,unreviewed
-Noche Blanca del Flamenco de Córdoba,noche blanca del flamenco de cordoba,unreviewed
+Nochebuena,nochebuena,unreviewed
 Nochevieja,nochevieja,unreviewed
 Norteamérica,norteamerica,unreviewed
 Nostalgia,nostalgia,unreviewed
@@ -609,9 +577,9 @@ ONG,ong,unreviewed
 ONU,onu,unreviewed
 ONU - Organización de las Naciones Unidas,onu-organizacion de las naciones unidas,unreviewed
 Operación Kitchen,operacion kitchen,unreviewed
-Operación salida,operacion salida,unreviewed
 Opinión,opinion,unreviewed
 Oriente Medio,oriente medio,unreviewed
+Oriente Próximo.,oriente proximo.,unreviewed
 Oriol Junqueras,oriol junqueras,unreviewed
 Óscar López,oscar lopez,unreviewed
 Óscar Puente,oscar puente,unreviewed
@@ -626,10 +594,9 @@ Pagos online,pagos online,unreviewed
 Pakistán,pakistan,unreviewed
 Palestina,palestina,unreviewed
 Pamplona,pamplona,unreviewed
-Papa León XIV,papa leon xiv,unreviewed
+Papá Noel,papa noel,unreviewed
 Paraguay,paraguay,unreviewed
 París,paris,unreviewed
-Parlament,parlament,unreviewed
 Parlamento andaluz,parlamento andaluz,unreviewed
 Parlamento Británico,parlamento britanico,unreviewed
 Parlamento Europeo,parlamento europeo,unreviewed
@@ -644,13 +611,11 @@ Partidos políticos,partidos politicos,unreviewed
 Pascual Maragall,pascual maragall,unreviewed
 Pasqual Maragall,pasqual maragall,unreviewed
 Patente de corso.,patente de corso.,unreviewed
-Pedofilia,pedofilia,unreviewed
 Pedro J. Ramírez,pedro j. ramirez,unreviewed
 Películas,peliculas,unreviewed
 Pellegrino Matarazzo,pellegrino matarazzo,unreviewed
 Periodismo,periodismo,unreviewed
 Pesca,pesca,unreviewed
-Pete Hegseth,pete hegseth,unreviewed
 Petróleo,petroleo,unreviewed
 Pilar Llop,pilar llop,unreviewed
 Plataformas digitales,plataformas digitales,unreviewed
@@ -679,7 +644,6 @@ Prisiones,prisiones,unreviewed
 Problema del Milenio.,problema del milenio.,unreviewed
 Procés Independentista Catalán,proces independentista catalan,unreviewed
 Profesorado,profesorado,unreviewed
-Protección de datos,proteccion de datos,unreviewed
 Protestas,protestas,unreviewed
 Protestas estudiantiles,protestas estudiantiles,unreviewed
 Protestas sociales,protestas sociales,unreviewed
@@ -688,12 +652,12 @@ PSC Partido Socialista de Cataluña,psc partido socialista de cataluña,unreview
 PSE-EE PSOE,pse-ee psoe,unreviewed
 Pueblos,pueblos,unreviewed
 Pueblos indígenas,pueblos indigenas,unreviewed
-Puentes,puentes,unreviewed
 Puerto de Valencia,puerto de valencia,unreviewed
 Racismo,racismo,unreviewed
 Raul arevalo,raul arevalo,unreviewed
-Real Betis,real betis,unreviewed
+Real Club Celta de Vigo,real club celta de vigo,unreviewed
 Real Madrid,real madrid,unreviewed
+Real Madrid Baloncesto,real madrid baloncesto,unreviewed
 Real Madrid CF,real madrid cf,unreviewed
 Real Sociedad,real sociedad,unreviewed
 Real Sociedad de Fútbol,real sociedad de futbol,unreviewed
@@ -703,25 +667,23 @@ Redes sociales,redes sociales,unreviewed
 Referéndum,referendum,unreviewed
 Refugiados,refugiados,unreviewed
 Regalos,regalos,unreviewed
-Registro Mercantil,registro mercantil,unreviewed
+Región de Murcia,region de murcia,unreviewed
+"Relationships, Friends, & Family","relationships, friends, & family",unreviewed
 Relevo en el PSOE,relevo en el psoe,unreviewed
 Religión,religion,unreviewed
 Renfe,renfe,unreviewed
-Repartidores,repartidores,unreviewed
 Republica Dominicana,republica dominicana,unreviewed
 Revolución Cubana,revolucion cubana,unreviewed
 Reyes Magos,reyes magos,unreviewed
-Rihanna,rihanna,unreviewed
 Río Amazonas,rio amazonas,unreviewed
+Robos,robos,unreviewed
 Rock,rock,unreviewed
 Rodrigo Sorogoyen,rodrigo sorogoyen,unreviewed
 Rohingyas,rohingyas,unreviewed
 RTVE (Radiotelevisión Española),rtve (radiotelevision española),unreviewed
 Rumanía,rumania,unreviewed
-SALF - Se Acabó La Fiesta,salf-se acabo la fiesta,unreviewed
 Salud,salud,unreviewed
-Salvamento marítimo,salvamento maritimo,unreviewed
-San Javier,san javier,unreviewed
+Salvamento Marítimo,salvamento maritimo,unreviewed
 Sanidad privada,sanidad privada,unreviewed
 Sanidad Pública,sanidad publica,unreviewed
 Santiago Carrillo,santiago carrillo,unreviewed
@@ -735,7 +697,6 @@ Secuestros,secuestros,unreviewed
 Segunda Guerra Mundial,segunda guerra mundial,unreviewed
 Seguridad,seguridad,unreviewed
 Seguridad Social,seguridad social,unreviewed
-Seguridad vial,seguridad vial,unreviewed
 Sentencias condenatorias,sentencias condenatorias,unreviewed
 SEPI Sociedad Estatal Participaciones Industriales,sepi sociedad estatal participaciones industriales,unreviewed
 Serbia,serbia,unreviewed
@@ -748,7 +709,6 @@ Silvia Intxaurrondo,silvia intxaurrondo,unreviewed
 Silvia Orriols,silvia orriols,unreviewed
 Sindicatos,sindicatos,unreviewed
 SkyShowtime,skyshowtime,unreviewed
-Social Issues,social issues,unreviewed
 Sociedad,sociedad,unreviewed
 Somalia,somalia,unreviewed
 Somos,somos,unreviewed
@@ -760,6 +720,7 @@ Sucesos.,sucesos.,unreviewed
 Sudán,sudan,unreviewed
 Sueldos,sueldos,unreviewed
 Sueño,sueño,unreviewed
+Supermercados,supermercados,unreviewed
 Susana Díaz,susana diaz,unreviewed
 Susqueda,susqueda,unreviewed
 Tarjetas crédito,tarjetas credito,unreviewed
@@ -774,12 +735,11 @@ Televisión,television,unreviewed
 Temporal,temporal,unreviewed
 Temporales,temporales,unreviewed
 Tendencias,tendencias,unreviewed
-Tercera Edad,tercera edad,unreviewed
 Terrorismo,terrorismo,unreviewed
 Terrorismo yihadista,terrorismo yihadista,unreviewed
-The Economist,the economist,unreviewed
 The Guardian,the guardian,unreviewed
 The New York Times,the new york times,unreviewed
+Timothée Chalamet,timothee chalamet,unreviewed
 Tip@s de interés.,tip@s de interes.,unreviewed
 Tokio,tokio,unreviewed
 Toledo,toledo,unreviewed
@@ -793,13 +753,12 @@ Transformación digital,transformacion digital,unreviewed
 Transición,transicion,unreviewed
 Transición española,transicion española,unreviewed
 Transporte,transporte,unreviewed
-Transportes,transportes,unreviewed
 Transportes.,transportes.,unreviewed
+Traspaso de poderes.,traspaso de poderes.,unreviewed
 Traspinedo,traspinedo,unreviewed
 Trastornos del sueño,trastornos del sueño,unreviewed
 Trenes,trenes,unreviewed
 Triatlón,triatlon,unreviewed
-Tribunal Constitucional,tribunal constitucional,unreviewed
 Tribunal de Cuentas,tribunal de cuentas,unreviewed
 Tribunal internacional,tribunal internacional,unreviewed
 Tribunales,tribunales,unreviewed
@@ -810,31 +769,25 @@ TVE (Televisión Española),tve (television española),unreviewed
 UCD,ucd,unreviewed
 UCO,uco,unreviewed
 UCO - Unidad Central Operativa,uco-unidad central operativa,unreviewed
-Ucrania vuelve a atacar el puente de Crimea,ucrania vuelve a atacar el puente de crimea,unreviewed
 UDEF,udef,unreviewed
 UE - Unión Europea,ue-union europea,unreviewed
 UH ABC,uh abc,unreviewed
 Últimas noticias,ultimas noticias,unreviewed
 Ultraderecha,ultraderecha,unreviewed
 Unión Europea (UE),union europea (ue),unreviewed
-Unión soviética,union sovietica,unreviewed
 Universidad,universidad,unreviewed
 Universidades,universidades,unreviewed
 Universitarios,universitarios,unreviewed
 Urbanismo,urbanismo,unreviewed
-Urda,urda,unreviewed
-URSS,urss,unreviewed
 Ursula von der Leyen,ursula von der leyen,unreviewed
 Valladolid,valladolid,unreviewed
 Vallecas,vallecas,unreviewed
-Vaticano,vaticano,unreviewed
 Vélez-Málaga,velez-malaga,unreviewed
 Venezuela,venezuela,unreviewed
 Venezuela.,venezuela.,unreviewed
 Venta datos personales,venta datos personales,unreviewed
 Viajes,viajes,unreviewed
 Vicálvaro,vicalvaro,unreviewed
-Vídeo viral,video viral,unreviewed
 Viento,viento,unreviewed
 Vincent Cassel,vincent cassel,unreviewed
 Vinícius Júnior,vinicius junior,unreviewed
@@ -849,5 +802,4 @@ Walt Whitman,walt whitman,unreviewed
 Washington D.C.,washington d.c.,unreviewed
 Xi Jinping,xi jinping,unreviewed
 Xunta Galicia,xunta galicia,unreviewed
-Zaragoza,zaragoza,unreviewed
 Zodiaco,zodiaco,unreviewed
