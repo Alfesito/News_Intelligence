@@ -1,152 +1,152 @@
 {
-  "Vox": {
-    "title": 44,
-    "subtitle": 27,
-    "total": 71
-  },
   "Partido Popular": {
-    "title": 34,
-    "subtitle": 34,
-    "total": 68
+    "title": 81,
+    "subtitle": 43,
+    "total": 124
   },
-  "Alberto Núñez Feijóo": {
-    "title": 34,
-    "subtitle": 16,
-    "total": 50
-  },
-  "Ucrania": {
-    "title": 27,
-    "subtitle": 14,
-    "total": 41
+  "Vox": {
+    "title": 56,
+    "subtitle": 32,
+    "total": 88
   },
   "Pedro Sánchez": {
-    "title": 24,
-    "subtitle": 16,
-    "total": 40
+    "title": 49,
+    "subtitle": 25,
+    "total": 74
   },
-  "Donald Trump": {
-    "title": 23,
-    "subtitle": 14,
-    "total": 37
+  "Ucrania": {
+    "title": 41,
+    "subtitle": 19,
+    "total": 60
   },
-  "Policía": {
-    "title": 14,
-    "subtitle": 20,
-    "total": 34
+  "Indulto": {
+    "title": 25,
+    "subtitle": 27,
+    "total": 52
   },
   "España": {
-    "title": 18,
-    "subtitle": 14,
-    "total": 32
+    "title": 26,
+    "subtitle": 18,
+    "total": 44
+  },
+  "Alberto Núñez Feijóo": {
+    "title": 26,
+    "subtitle": 15,
+    "total": 41
+  },
+  "Donald Trump": {
+    "title": 24,
+    "subtitle": 17,
+    "total": 41
   },
   "Estados Unidos": {
-    "title": 15,
-    "subtitle": 13,
-    "total": 28
-  },
-  "Inteligencia artificial": {
     "title": 18,
-    "subtitle": 10,
-    "total": 28
-  },
-  "PSOE": {
-    "title": 14,
-    "subtitle": 14,
-    "total": 28
-  },
-  "Rusia": {
-    "title": 19,
-    "subtitle": 8,
-    "total": 27
+    "subtitle": 17,
+    "total": 35
   },
   "Navidad": {
-    "title": 19,
-    "subtitle": 7,
-    "total": 26
+    "title": 25,
+    "subtitle": 9,
+    "total": 34
   },
-  "Cuba": {
-    "title": 15,
-    "subtitle": 7,
-    "total": 22
+  "PSOE": {
+    "title": 16,
+    "subtitle": 14,
+    "total": 30
   },
-  "Seguridad": {
+  "Congreso de los Diputados": {
+    "title": 13,
+    "subtitle": 11,
+    "total": 24
+  },
+  "Rusia": {
+    "title": 14,
+    "subtitle": 10,
+    "total": 24
+  },
+  "Policía": {
     "title": 6,
     "subtitle": 16,
     "total": 22
   },
-  "Congreso de los Diputados": {
-    "title": 13,
-    "subtitle": 8,
+  "Europa": {
+    "title": 9,
+    "subtitle": 12,
     "total": 21
   },
-  "Madrid": {
+  "Palacio de la Moncloa": {
+    "title": 8,
+    "subtitle": 13,
+    "total": 21
+  },
+  "Drones": {
+    "title": 13,
+    "subtitle": 7,
+    "total": 20
+  },
+  "Protestas": {
     "title": 10,
     "subtitle": 10,
     "total": 20
   },
-  "Europa": {
-    "title": 5,
-    "subtitle": 14,
+  "Fiscal General del Estado": {
+    "title": 15,
+    "subtitle": 4,
     "total": 19
+  },
+  "Guardia Civil": {
+    "title": 13,
+    "subtitle": 6,
+    "total": 19
+  },
+  "Inteligencia artificial": {
+    "title": 10,
+    "subtitle": 9,
+    "total": 19
+  },
+  "Madrid": {
+    "title": 14,
+    "subtitle": 5,
+    "total": 19
+  },
+  "Consejo de Ministros": {
+    "title": 7,
+    "subtitle": 11,
+    "total": 18
+  },
+  "Seguridad": {
+    "title": 5,
+    "subtitle": 13,
+    "total": 18
   },
   "Benjamín Netanyahu": {
     "title": 14,
-    "subtitle": 4,
-    "total": 18
+    "subtitle": 3,
+    "total": 17
   },
-  "Fiscalía General del Estado": {
-    "title": 6,
-    "subtitle": 12,
-    "total": 18
-  },
-  "Ceuta": {
+  "Cuba": {
     "title": 12,
     "subtitle": 5,
     "total": 17
   },
-  "Francia": {
-    "title": 12,
-    "subtitle": 5,
+  "Unión Europea": {
+    "title": 10,
+    "subtitle": 7,
     "total": 17
   },
-  "Guerra": {
-    "title": 11,
-    "subtitle": 5,
+  "Alvaro García Ortiz": {
+    "title": 5,
+    "subtitle": 11,
     "total": 16
   },
-  "AfD": {
+  "Borrasca": {
     "title": 12,
-    "subtitle": 3,
-    "total": 15
+    "subtitle": 4,
+    "total": 16
   },
-  "Mundo": {
-    "title": 6,
-    "subtitle": 9,
-    "total": 15
-  },
-  "Protestas": {
-    "title": 10,
-    "subtitle": 5,
-    "total": 15
-  },
-  "China": {
-    "title": 9,
-    "subtitle": 5,
-    "total": 14
-  },
-  "Datos": {
-    "title": 7,
-    "subtitle": 7,
-    "total": 14
-  },
-  "Manifestaciones": {
-    "title": 5,
-    "subtitle": 9,
-    "total": 14
-  },
-  "Palacio de la Moncloa": {
-    "title": 4,
-    "subtitle": 10,
-    "total": 14
+  "Fiscalía General del Estado": {
+    "title": 3,
+    "subtitle": 13,
+    "total": 16
   }
 }
