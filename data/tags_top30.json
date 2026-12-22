@@ -1,152 +1,152 @@
 {
+  "Indulto": {
+    "title": 101,
+    "subtitle": 32,
+    "total": 133
+  },
   "Partido Popular": {
-    "title": 81,
-    "subtitle": 43,
-    "total": 124
+    "title": 63,
+    "subtitle": 41,
+    "total": 104
+  },
+  "Navidad": {
+    "title": 60,
+    "subtitle": 37,
+    "total": 97
+  },
+  "Lotería": {
+    "title": 47,
+    "subtitle": 35,
+    "total": 82
   },
   "Vox": {
-    "title": 56,
-    "subtitle": 32,
-    "total": 88
+    "title": 44,
+    "subtitle": 34,
+    "total": 78
+  },
+  "Congreso de los Diputados": {
+    "title": 39,
+    "subtitle": 38,
+    "total": 77
+  },
+  "Lotería de Navidad": {
+    "title": 45,
+    "subtitle": 28,
+    "total": 73
   },
   "Pedro Sánchez": {
-    "title": 49,
-    "subtitle": 25,
-    "total": 74
+    "title": 42,
+    "subtitle": 30,
+    "total": 72
   },
-  "Ucrania": {
-    "title": 41,
-    "subtitle": 19,
-    "total": 60
+  "Alberto Núñez Feijóo": {
+    "title": 37,
+    "subtitle": 17,
+    "total": 54
   },
-  "Indulto": {
-    "title": 25,
-    "subtitle": 27,
+  "Senado": {
+    "title": 28,
+    "subtitle": 24,
     "total": 52
   },
   "España": {
-    "title": 26,
-    "subtitle": 18,
-    "total": 44
+    "title": 30,
+    "subtitle": 20,
+    "total": 50
   },
-  "Alberto Núñez Feijóo": {
-    "title": 26,
+  "PSOE": {
+    "title": 33,
     "subtitle": 15,
-    "total": 41
+    "total": 48
+  },
+  "En directo": {
+    "title": 25,
+    "subtitle": 13,
+    "total": 38
   },
   "Donald Trump": {
-    "title": 24,
-    "subtitle": 17,
-    "total": 41
+    "title": 23,
+    "subtitle": 13,
+    "total": 36
+  },
+  "Ucrania": {
+    "title": 21,
+    "subtitle": 14,
+    "total": 35
+  },
+  "Fiscalía General del Estado": {
+    "title": 9,
+    "subtitle": 25,
+    "total": 34
+  },
+  "Justicia": {
+    "title": 17,
+    "subtitle": 15,
+    "total": 32
+  },
+  "La Fiscalía": {
+    "title": 9,
+    "subtitle": 23,
+    "total": 32
   },
   "Estados Unidos": {
     "title": 18,
-    "subtitle": 17,
-    "total": 35
+    "subtitle": 13,
+    "total": 31
   },
-  "Navidad": {
-    "title": 25,
-    "subtitle": 9,
-    "total": 34
-  },
-  "PSOE": {
-    "title": 16,
-    "subtitle": 14,
+  "Lotería de Navidad 2026": {
+    "title": 20,
+    "subtitle": 10,
     "total": 30
   },
-  "Congreso de los Diputados": {
-    "title": 13,
-    "subtitle": 11,
-    "total": 24
+  "Inteligencia artificial": {
+    "title": 11,
+    "subtitle": 14,
+    "total": 25
   },
-  "Rusia": {
-    "title": 14,
-    "subtitle": 10,
-    "total": 24
+  "ONU": {
+    "title": 18,
+    "subtitle": 5,
+    "total": 23
   },
   "Policía": {
-    "title": 6,
-    "subtitle": 16,
+    "title": 10,
+    "subtitle": 13,
+    "total": 23
+  },
+  "Premios": {
+    "title": 11,
+    "subtitle": 12,
+    "total": 23
+  },
+  "Marruecos": {
+    "title": 13,
+    "subtitle": 9,
     "total": 22
   },
-  "Europa": {
-    "title": 9,
-    "subtitle": 12,
+  "Israel": {
+    "title": 15,
+    "subtitle": 6,
     "total": 21
+  },
+  "Ceuta": {
+    "title": 17,
+    "subtitle": 2,
+    "total": 19
+  },
+  "Irán": {
+    "title": 12,
+    "subtitle": 7,
+    "total": 19
   },
   "Palacio de la Moncloa": {
-    "title": 8,
+    "title": 6,
     "subtitle": 13,
-    "total": 21
-  },
-  "Drones": {
-    "title": 13,
-    "subtitle": 7,
-    "total": 20
-  },
-  "Protestas": {
-    "title": 10,
-    "subtitle": 10,
-    "total": 20
-  },
-  "Fiscal General del Estado": {
-    "title": 15,
-    "subtitle": 4,
     "total": 19
-  },
-  "Guardia Civil": {
-    "title": 13,
-    "subtitle": 6,
-    "total": 19
-  },
-  "Inteligencia artificial": {
-    "title": 10,
-    "subtitle": 9,
-    "total": 19
-  },
-  "Madrid": {
-    "title": 14,
-    "subtitle": 5,
-    "total": 19
-  },
-  "Consejo de Ministros": {
-    "title": 7,
-    "subtitle": 11,
-    "total": 18
   },
   "Seguridad": {
-    "title": 5,
-    "subtitle": 13,
-    "total": 18
-  },
-  "Benjamín Netanyahu": {
-    "title": 14,
-    "subtitle": 3,
-    "total": 17
-  },
-  "Cuba": {
-    "title": 12,
-    "subtitle": 5,
-    "total": 17
-  },
-  "Unión Europea": {
-    "title": 10,
-    "subtitle": 7,
-    "total": 17
-  },
-  "Alvaro García Ortiz": {
-    "title": 5,
-    "subtitle": 11,
-    "total": 16
-  },
-  "Borrasca": {
-    "title": 12,
-    "subtitle": 4,
-    "total": 16
-  },
-  "Fiscalía General del Estado": {
-    "title": 3,
-    "subtitle": 13,
-    "total": 16
+    "title": 7,
+    "subtitle": 12,
+    "total": 19
   }
 }
