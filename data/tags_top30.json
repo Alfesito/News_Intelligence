@@ -1,152 +1,152 @@
 {
-  "Indulto": {
-    "title": 101,
-    "subtitle": 32,
-    "total": 133
-  },
-  "Partido Popular": {
-    "title": 63,
-    "subtitle": 41,
-    "total": 104
-  },
   "Navidad": {
-    "title": 60,
-    "subtitle": 37,
-    "total": 97
+    "title": 139,
+    "subtitle": 76,
+    "total": 215
   },
   "Lotería": {
-    "title": 47,
-    "subtitle": 35,
-    "total": 82
-  },
-  "Vox": {
-    "title": 44,
-    "subtitle": 34,
-    "total": 78
-  },
-  "Congreso de los Diputados": {
-    "title": 39,
-    "subtitle": 38,
-    "total": 77
+    "title": 116,
+    "subtitle": 70,
+    "total": 186
   },
   "Lotería de Navidad": {
-    "title": 45,
-    "subtitle": 28,
-    "total": 73
+    "title": 106,
+    "subtitle": 58,
+    "total": 164
   },
-  "Pedro Sánchez": {
-    "title": 42,
-    "subtitle": 30,
-    "total": 72
+  "Congreso de los Diputados": {
+    "title": 88,
+    "subtitle": 53,
+    "total": 141
+  },
+  "Partido Popular": {
+    "title": 75,
+    "subtitle": 60,
+    "total": 135
+  },
+  "Vox": {
+    "title": 66,
+    "subtitle": 47,
+    "total": 113
   },
   "Alberto Núñez Feijóo": {
-    "title": 37,
-    "subtitle": 17,
-    "total": 54
+    "title": 56,
+    "subtitle": 36,
+    "total": 92
   },
-  "Senado": {
-    "title": 28,
-    "subtitle": 24,
-    "total": 52
+  "Lotería de Navidad 2026": {
+    "title": 58,
+    "subtitle": 29,
+    "total": 87
   },
-  "España": {
-    "title": 30,
-    "subtitle": 20,
-    "total": 50
+  "Millones": {
+    "title": 33,
+    "subtitle": 38,
+    "total": 71
+  },
+  "El Gordo": {
+    "title": 45,
+    "subtitle": 23,
+    "total": 68
+  },
+  "Premios": {
+    "title": 31,
+    "subtitle": 36,
+    "total": 67
   },
   "PSOE": {
-    "title": 33,
-    "subtitle": 15,
-    "total": 48
+    "title": 32,
+    "subtitle": 27,
+    "total": 59
   },
-  "En directo": {
-    "title": 25,
-    "subtitle": 13,
-    "total": 38
+  "Toledo": {
+    "title": 46,
+    "subtitle": 12,
+    "total": 58
+  },
+  "Senado": {
+    "title": 36,
+    "subtitle": 20,
+    "total": 56
   },
   "Donald Trump": {
-    "title": 23,
-    "subtitle": 13,
+    "title": 39,
+    "subtitle": 16,
+    "total": 55
+  },
+  "En directo": {
+    "title": 32,
+    "subtitle": 20,
+    "total": 52
+  },
+  "Pedro Sánchez": {
+    "title": 34,
+    "subtitle": 12,
+    "total": 46
+  },
+  "España": {
+    "title": 25,
+    "subtitle": 16,
+    "total": 41
+  },
+  "Estados Unidos": {
+    "title": 28,
+    "subtitle": 11,
+    "total": 39
+  },
+  "Irán": {
+    "title": 24,
+    "subtitle": 14,
+    "total": 38
+  },
+  "Indulto": {
+    "title": 30,
+    "subtitle": 6,
+    "total": 36
+  },
+  "Santiago Abascal": {
+    "title": 19,
+    "subtitle": 17,
     "total": 36
   },
   "Ucrania": {
-    "title": 21,
-    "subtitle": 14,
-    "total": 35
-  },
-  "Fiscalía General del Estado": {
-    "title": 9,
-    "subtitle": 25,
+    "title": 22,
+    "subtitle": 12,
     "total": 34
   },
-  "Justicia": {
-    "title": 17,
-    "subtitle": 15,
+  "Cayetana Álvarez de Toledo": {
+    "title": 24,
+    "subtitle": 9,
+    "total": 33
+  },
+  "Madrid": {
+    "title": 15,
+    "subtitle": 17,
     "total": 32
   },
-  "La Fiscalía": {
-    "title": 9,
-    "subtitle": 23,
-    "total": 32
-  },
-  "Estados Unidos": {
-    "title": 18,
-    "subtitle": 13,
-    "total": 31
-  },
-  "Lotería de Navidad 2026": {
-    "title": 20,
-    "subtitle": 10,
+  "Cuatro": {
+    "title": 13,
+    "subtitle": 17,
     "total": 30
   },
-  "Inteligencia artificial": {
-    "title": 11,
-    "subtitle": 14,
-    "total": 25
-  },
-  "ONU": {
-    "title": 18,
-    "subtitle": 5,
-    "total": 23
-  },
-  "Policía": {
-    "title": 10,
-    "subtitle": 13,
-    "total": 23
-  },
-  "Premios": {
-    "title": 11,
-    "subtitle": 12,
-    "total": 23
-  },
-  "Marruecos": {
-    "title": 13,
-    "subtitle": 9,
-    "total": 22
+  "Guerra": {
+    "title": 17,
+    "subtitle": 11,
+    "total": 28
   },
   "Israel": {
-    "title": 15,
-    "subtitle": 6,
-    "total": 21
+    "title": 17,
+    "subtitle": 7,
+    "total": 24
   },
   "Ceuta": {
     "title": 17,
-    "subtitle": 2,
-    "total": 19
+    "subtitle": 6,
+    "total": 23
   },
-  "Irán": {
-    "title": 12,
-    "subtitle": 7,
-    "total": 19
-  },
-  "Palacio de la Moncloa": {
-    "title": 6,
-    "subtitle": 13,
-    "total": 19
-  },
-  "Seguridad": {
-    "title": 7,
-    "subtitle": 12,
-    "total": 19
+  "Inteligencia artificial": {
+    "title": 14,
+    "subtitle": 9,
+    "total": 23
   }
 }
