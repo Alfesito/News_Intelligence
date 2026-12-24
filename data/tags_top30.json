@@ -1,152 +1,152 @@
 {
-  "Navidad": {
-    "title": 139,
-    "subtitle": 76,
-    "total": 215
-  },
-  "Lotería": {
-    "title": 116,
-    "subtitle": 70,
-    "total": 186
-  },
-  "Lotería de Navidad": {
-    "title": 106,
-    "subtitle": 58,
-    "total": 164
-  },
   "Congreso de los Diputados": {
-    "title": 88,
-    "subtitle": 53,
-    "total": 141
-  },
-  "Partido Popular": {
-    "title": 75,
-    "subtitle": 60,
-    "total": 135
+    "title": 94,
+    "subtitle": 71,
+    "total": 165
   },
   "Vox": {
-    "title": 66,
-    "subtitle": 47,
-    "total": 113
+    "title": 53,
+    "subtitle": 55,
+    "total": 108
   },
-  "Alberto Núñez Feijóo": {
-    "title": 56,
-    "subtitle": 36,
-    "total": 92
-  },
-  "Lotería de Navidad 2026": {
-    "title": 58,
-    "subtitle": 29,
-    "total": 87
-  },
-  "Millones": {
-    "title": 33,
-    "subtitle": 38,
-    "total": 71
-  },
-  "El Gordo": {
-    "title": 45,
-    "subtitle": 23,
-    "total": 68
-  },
-  "Premios": {
-    "title": 31,
-    "subtitle": 36,
-    "total": 67
-  },
-  "PSOE": {
-    "title": 32,
-    "subtitle": 27,
-    "total": 59
-  },
-  "Toledo": {
-    "title": 46,
-    "subtitle": 12,
-    "total": 58
-  },
-  "Senado": {
-    "title": 36,
-    "subtitle": 20,
-    "total": 56
-  },
-  "Donald Trump": {
+  "Partido Popular": {
     "title": 39,
-    "subtitle": 16,
-    "total": 55
-  },
-  "En directo": {
-    "title": 32,
-    "subtitle": 20,
-    "total": 52
-  },
-  "Pedro Sánchez": {
-    "title": 34,
-    "subtitle": 12,
-    "total": 46
+    "subtitle": 51,
+    "total": 90
   },
   "España": {
-    "title": 25,
-    "subtitle": 16,
-    "total": 41
+    "title": 31,
+    "subtitle": 26,
+    "total": 57
   },
-  "Estados Unidos": {
-    "title": 28,
+  "Navidad": {
+    "title": 31,
     "subtitle": 11,
-    "total": 39
-  },
-  "Irán": {
-    "title": 24,
-    "subtitle": 14,
-    "total": 38
-  },
-  "Indulto": {
-    "title": 30,
-    "subtitle": 6,
-    "total": 36
-  },
-  "Santiago Abascal": {
-    "title": 19,
-    "subtitle": 17,
-    "total": 36
-  },
-  "Ucrania": {
-    "title": 22,
-    "subtitle": 12,
-    "total": 34
+    "total": 42
   },
   "Cayetana Álvarez de Toledo": {
+    "title": 22,
+    "subtitle": 17,
+    "total": 39
+  },
+  "Ucrania": {
     "title": 24,
-    "subtitle": 9,
-    "total": 33
+    "subtitle": 15,
+    "total": 39
   },
-  "Madrid": {
-    "title": 15,
-    "subtitle": 17,
-    "total": 32
+  "Alberto Núñez Feijóo": {
+    "title": 24,
+    "subtitle": 13,
+    "total": 37
   },
-  "Cuatro": {
-    "title": 13,
-    "subtitle": 17,
-    "total": 30
-  },
-  "Guerra": {
-    "title": 17,
+  "Rusia": {
+    "title": 25,
     "subtitle": 11,
-    "total": 28
+    "total": 36
+  },
+  "Clint Eastwood": {
+    "title": 26,
+    "subtitle": 8,
+    "total": 34
+  },
+  "Donald Trump": {
+    "title": 24,
+    "subtitle": 10,
+    "total": 34
   },
   "Israel": {
-    "title": 17,
-    "subtitle": 7,
-    "total": 24
-  },
-  "Ceuta": {
-    "title": 17,
-    "subtitle": 6,
-    "total": 23
-  },
-  "Inteligencia artificial": {
-    "title": 14,
+    "title": 25,
     "subtitle": 9,
+    "total": 34
+  },
+  "Diputados": {
+    "title": 16,
+    "subtitle": 17,
+    "total": 33
+  },
+  "Senado": {
+    "title": 17,
+    "subtitle": 16,
+    "total": 33
+  },
+  "Fiscalía General del Estado": {
+    "title": 21,
+    "subtitle": 10,
+    "total": 31
+  },
+  "La Fiscalía": {
+    "title": 21,
+    "subtitle": 10,
+    "total": 31
+  },
+  "PSOE": {
+    "title": 19,
+    "subtitle": 10,
+    "total": 29
+  },
+  "Estados Unidos": {
+    "title": 24,
+    "subtitle": 3,
+    "total": 27
+  },
+  "Constitución": {
+    "title": 16,
+    "subtitle": 10,
+    "total": 26
+  },
+  "Madrid": {
+    "title": 10,
+    "subtitle": 16,
+    "total": 26
+  },
+  "Cortes Generales": {
+    "title": 11,
+    "subtitle": 12,
     "total": 23
+  },
+  "Tregua": {
+    "title": 22,
+    "subtitle": 1,
+    "total": 23
+  },
+  "Español": {
+    "title": 10,
+    "subtitle": 12,
+    "total": 22
+  },
+  "Investigación": {
+    "title": 12,
+    "subtitle": 10,
+    "total": 22
+  },
+  "China": {
+    "title": 14,
+    "subtitle": 6,
+    "total": 20
+  },
+  "En directo": {
+    "title": 17,
+    "subtitle": 3,
+    "total": 20
+  },
+  "Investidura": {
+    "title": 14,
+    "subtitle": 5,
+    "total": 19
+  },
+  "Audiencia Nacional": {
+    "title": 13,
+    "subtitle": 5,
+    "total": 18
+  },
+  "Fiscalía Europea": {
+    "title": 13,
+    "subtitle": 5,
+    "total": 18
+  },
+  "Pedro Sánchez": {
+    "title": 9,
+    "subtitle": 9,
+    "total": 18
   }
 }
