@@ -1,157 +1,212 @@
 {
   "Congreso de los Diputados": {
-    "title": 94,
-    "subtitle": 71,
-    "total": 165
+    "title": 99,
+    "subtitle": 80,
+    "total": 179
   },
   "Vox": {
-    "title": 53,
-    "subtitle": 55,
-    "total": 108
+    "title": 52,
+    "subtitle": 46,
+    "total": 98
   },
   "Partido Popular": {
-    "title": 39,
+    "title": 46,
     "subtitle": 51,
-    "total": 90
+    "total": 97
   },
-  "España": {
-    "title": 31,
-    "subtitle": 26,
-    "total": 57
-  },
-  "Navidad": {
-    "title": 31,
-    "subtitle": 11,
-    "total": 42
-  },
-  "Cayetana Álvarez de Toledo": {
-    "title": 22,
-    "subtitle": 17,
-    "total": 39
+  "Toledo": {
+    "title": 54,
+    "subtitle": 30,
+    "total": 84
   },
   "Ucrania": {
-    "title": 24,
-    "subtitle": 15,
-    "total": 39
+    "title": 46,
+    "subtitle": 31,
+    "total": 77
+  },
+  "España": {
+    "title": 36,
+    "subtitle": 25,
+    "total": 61
+  },
+  "Navidad": {
+    "title": 46,
+    "subtitle": 12,
+    "total": 58
   },
   "Alberto Núñez Feijóo": {
-    "title": 24,
-    "subtitle": 13,
-    "total": 37
-  },
-  "Rusia": {
-    "title": 25,
-    "subtitle": 11,
-    "total": 36
-  },
-  "Clint Eastwood": {
-    "title": 26,
-    "subtitle": 8,
-    "total": 34
+    "title": 30,
+    "subtitle": 20,
+    "total": 50
   },
   "Donald Trump": {
+    "title": 35,
+    "subtitle": 12,
+    "total": 47
+  },
+  "Estados Unidos": {
+    "title": 32,
+    "subtitle": 13,
+    "total": 45
+  },
+  "Rusia": {
+    "title": 32,
+    "subtitle": 10,
+    "total": 42
+  },
+  "PSOE": {
+    "title": 28,
+    "subtitle": 13,
+    "total": 41
+  },
+  "Cayetana Álvarez de Toledo": {
+    "title": 18,
+    "subtitle": 18,
+    "total": 36
+  },
+  "Pedro Sánchez": {
     "title": 24,
     "subtitle": 10,
     "total": 34
   },
-  "Israel": {
-    "title": 25,
-    "subtitle": 9,
+  "Tregua": {
+    "title": 31,
+    "subtitle": 3,
     "total": 34
   },
   "Diputados": {
-    "title": 16,
-    "subtitle": 17,
+    "title": 15,
+    "subtitle": 18,
     "total": 33
   },
-  "Senado": {
-    "title": 17,
-    "subtitle": 16,
+  "Israel": {
+    "title": 26,
+    "subtitle": 7,
     "total": 33
-  },
-  "Fiscalía General del Estado": {
-    "title": 21,
-    "subtitle": 10,
-    "total": 31
-  },
-  "La Fiscalía": {
-    "title": 21,
-    "subtitle": 10,
-    "total": 31
-  },
-  "PSOE": {
-    "title": 19,
-    "subtitle": 10,
-    "total": 29
-  },
-  "Estados Unidos": {
-    "title": 24,
-    "subtitle": 3,
-    "total": 27
-  },
-  "Constitución": {
-    "title": 16,
-    "subtitle": 10,
-    "total": 26
   },
   "Madrid": {
-    "title": 10,
-    "subtitle": 16,
-    "total": 26
-  },
-  "Cortes Generales": {
-    "title": 11,
-    "subtitle": 12,
-    "total": 23
-  },
-  "Tregua": {
-    "title": 22,
-    "subtitle": 1,
-    "total": 23
-  },
-  "Español": {
-    "title": 10,
-    "subtitle": 12,
-    "total": 22
-  },
-  "Investigación": {
     "title": 12,
-    "subtitle": 10,
-    "total": 22
+    "subtitle": 17,
+    "total": 29
   },
   "China": {
-    "title": 14,
-    "subtitle": 6,
-    "total": 20
-  },
-  "En directo": {
-    "title": 17,
-    "subtitle": 3,
-    "total": 20
-  },
-  "Investidura": {
-    "title": 14,
-    "subtitle": 5,
-    "total": 19
-  },
-  "Audiencia Nacional": {
-    "title": 13,
-    "subtitle": 5,
-    "total": 18
-  },
-  "Fiscalía Europea": {
-    "title": 13,
-    "subtitle": 5,
-    "total": 18
-  },
-  "Pedro Sánchez": {
-    "title": 9,
-    "subtitle": 9,
-    "total": 18
+    "title": 20,
+    "subtitle": 8,
+    "total": 28
   },
   "Nochebuena": {
+    "title": 21,
+    "subtitle": 6,
+    "total": 27
+  },
+  "Lenguas": {
+    "title": 15,
+    "subtitle": 11,
+    "total": 26
+  },
+  "Fiscalía General del Estado": {
+    "title": 15,
+    "subtitle": 10,
+    "total": 25
+  },
+  "La Fiscalía": {
+    "title": 15,
+    "subtitle": 10,
+    "total": 25
+  },
+  "Senado": {
+    "title": 13,
+    "subtitle": 12,
+    "total": 25
+  },
+  "Español": {
+    "title": 9,
+    "subtitle": 13,
+    "total": 22
+  },
+  "Washington": {
+    "title": 4,
+    "subtitle": 18,
+    "total": 22
+  },
+  "Guerra": {
+    "title": 7,
+    "subtitle": 14,
+    "total": 21
+  },
+  "Investidura": {
+    "title": 16,
+    "subtitle": 5,
+    "total": 21
+  },
+  "Rey": {
+    "title": 18,
+    "subtitle": 3,
+    "total": 21
+  },
+  "Constitución": {
+    "title": 9,
+    "subtitle": 11,
+    "total": 20
+  },
+  "Cortes Generales": {
+    "title": 6,
+    "subtitle": 14,
+    "total": 20
+  },
+  "Cuba": {
+    "title": 19,
+    "subtitle": 1,
+    "total": 20
+  },
+  "Investigación": {
+    "title": 6,
+    "subtitle": 14,
+    "total": 20
+  },
+  "Irán": {
+    "title": 11,
+    "subtitle": 8,
+    "total": 19
+  },
+  "Clint Eastwood": {
+    "title": 13,
+    "subtitle": 5,
+    "total": 18
+  },
+  "Esquerra Republicana de Catalunya": {
+    "title": 7,
+    "subtitle": 11,
+    "total": 18
+  },
+  "Inteligencia artificial": {
+    "title": 13,
+    "subtitle": 5,
+    "total": 18
+  },
+  "Datos": {
+    "title": 10,
+    "subtitle": 7,
+    "total": 17
+  },
+  "ONU": {
+    "title": 12,
+    "subtitle": 5,
+    "total": 17
+  },
+  "Audiencia Nacional": {
     "title": 12,
     "subtitle": 4,
+    "total": 16
+  },
+  "Moscú": {
+    "title": 6,
+    "subtitle": 10,
+    "total": 16
+  },
+  "Policia": {
+    "title": 8,
+    "subtitle": 8,
     "total": 16
   },
   "Santiago Abascal": {
@@ -159,154 +214,189 @@
     "subtitle": 10,
     "total": 16
   },
-  "Washington": {
-    "title": 3,
-    "subtitle": 13,
+  "Seguridad": {
+    "title": 9,
+    "subtitle": 7,
     "total": 16
   },
-  "Guerra": {
-    "title": 5,
-    "subtitle": 10,
-    "total": 15
-  },
-  "Irán": {
+  "AfD": {
     "title": 10,
-    "subtitle": 5,
-    "total": 15
+    "subtitle": 4,
+    "total": 14
   },
-  "Drones": {
-    "title": 4,
-    "subtitle": 9,
+  "Ceuta": {
+    "title": 9,
+    "subtitle": 4,
     "total": 13
   },
-  "Rey": {
-    "title": 11,
-    "subtitle": 2,
+  "Parlamento": {
+    "title": 9,
+    "subtitle": 4,
     "total": 13
   },
-  "Serbia": {
-    "title": 12,
-    "subtitle": 1,
-    "total": 13
-  },
-  "Ignacio González": {
-    "title": 12,
-    "subtitle": 0,
+  "Alto el fuego": {
+    "title": 0,
+    "subtitle": 12,
     "total": 12
   },
-  "Inteligencia artificial": {
+  "Ciberataques": {
     "title": 8,
     "subtitle": 4,
     "total": 12
   },
-  "Mujeres": {
-    "title": 9,
-    "subtitle": 3,
+  "Felipe VI": {
+    "title": 7,
+    "subtitle": 5,
     "total": 12
   },
-  "Afd": {
-    "title": 8,
-    "subtitle": 3,
+  "Ministerio de Defensa": {
+    "title": 2,
+    "subtitle": 10,
+    "total": 12
+  },
+  "Serbia": {
+    "title": 10,
+    "subtitle": 2,
+    "total": 12
+  },
+  "Tropas": {
+    "title": 10,
+    "subtitle": 2,
+    "total": 12
+  },
+  "Benjamín Netanyahu": {
+    "title": 6,
+    "subtitle": 5,
     "total": 11
   },
-  "Ceuta": {
+  "Crisis": {
+    "title": 5,
+    "subtitle": 6,
+    "total": 11
+  },
+  "Drones": {
+    "title": 3,
+    "subtitle": 8,
+    "total": 11
+  },
+  "Europa": {
     "title": 7,
     "subtitle": 4,
     "total": 11
   },
-  "Condenado": {
+  "Guardia Civil": {
     "title": 5,
     "subtitle": 6,
     "total": 11
   },
-  "Fiscales": {
-    "title": 6,
-    "subtitle": 5,
-    "total": 11
-  },
-  "Golf": {
-    "title": 9,
-    "subtitle": 2,
-    "total": 11
-  },
-  "Policía": {
-    "title": 4,
-    "subtitle": 7,
-    "total": 11
-  },
-  "Seguridad": {
-    "title": 6,
-    "subtitle": 5,
-    "total": 11
-  },
-  "Ciberataques": {
-    "title": 6,
-    "subtitle": 4,
-    "total": 10
-  },
-  "Cuba": {
-    "title": 10,
+  "Ignacio González": {
+    "title": 11,
     "subtitle": 0,
-    "total": 10
+    "total": 11
   },
-  "Moscú": {
-    "title": 3,
-    "subtitle": 7,
-    "total": 10
-  },
-  "ONU": {
-    "title": 6,
-    "subtitle": 4,
-    "total": 10
+  "Mujeres": {
+    "title": 8,
+    "subtitle": 3,
+    "total": 11
   },
   "Unión Europea": {
+    "title": 7,
+    "subtitle": 4,
+    "total": 11
+  },
+  "Andalucía": {
+    "title": 7,
+    "subtitle": 3,
+    "total": 10
+  },
+  "Condenado": {
+    "title": 6,
+    "subtitle": 4,
+    "total": 10
+  },
+  "Elecciones": {
+    "title": 7,
+    "subtitle": 3,
+    "total": 10
+  },
+  "En directo": {
     "title": 8,
     "subtitle": 2,
     "total": 10
   },
-  "Barcelona": {
+  "Fiscalía Europea": {
+    "title": 7,
+    "subtitle": 3,
+    "total": 10
+  },
+  "Golf": {
+    "title": 8,
+    "subtitle": 2,
+    "total": 10
+  },
+  "Inteligencia": {
+    "title": 7,
+    "subtitle": 3,
+    "total": 10
+  },
+  "Justicia": {
+    "title": 6,
+    "subtitle": 4,
+    "total": 10
+  },
+  "Muerte": {
+    "title": 6,
+    "subtitle": 4,
+    "total": 10
+  },
+  "Valencia": {
+    "title": 6,
+    "subtitle": 4,
+    "total": 10
+  },
+  "Violencia": {
+    "title": 4,
+    "subtitle": 6,
+    "total": 10
+  },
+  "Consumo": {
     "title": 4,
     "subtitle": 5,
     "total": 9
   },
-  "Cine": {
-    "title": 3,
-    "subtitle": 6,
+  "Cárcel": {
+    "title": 1,
+    "subtitle": 8,
     "total": 9
   },
-  "Crisis": {
-    "title": 3,
-    "subtitle": 6,
+  "EE.UU.": {
+    "title": 7,
+    "subtitle": 2,
     "total": 9
   },
-  "Elecciones": {
-    "title": 6,
-    "subtitle": 3,
-    "total": 9
-  },
-  "Esquerra Republicana de Catalunya": {
+  "Empresas": {
     "title": 2,
     "subtitle": 7,
     "total": 9
   },
   "Familia": {
+    "title": 7,
+    "subtitle": 2,
+    "total": 9
+  },
+  "Francia": {
     "title": 8,
     "subtitle": 1,
     "total": 9
   },
-  "Muerte": {
-    "title": 4,
-    "subtitle": 5,
+  "Pekín": {
+    "title": 3,
+    "subtitle": 6,
     "total": 9
   },
-  "Noticias": {
-    "title": 4,
-    "subtitle": 5,
-    "total": 9
-  },
-  "Películas": {
-    "title": 4,
-    "subtitle": 5,
+  "Petróleo": {
+    "title": 7,
+    "subtitle": 2,
     "total": 9
   },
   "Zarzuela": {
@@ -314,34 +404,39 @@
     "subtitle": 4,
     "total": 9
   },
-  "Benjamín Netanyahu": {
+  "DANA": {
+    "title": 7,
+    "subtitle": 1,
+    "total": 8
+  },
+  "EE UU": {
     "title": 4,
     "subtitle": 4,
-    "total": 8
-  },
-  "Cataluña": {
-    "title": 5,
-    "subtitle": 3,
-    "total": 8
-  },
-  "Consumo": {
-    "title": 5,
-    "subtitle": 3,
     "total": 8
   },
   "Era": {
+    "title": 3,
+    "subtitle": 5,
+    "total": 8
+  },
+  "Fiscales": {
+    "title": 3,
+    "subtitle": 5,
+    "total": 8
+  },
+  "Italia": {
+    "title": 7,
+    "subtitle": 1,
+    "total": 8
+  },
+  "Jueces": {
     "title": 4,
     "subtitle": 4,
     "total": 8
   },
-  "Europa": {
+  "Lotería": {
     "title": 5,
     "subtitle": 3,
-    "total": 8
-  },
-  "Jueces": {
-    "title": 3,
-    "subtitle": 5,
     "total": 8
   },
   "Mesa del Congreso": {
@@ -349,34 +444,49 @@
     "subtitle": 1,
     "total": 8
   },
-  "Ministerio de Defensa": {
-    "title": 1,
-    "subtitle": 7,
+  "Trabajo": {
+    "title": 5,
+    "subtitle": 3,
     "total": 8
   },
-  "RTVE": {
-    "title": 6,
-    "subtitle": 2,
+  "Zapatero": {
+    "title": 8,
+    "subtitle": 0,
     "total": 8
+  },
+  "Actualidad": {
+    "title": 2,
+    "subtitle": 5,
+    "total": 7
+  },
+  "Adelante Andalucía": {
+    "title": 6,
+    "subtitle": 1,
+    "total": 7
   },
   "Amnistía": {
     "title": 7,
     "subtitle": 0,
     "total": 7
   },
-  "Empresas": {
-    "title": 2,
-    "subtitle": 5,
+  "Bloqueo": {
+    "title": 5,
+    "subtitle": 2,
     "total": 7
   },
-  "Eurovisión": {
+  "Cataluña": {
+    "title": 3,
+    "subtitle": 4,
+    "total": 7
+  },
+  "Ciberataque": {
+    "title": 7,
+    "subtitle": 0,
+    "total": 7
+  },
+  "Endesa": {
     "title": 6,
     "subtitle": 1,
-    "total": 7
-  },
-  "Felipe VI": {
-    "title": 4,
-    "subtitle": 3,
     "total": 7
   },
   "Finlandia": {
@@ -384,69 +494,89 @@
     "subtitle": 3,
     "total": 7
   },
-  "Francia": {
-    "title": 7,
-    "subtitle": 0,
+  "Frente Amplio": {
+    "title": 3,
+    "subtitle": 4,
     "total": 7
   },
-  "Inteligencia": {
-    "title": 5,
-    "subtitle": 2,
+  "Jóvenes": {
+    "title": 3,
+    "subtitle": 4,
     "total": 7
   },
-  "Justicia": {
+  "Marruecos": {
     "title": 6,
     "subtitle": 1,
     "total": 7
   },
-  "Parlamento": {
+  "Ministerio del Interior": {
+    "title": 1,
+    "subtitle": 6,
+    "total": 7
+  },
+  "Noticias": {
+    "title": 2,
+    "subtitle": 5,
+    "total": 7
+  },
+  "Películas": {
+    "title": 2,
+    "subtitle": 5,
+    "total": 7
+  },
+  "Salud": {
     "title": 4,
     "subtitle": 3,
     "total": 7
   },
-  "Violencia": {
-    "title": 2,
-    "subtitle": 5,
-    "total": 7
-  },
-  "Zapatero": {
-    "title": 7,
-    "subtitle": 0,
-    "total": 7
-  },
-  "Últimas noticias": {
-    "title": 2,
-    "subtitle": 5,
-    "total": 7
-  },
-  "Caribe": {
-    "title": 2,
+  "Venezuela": {
+    "title": 3,
     "subtitle": 4,
-    "total": 6
+    "total": 7
   },
-  "Costas": {
-    "title": 5,
-    "subtitle": 1,
-    "total": 6
-  },
-  "Datos": {
+  "Alemania": {
     "title": 3,
     "subtitle": 3,
     "total": 6
   },
-  "Lotería": {
+  "Ayudas": {
+    "title": 2,
+    "subtitle": 4,
+    "total": 6
+  },
+  "Corrupción": {
+    "title": 2,
+    "subtitle": 4,
+    "total": 6
+  },
+  "DGT": {
     "title": 4,
     "subtitle": 2,
     "total": 6
   },
-  "Lotería de Navidad": {
+  "Dinero": {
+    "title": 3,
+    "subtitle": 3,
+    "total": 6
+  },
+  "EH Bildu": {
     "title": 4,
     "subtitle": 2,
     "total": 6
   },
-  "Marruecos": {
-    "title": 5,
-    "subtitle": 1,
+  "Fronteras": {
+    "title": 0,
+    "subtitle": 6,
+    "total": 6
+  },
+  "Gaza": {
+    "title": 4,
+    "subtitle": 2,
+    "total": 6
+  },
+  "Pakistán": {
+    "title": 4,
+    "subtitle": 2,
     "total": 6
   },
   "Palacio de la Moncloa": {
@@ -454,9 +584,39 @@
     "subtitle": 5,
     "total": 6
   },
-  "Trabajo": {
+  "Perú": {
+    "title": 5,
+    "subtitle": 1,
+    "total": 6
+  },
+  "Plus Ultra": {
+    "title": 6,
+    "subtitle": 0,
+    "total": 6
+  },
+  "Población": {
+    "title": 1,
+    "subtitle": 5,
+    "total": 6
+  },
+  "RTVE": {
     "title": 4,
     "subtitle": 2,
+    "total": 6
+  },
+  "Sur": {
+    "title": 4,
+    "subtitle": 2,
+    "total": 6
+  },
+  "Tiempo": {
+    "title": 1,
+    "subtitle": 5,
+    "total": 6
+  },
+  "Tribunal Constitucional": {
+    "title": 6,
+    "subtitle": 0,
     "total": 6
   },
   "Vivienda": {
@@ -464,24 +624,24 @@
     "subtitle": 3,
     "total": 6
   },
-  "Alemania": {
+  "Volodímir Zelenski": {
     "title": 3,
-    "subtitle": 2,
-    "total": 5
-  },
-  "Andalucía": {
-    "title": 2,
     "subtitle": 3,
-    "total": 5
-  },
-  "Ayudas": {
-    "title": 2,
-    "subtitle": 3,
-    "total": 5
+    "total": 6
   },
   "Bruselas": {
     "title": 2,
     "subtitle": 3,
+    "total": 5
+  },
+  "Casa Blanca": {
+    "title": 1,
+    "subtitle": 4,
+    "total": 5
+  },
+  "Cine": {
+    "title": 1,
+    "subtitle": 4,
     "total": 5
   },
   "Comunidad de Madrid": {
@@ -489,34 +649,44 @@
     "subtitle": 5,
     "total": 5
   },
-  "Corrupción": {
-    "title": 2,
-    "subtitle": 3,
-    "total": 5
-  },
-  "Dinero": {
-    "title": 3,
-    "subtitle": 2,
-    "total": 5
-  },
-  "Economía": {
-    "title": 2,
-    "subtitle": 3,
-    "total": 5
-  },
-  "Exportaciones": {
-    "title": 3,
-    "subtitle": 2,
-    "total": 5
-  },
-  "Guardia Civil": {
-    "title": 2,
-    "subtitle": 3,
-    "total": 5
-  },
-  "Italia": {
+  "Eurovisión": {
     "title": 4,
     "subtitle": 1,
+    "total": 5
+  },
+  "Extrema derecha": {
+    "title": 2,
+    "subtitle": 3,
+    "total": 5
+  },
+  "Fútbol": {
+    "title": 3,
+    "subtitle": 2,
+    "total": 5
+  },
+  "Hamás": {
+    "title": 4,
+    "subtitle": 1,
+    "total": 5
+  },
+  "Harry Potter": {
+    "title": 4,
+    "subtitle": 1,
+    "total": 5
+  },
+  "Internacional": {
+    "title": 0,
+    "subtitle": 5,
+    "total": 5
+  },
+  "Izquierdas": {
+    "title": 4,
+    "subtitle": 1,
+    "total": 5
+  },
+  "Japón": {
+    "title": 2,
+    "subtitle": 3,
     "total": 5
   },
   "Jerusalén": {
@@ -524,7 +694,27 @@
     "subtitle": 3,
     "total": 5
   },
-  "Jóvenes": {
+  "Los demócratas": {
+    "title": 1,
+    "subtitle": 4,
+    "total": 5
+  },
+  "Mayores": {
+    "title": 2,
+    "subtitle": 3,
+    "total": 5
+  },
+  "Migrantes": {
+    "title": 4,
+    "subtitle": 1,
+    "total": 5
+  },
+  "Nvidia": {
+    "title": 3,
+    "subtitle": 2,
+    "total": 5
+  },
+  "ONCE": {
     "title": 2,
     "subtitle": 3,
     "total": 5
@@ -534,39 +724,24 @@
     "subtitle": 2,
     "total": 5
   },
-  "Perú": {
+  "Podemos": {
     "title": 4,
     "subtitle": 1,
     "total": 5
   },
-  "Plus Ultra": {
-    "title": 5,
-    "subtitle": 0,
-    "total": 5
-  },
-  "Salud": {
-    "title": 2,
-    "subtitle": 3,
-    "total": 5
-  },
-  "Sociedad": {
+  "Polémica": {
     "title": 0,
     "subtitle": 5,
     "total": 5
   },
-  "Sur": {
-    "title": 3,
-    "subtitle": 2,
+  "Relaciones": {
+    "title": 2,
+    "subtitle": 3,
     "total": 5
   },
-  "Tiempo": {
-    "title": 1,
-    "subtitle": 4,
-    "total": 5
-  },
-  "Venezuela": {
-    "title": 3,
-    "subtitle": 2,
+  "Servicios secretos": {
+    "title": 0,
+    "subtitle": 5,
     "total": 5
   },
   "Vladimir Putin": {
@@ -574,9 +749,44 @@
     "subtitle": 4,
     "total": 5
   },
+  "Últimas noticias": {
+    "title": 0,
+    "subtitle": 5,
+    "total": 5
+  },
+  "Adif": {
+    "title": 4,
+    "subtitle": 0,
+    "total": 4
+  },
   "Argentina": {
     "title": 2,
     "subtitle": 2,
+    "total": 4
+  },
+  "Bolivia": {
+    "title": 3,
+    "subtitle": 1,
+    "total": 4
+  },
+  "Bonoloto": {
+    "title": 2,
+    "subtitle": 2,
+    "total": 4
+  },
+  "Brasil": {
+    "title": 2,
+    "subtitle": 2,
+    "total": 4
+  },
+  "Canarias": {
+    "title": 1,
+    "subtitle": 3,
+    "total": 4
+  },
+  "Catalán": {
+    "title": 1,
+    "subtitle": 3,
     "total": 4
   },
   "Cisjordania": {
@@ -584,14 +794,19 @@
     "subtitle": 4,
     "total": 4
   },
+  "Congreso.": {
+    "title": 2,
+    "subtitle": 2,
+    "total": 4
+  },
   "Cruz Roja": {
     "title": 4,
     "subtitle": 0,
     "total": 4
   },
-  "DANA": {
-    "title": 3,
-    "subtitle": 1,
+  "Economía": {
+    "title": 0,
+    "subtitle": 4,
     "total": 4
   },
   "Educación": {
@@ -599,9 +814,14 @@
     "subtitle": 3,
     "total": 4
   },
-  "Extranjeros": {
-    "title": 2,
-    "subtitle": 2,
+  "Energía": {
+    "title": 1,
+    "subtitle": 3,
+    "total": 4
+  },
+  "Exportaciones": {
+    "title": 1,
+    "subtitle": 3,
     "total": 4
   },
   "Fiscalía Anticorrupción": {
@@ -609,9 +829,14 @@
     "subtitle": 2,
     "total": 4
   },
-  "Harry Potter": {
-    "title": 3,
-    "subtitle": 1,
+  "Gallego": {
+    "title": 0,
+    "subtitle": 4,
+    "total": 4
+  },
+  "Guantánamo": {
+    "title": 1,
+    "subtitle": 3,
     "total": 4
   },
   "Indulto": {
@@ -624,19 +849,9 @@
     "subtitle": 2,
     "total": 4
   },
-  "Inversión": {
-    "title": 1,
-    "subtitle": 3,
-    "total": 4
-  },
-  "Japón": {
-    "title": 2,
-    "subtitle": 2,
-    "total": 4
-  },
-  "Ministerio del Interior": {
-    "title": 0,
-    "subtitle": 4,
+  "Lotería de Navidad": {
+    "title": 3,
+    "subtitle": 1,
     "total": 4
   },
   "Misiles": {
@@ -644,19 +859,14 @@
     "subtitle": 2,
     "total": 4
   },
-  "Movimiento estudiantil": {
-    "title": 2,
-    "subtitle": 2,
-    "total": 4
-  },
-  "Nvidia": {
-    "title": 3,
-    "subtitle": 1,
-    "total": 4
-  },
   "Pepa Millán": {
     "title": 4,
     "subtitle": 0,
+    "total": 4
+  },
+  "Políticos": {
+    "title": 2,
+    "subtitle": 2,
     "total": 4
   },
   "Refugiados": {
@@ -669,29 +879,34 @@
     "subtitle": 2,
     "total": 4
   },
-  "Relaciones": {
-    "title": 1,
-    "subtitle": 3,
-    "total": 4
-  },
-  "Sabotaje": {
-    "title": 1,
-    "subtitle": 3,
-    "total": 4
-  },
   "Sanidad": {
     "title": 0,
     "subtitle": 4,
     "total": 4
   },
-  "Unión Progresista de Fiscales": {
-    "title": 4,
-    "subtitle": 0,
+  "Sevilla": {
+    "title": 3,
+    "subtitle": 1,
     "total": 4
   },
-  "Valencia": {
-    "title": 1,
-    "subtitle": 3,
+  "Sociedad": {
+    "title": 0,
+    "subtitle": 4,
+    "total": 4
+  },
+  "Tarragona": {
+    "title": 3,
+    "subtitle": 1,
+    "total": 4
+  },
+  "Televisión": {
+    "title": 2,
+    "subtitle": 2,
+    "total": 4
+  },
+  "Tráfico": {
+    "title": 2,
+    "subtitle": 2,
     "total": 4
   },
   "Violencia sexual": {
@@ -699,9 +914,9 @@
     "subtitle": 2,
     "total": 4
   },
-  "Alto el fuego": {
-    "title": 0,
-    "subtitle": 3,
+  "Accidentes": {
+    "title": 3,
+    "subtitle": 0,
     "total": 3
   },
   "América": {
@@ -709,19 +924,34 @@
     "subtitle": 1,
     "total": 3
   },
+  "Andy Burnham": {
+    "title": 2,
+    "subtitle": 1,
+    "total": 3
+  },
+  "Aragón": {
+    "title": 3,
+    "subtitle": 0,
+    "total": 3
+  },
   "Belgrado": {
     "title": 2,
     "subtitle": 1,
     "total": 3
   },
-  "Catalán": {
+  "Caribe": {
     "title": 1,
     "subtitle": 2,
     "total": 3
   },
-  "Congreso.": {
-    "title": 2,
-    "subtitle": 1,
+  "Castilla-La Mancha": {
+    "title": 1,
+    "subtitle": 2,
+    "total": 3
+  },
+  "Derechos humanos": {
+    "title": 0,
+    "subtitle": 3,
     "total": 3
   },
   "Ecuador": {
@@ -729,7 +959,7 @@
     "subtitle": 2,
     "total": 3
   },
-  "EH Bildu": {
+  "El niño": {
     "title": 2,
     "subtitle": 1,
     "total": 3
@@ -749,24 +979,14 @@
     "subtitle": 0,
     "total": 3
   },
-  "Extrema Derecha": {
-    "title": 2,
-    "subtitle": 1,
-    "total": 3
-  },
-  "Frente Amplio": {
+  "Florida": {
     "title": 0,
     "subtitle": 3,
     "total": 3
   },
-  "Fronteras": {
-    "title": 0,
-    "subtitle": 3,
-    "total": 3
-  },
-  "Gaza": {
-    "title": 2,
-    "subtitle": 1,
+  "Funcionarios": {
+    "title": 1,
+    "subtitle": 2,
     "total": 3
   },
   "Gobierno de Coalición": {
@@ -784,9 +1004,19 @@
     "subtitle": 2,
     "total": 3
   },
-  "Guantánamo": {
+  "Hombres": {
+    "title": 2,
+    "subtitle": 1,
+    "total": 3
+  },
+  "ICE": {
     "title": 1,
     "subtitle": 2,
+    "total": 3
+  },
+  "Igualdad": {
+    "title": 2,
+    "subtitle": 1,
     "total": 3
   },
   "Infraestructuras": {
@@ -794,12 +1024,32 @@
     "subtitle": 3,
     "total": 3
   },
-  "Lenguas oficiales": {
-    "title": 0,
-    "subtitle": 3,
+  "Inundaciones": {
+    "title": 2,
+    "subtitle": 1,
     "total": 3
   },
-  "Los demócratas": {
+  "Irak": {
+    "title": 1,
+    "subtitle": 2,
+    "total": 3
+  },
+  "Jensen Huang": {
+    "title": 2,
+    "subtitle": 1,
+    "total": 3
+  },
+  "Jornadas": {
+    "title": 2,
+    "subtitle": 1,
+    "total": 3
+  },
+  "Lluvia": {
+    "title": 2,
+    "subtitle": 1,
+    "total": 3
+  },
+  "Menores": {
     "title": 2,
     "subtitle": 1,
     "total": 3
@@ -814,34 +1064,44 @@
     "subtitle": 0,
     "total": 3
   },
+  "Multas": {
+    "title": 3,
+    "subtitle": 0,
+    "total": 3
+  },
   "Música": {
     "title": 1,
     "subtitle": 2,
     "total": 3
   },
-  "ONCE": {
-    "title": 1,
-    "subtitle": 2,
+  "Nieve": {
+    "title": 3,
+    "subtitle": 0,
     "total": 3
   },
-  "Parlamento Europeo": {
+  "OpenAI": {
+    "title": 3,
+    "subtitle": 0,
+    "total": 3
+  },
+  "Parlamento europeo": {
     "title": 2,
     "subtitle": 1,
     "total": 3
   },
-  "Paro": {
+  "Países Bajos": {
     "title": 2,
     "subtitle": 1,
     "total": 3
   },
-  "PIB": {
+  "Podcast": {
     "title": 2,
     "subtitle": 1,
     "total": 3
   },
-  "Políticos": {
-    "title": 1,
-    "subtitle": 2,
+  "Pornografía": {
+    "title": 2,
+    "subtitle": 1,
     "total": 3
   },
   "Portugal": {
@@ -849,14 +1109,44 @@
     "subtitle": 1,
     "total": 3
   },
+  "Primitiva": {
+    "title": 2,
+    "subtitle": 1,
+    "total": 3
+  },
+  "Rabat": {
+    "title": 0,
+    "subtitle": 3,
+    "total": 3
+  },
+  "Rayo": {
+    "title": 3,
+    "subtitle": 0,
+    "total": 3
+  },
+  "Redes sociales": {
+    "title": 0,
+    "subtitle": 3,
+    "total": 3
+  },
   "Reino Unido": {
     "title": 3,
     "subtitle": 0,
     "total": 3
   },
-  "Servicios secretos": {
-    "title": 0,
-    "subtitle": 3,
+  "Reyes Magos": {
+    "title": 2,
+    "subtitle": 1,
+    "total": 3
+  },
+  "Sabotaje": {
+    "title": 1,
+    "subtitle": 2,
+    "total": 3
+  },
+  "Sudáfrica": {
+    "title": 3,
+    "subtitle": 0,
     "total": 3
   },
   "Tecnología": {
@@ -864,14 +1154,14 @@
     "subtitle": 2,
     "total": 3
   },
-  "Tribunal Supremo": {
-    "title": 1,
-    "subtitle": 2,
+  "Tel Aviv": {
+    "title": 0,
+    "subtitle": 3,
     "total": 3
   },
-  "Tráfico": {
-    "title": 2,
-    "subtitle": 1,
+  "The New York Times": {
+    "title": 0,
+    "subtitle": 3,
     "total": 3
   },
   "Turismo": {
@@ -884,22 +1174,27 @@
     "subtitle": 1,
     "total": 3
   },
+  "Violación": {
+    "title": 0,
+    "subtitle": 3,
+    "total": 3
+  },
+  "Zaragoza": {
+    "title": 0,
+    "subtitle": 3,
+    "total": 3
+  },
+  "Ada Colau": {
+    "title": 0,
+    "subtitle": 2,
+    "total": 2
+  },
   "Adamuz": {
     "title": 2,
     "subtitle": 0,
     "total": 2
   },
-  "Adelante Andalucía": {
-    "title": 1,
-    "subtitle": 1,
-    "total": 2
-  },
-  "Adif": {
-    "title": 2,
-    "subtitle": 0,
-    "total": 2
-  },
-  "Afganistán": {
+  "Al Qaeda": {
     "title": 2,
     "subtitle": 0,
     "total": 2
@@ -909,9 +1204,9 @@
     "subtitle": 2,
     "total": 2
   },
-  "Andy Burnham": {
-    "title": 2,
-    "subtitle": 0,
+  "América Latina": {
+    "title": 1,
+    "subtitle": 1,
     "total": 2
   },
   "Animales": {
@@ -920,11 +1215,6 @@
     "total": 2
   },
   "Anthropic": {
-    "title": 2,
-    "subtitle": 0,
-    "total": 2
-  },
-  "Aragón": {
     "title": 2,
     "subtitle": 0,
     "total": 2
@@ -944,19 +1234,19 @@
     "subtitle": 2,
     "total": 2
   },
-  "Bonoloto": {
-    "title": 1,
-    "subtitle": 1,
+  "Autobús": {
+    "title": 2,
+    "subtitle": 0,
     "total": 2
   },
-  "Brasil": {
-    "title": 1,
-    "subtitle": 1,
+  "Badalona": {
+    "title": 2,
+    "subtitle": 0,
     "total": 2
   },
-  "Canarias": {
-    "title": 1,
-    "subtitle": 1,
+  "Brasilia": {
+    "title": 0,
+    "subtitle": 2,
     "total": 2
   },
   "Carrefour": {
@@ -964,9 +1254,9 @@
     "subtitle": 1,
     "total": 2
   },
-  "Casa Blanca": {
-    "title": 1,
-    "subtitle": 1,
+  "CNI": {
+    "title": 2,
+    "subtitle": 0,
     "total": 2
   },
   "Compromís": {
@@ -979,9 +1269,9 @@
     "subtitle": 0,
     "total": 2
   },
-  "Cádiz": {
-    "title": 0,
-    "subtitle": 2,
+  "Coronavirus": {
+    "title": 2,
+    "subtitle": 0,
     "total": 2
   },
   "Delcy Rodríguez": {
@@ -989,29 +1279,24 @@
     "subtitle": 0,
     "total": 2
   },
-  "DGT": {
-    "title": 1,
-    "subtitle": 1,
-    "total": 2
-  },
-  "Ejercicio": {
+  "Electrónica": {
     "title": 0,
     "subtitle": 2,
     "total": 2
   },
-  "El niño": {
+  "Elon Musk": {
+    "title": 0,
+    "subtitle": 2,
+    "total": 2
+  },
+  "Empleo": {
     "title": 2,
     "subtitle": 0,
     "total": 2
   },
-  "Empleo": {
+  "Eurodreams": {
     "title": 1,
     "subtitle": 1,
-    "total": 2
-  },
-  "Energía": {
-    "title": 0,
-    "subtitle": 2,
     "total": 2
   },
   "Eurovisión 2027": {
@@ -1019,22 +1304,17 @@
     "subtitle": 0,
     "total": 2
   },
-  "Francisco Martínez": {
+  "Gabriel Rufián": {
     "title": 2,
     "subtitle": 0,
     "total": 2
   },
-  "Funcionarios": {
-    "title": 1,
-    "subtitle": 1,
+  "Gafas": {
+    "title": 2,
+    "subtitle": 0,
     "total": 2
   },
-  "Hamás": {
-    "title": 1,
-    "subtitle": 1,
-    "total": 2
-  },
-  "Hollywood": {
+  "HBO": {
     "title": 1,
     "subtitle": 1,
     "total": 2
@@ -1044,19 +1324,24 @@
     "subtitle": 1,
     "total": 2
   },
-  "Internacional": {
-    "title": 0,
-    "subtitle": 2,
+  "Humor": {
+    "title": 1,
+    "subtitle": 1,
     "total": 2
   },
-  "Internet": {
+  "IBEX 35": {
+    "title": 1,
+    "subtitle": 1,
+    "total": 2
+  },
+  "Ibiza": {
     "title": 2,
     "subtitle": 0,
     "total": 2
   },
-  "Izquierdas": {
-    "title": 2,
-    "subtitle": 0,
+  "Inmigrantes": {
+    "title": 1,
+    "subtitle": 1,
     "total": 2
   },
   "Jazz": {
@@ -1064,9 +1349,14 @@
     "subtitle": 0,
     "total": 2
   },
-  "Jornadas": {
-    "title": 2,
-    "subtitle": 0,
+  "Jaén": {
+    "title": 1,
+    "subtitle": 1,
+    "total": 2
+  },
+  "Kaliningrado": {
+    "title": 0,
+    "subtitle": 2,
     "total": 2
   },
   "Ley de Amnistía": {
@@ -1074,7 +1364,37 @@
     "subtitle": 0,
     "total": 2
   },
+  "Londres": {
+    "title": 1,
+    "subtitle": 1,
+    "total": 2
+  },
+  "Lotería del Niño": {
+    "title": 1,
+    "subtitle": 1,
+    "total": 2
+  },
+  "Lotería Nacional": {
+    "title": 1,
+    "subtitle": 1,
+    "total": 2
+  },
+  "Líbano": {
+    "title": 0,
+    "subtitle": 2,
+    "total": 2
+  },
+  "Marco Rubio": {
+    "title": 0,
+    "subtitle": 2,
+    "total": 2
+  },
   "María Corina Machado": {
+    "title": 2,
+    "subtitle": 0,
+    "total": 2
+  },
+  "Meta": {
     "title": 2,
     "subtitle": 0,
     "total": 2
@@ -1084,32 +1404,47 @@
     "subtitle": 1,
     "total": 2
   },
+  "Movimiento estudiantil": {
+    "title": 1,
+    "subtitle": 1,
+    "total": 2
+  },
+  "Muertes": {
+    "title": 1,
+    "subtitle": 1,
+    "total": 2
+  },
+  "Musical": {
+    "title": 0,
+    "subtitle": 2,
+    "total": 2
+  },
+  "Málaga": {
+    "title": 2,
+    "subtitle": 0,
+    "total": 2
+  },
   "México": {
     "title": 1,
     "subtitle": 1,
     "total": 2
   },
-  "Nieve": {
-    "title": 2,
-    "subtitle": 0,
-    "total": 2
-  },
-  "Obituario": {
+  "Nueva York": {
     "title": 0,
     "subtitle": 2,
     "total": 2
   },
-  "Pakistán": {
-    "title": 0,
-    "subtitle": 2,
-    "total": 2
-  },
-  "Partido Nacionalista Vasco": {
+  "ONG": {
     "title": 2,
     "subtitle": 0,
     "total": 2
   },
-  "Pena de muerte": {
+  "Oriente Medio": {
+    "title": 1,
+    "subtitle": 1,
+    "total": 2
+  },
+  "Palestina": {
     "title": 1,
     "subtitle": 1,
     "total": 2
@@ -1117,6 +1452,11 @@
   "Policía Nacional": {
     "title": 0,
     "subtitle": 2,
+    "total": 2
+  },
+  "Polonia": {
+    "title": 2,
+    "subtitle": 0,
     "total": 2
   },
   "Prensa": {
@@ -1129,19 +1469,54 @@
     "subtitle": 0,
     "total": 2
   },
-  "Rabat": {
+  "Protestas": {
     "title": 0,
     "subtitle": 2,
     "total": 2
   },
-  "Redes sociales": {
+  "Renfe": {
+    "title": 2,
+    "subtitle": 0,
+    "total": 2
+  },
+  "Sadam Husein": {
+    "title": 2,
+    "subtitle": 0,
+    "total": 2
+  },
+  "Sanciones": {
+    "title": 1,
+    "subtitle": 1,
+    "total": 2
+  },
+  "Secretario general": {
+    "title": 1,
+    "subtitle": 1,
+    "total": 2
+  },
+  "Singapur": {
+    "title": 2,
+    "subtitle": 0,
+    "total": 2
+  },
+  "Siria": {
     "title": 0,
     "subtitle": 2,
     "total": 2
   },
-  "Salvador Illa": {
+  "Sito Miñanco": {
+    "title": 2,
+    "subtitle": 0,
+    "total": 2
+  },
+  "Sorteos": {
     "title": 0,
     "subtitle": 2,
+    "total": 2
+  },
+  "Superantipático": {
+    "title": 1,
+    "subtitle": 1,
     "total": 2
   },
   "Sáhara Occidental": {
@@ -1149,14 +1524,49 @@
     "subtitle": 0,
     "total": 2
   },
-  "Tel Aviv": {
+  "Taiwán": {
+    "title": 1,
+    "subtitle": 1,
+    "total": 2
+  },
+  "Texas": {
     "title": 0,
     "subtitle": 2,
+    "total": 2
+  },
+  "Tormentas": {
+    "title": 1,
+    "subtitle": 1,
+    "total": 2
+  },
+  "Tranvía": {
+    "title": 2,
+    "subtitle": 0,
+    "total": 2
+  },
+  "Tribunal Supremo": {
+    "title": 1,
+    "subtitle": 1,
+    "total": 2
+  },
+  "Ultraderecha": {
+    "title": 2,
+    "subtitle": 0,
+    "total": 2
+  },
+  "Villancicos": {
+    "title": 1,
+    "subtitle": 1,
     "total": 2
   },
   "Virus": {
     "title": 0,
     "subtitle": 2,
+    "total": 2
+  },
+  "Viñetas": {
+    "title": 1,
+    "subtitle": 1,
     "total": 2
   },
   "Western": {
@@ -1179,12 +1589,12 @@
     "subtitle": 0,
     "total": 1
   },
-  "Accidentes": {
-    "title": 1,
-    "subtitle": 0,
+  "Adicciones": {
+    "title": 0,
+    "subtitle": 1,
     "total": 1
   },
-  "Adicciones": {
+  "Afganistán": {
     "title": 0,
     "subtitle": 1,
     "total": 1
@@ -1214,12 +1624,27 @@
     "subtitle": 0,
     "total": 1
   },
-  "Antonio Guterres": {
+  "Antonio Maíllo": {
+    "title": 1,
+    "subtitle": 0,
+    "total": 1
+  },
+  "António Guterres": {
     "title": 0,
     "subtitle": 1,
     "total": 1
   },
+  "Anuncios": {
+    "title": 1,
+    "subtitle": 0,
+    "total": 1
+  },
   "Análisis": {
+    "title": 0,
+    "subtitle": 1,
+    "total": 1
+  },
+  "Arbo": {
     "title": 1,
     "subtitle": 0,
     "total": 1
@@ -1234,12 +1659,22 @@
     "subtitle": 1,
     "total": 1
   },
+  "Asesinatos": {
+    "title": 0,
+    "subtitle": 1,
+    "total": 1
+  },
   "Asia": {
     "title": 1,
     "subtitle": 0,
     "total": 1
   },
   "Audiencia Provincial": {
+    "title": 0,
+    "subtitle": 1,
+    "total": 1
+  },
+  "AVE": {
     "title": 0,
     "subtitle": 1,
     "total": 1
@@ -1254,7 +1689,17 @@
     "subtitle": 0,
     "total": 1
   },
+  "Banco Santander": {
+    "title": 0,
+    "subtitle": 1,
+    "total": 1
+  },
   "Bancos": {
+    "title": 0,
+    "subtitle": 1,
+    "total": 1
+  },
+  "BBC": {
     "title": 0,
     "subtitle": 1,
     "total": 1
@@ -1269,17 +1714,37 @@
     "subtitle": 0,
     "total": 1
   },
+  "Canadá": {
+    "title": 1,
+    "subtitle": 0,
+    "total": 1
+  },
+  "Cannes": {
+    "title": 0,
+    "subtitle": 1,
+    "total": 1
+  },
+  "Carlos III": {
+    "title": 1,
+    "subtitle": 0,
+    "total": 1
+  },
+  "Carreteras": {
+    "title": 1,
+    "subtitle": 0,
+    "total": 1
+  },
   "Casa Real": {
     "title": 1,
     "subtitle": 0,
     "total": 1
   },
-  "Cineastas": {
+  "Colombia": {
     "title": 0,
     "subtitle": 1,
     "total": 1
   },
-  "Colombia": {
+  "Colonia": {
     "title": 0,
     "subtitle": 1,
     "total": 1
@@ -1299,22 +1764,27 @@
     "subtitle": 1,
     "total": 1
   },
+  "Consejo de Ministros": {
+    "title": 0,
+    "subtitle": 1,
+    "total": 1
+  },
   "Corea del Sur": {
     "title": 1,
     "subtitle": 0,
     "total": 1
   },
-  "Coronavirus": {
-    "title": 1,
-    "subtitle": 0,
-    "total": 1
-  },
-  "Crecimiento económico": {
-    "title": 1,
-    "subtitle": 0,
+  "Crisis migratoria": {
+    "title": 0,
+    "subtitle": 1,
     "total": 1
   },
   "Créditos": {
+    "title": 0,
+    "subtitle": 1,
+    "total": 1
+  },
+  "Cuarto propio": {
     "title": 0,
     "subtitle": 1,
     "total": 1
@@ -1324,12 +1794,17 @@
     "subtitle": 0,
     "total": 1
   },
-  "Deportación": {
+  "Cádiz": {
     "title": 0,
     "subtitle": 1,
     "total": 1
   },
-  "Derechos humanos": {
+  "Cáncer": {
+    "title": 1,
+    "subtitle": 0,
+    "total": 1
+  },
+  "Deportación": {
     "title": 0,
     "subtitle": 1,
     "total": 1
@@ -1339,14 +1814,44 @@
     "subtitle": 0,
     "total": 1
   },
-  "Despidos": {
+  "Diplomacia": {
+    "title": 0,
+    "subtitle": 1,
+    "total": 1
+  },
+  "Discurso de Navidad del rey": {
     "title": 1,
     "subtitle": 0,
+    "total": 1
+  },
+  "Documentales": {
+    "title": 0,
+    "subtitle": 1,
+    "total": 1
+  },
+  "Documentos": {
+    "title": 0,
+    "subtitle": 1,
+    "total": 1
+  },
+  "Donald Tusk": {
+    "title": 0,
+    "subtitle": 1,
     "total": 1
   },
   "Drogas": {
     "title": 0,
     "subtitle": 1,
+    "total": 1
+  },
+  "Ejercicio": {
+    "title": 0,
+    "subtitle": 1,
+    "total": 1
+  },
+  "El exorcista": {
+    "title": 1,
+    "subtitle": 0,
     "total": 1
   },
   "El tiempo": {
@@ -1384,6 +1889,11 @@
     "subtitle": 0,
     "total": 1
   },
+  "Famosos": {
+    "title": 1,
+    "subtitle": 0,
+    "total": 1
+  },
   "Francina Armengol": {
     "title": 0,
     "subtitle": 1,
@@ -1394,9 +1904,19 @@
     "subtitle": 0,
     "total": 1
   },
-  "Gallego": {
+  "Fábricas": {
     "title": 0,
     "subtitle": 1,
+    "total": 1
+  },
+  "Gadi Eisenkot": {
+    "title": 0,
+    "subtitle": 1,
+    "total": 1
+  },
+  "Galicia": {
+    "title": 1,
+    "subtitle": 0,
     "total": 1
   },
   "Gasto público": {
@@ -1419,6 +1939,16 @@
     "subtitle": 1,
     "total": 1
   },
+  "Guerra en Irán": {
+    "title": 0,
+    "subtitle": 1,
+    "total": 1
+  },
+  "Guerra.": {
+    "title": 0,
+    "subtitle": 1,
+    "total": 1
+  },
   "Guyana": {
     "title": 0,
     "subtitle": 1,
@@ -1429,9 +1959,9 @@
     "subtitle": 1,
     "total": 1
   },
-  "HBO": {
-    "title": 0,
-    "subtitle": 1,
+  "Hermanos musulmanes": {
+    "title": 1,
+    "subtitle": 0,
     "total": 1
   },
   "Hizbulá": {
@@ -1444,12 +1974,12 @@
     "subtitle": 0,
     "total": 1
   },
-  "Igualdad": {
-    "title": 1,
-    "subtitle": 0,
+  "Impuesto sobre Sociedades": {
+    "title": 0,
+    "subtitle": 1,
     "total": 1
   },
-  "Impuesto sobre Sociedades": {
+  "Imágenes": {
     "title": 0,
     "subtitle": 1,
     "total": 1
@@ -1459,12 +1989,7 @@
     "subtitle": 0,
     "total": 1
   },
-  "INE": {
-    "title": 1,
-    "subtitle": 0,
-    "total": 1
-  },
-  "Inmigrantes": {
+  "India": {
     "title": 0,
     "subtitle": 1,
     "total": 1
@@ -1477,11 +2002,6 @@
   "Internacional.": {
     "title": 0,
     "subtitle": 1,
-    "total": 1
-  },
-  "Inundaciones": {
-    "title": 1,
-    "subtitle": 0,
     "total": 1
   },
   "Isabel Pantoja": {
@@ -1499,6 +2019,11 @@
     "subtitle": 1,
     "total": 1
   },
+  "JD Vance": {
+    "title": 1,
+    "subtitle": 0,
+    "total": 1
+  },
   "Joachim Gauck": {
     "title": 1,
     "subtitle": 0,
@@ -1507,6 +2032,26 @@
   "Kiko Rivera": {
     "title": 1,
     "subtitle": 0,
+    "total": 1
+  },
+  "La Habana": {
+    "title": 0,
+    "subtitle": 1,
+    "total": 1
+  },
+  "La UE respalda a Zelenski y pide extender dos semanas la tregua de Navidad entre Ucrania y Rusia": {
+    "title": 1,
+    "subtitle": 0,
+    "total": 1
+  },
+  "Lenguas oficiales": {
+    "title": 0,
+    "subtitle": 1,
+    "total": 1
+  },
+  "Lesiones": {
+    "title": 0,
+    "subtitle": 1,
     "total": 1
   },
   "Letizia": {
@@ -1519,11 +2064,6 @@
     "subtitle": 0,
     "total": 1
   },
-  "Londres": {
-    "title": 0,
-    "subtitle": 1,
-    "total": 1
-  },
   "Marine Le Pen": {
     "title": 0,
     "subtitle": 1,
@@ -1534,32 +2074,27 @@
     "subtitle": 1,
     "total": 1
   },
-  "Menores": {
-    "title": 1,
-    "subtitle": 0,
-    "total": 1
-  },
   "Mercadona": {
     "title": 1,
     "subtitle": 0,
     "total": 1
   },
-  "Million Dollar Baby": {
+  "Migraciones": {
     "title": 0,
     "subtitle": 1,
+    "total": 1
+  },
+  "Mister España": {
+    "title": 0,
+    "subtitle": 1,
+    "total": 1
+  },
+  "Monarquía": {
+    "title": 1,
+    "subtitle": 0,
     "total": 1
   },
   "Montañas": {
-    "title": 0,
-    "subtitle": 1,
-    "total": 1
-  },
-  "Movilidad": {
-    "title": 0,
-    "subtitle": 1,
-    "total": 1
-  },
-  "Mystic River": {
     "title": 0,
     "subtitle": 1,
     "total": 1
@@ -1579,7 +2114,22 @@
     "subtitle": 1,
     "total": 1
   },
+  "Naufragios": {
+    "title": 1,
+    "subtitle": 0,
+    "total": 1
+  },
   "Navantia": {
+    "title": 1,
+    "subtitle": 0,
+    "total": 1
+  },
+  "NBA": {
+    "title": 1,
+    "subtitle": 0,
+    "total": 1
+  },
+  "Nepal": {
     "title": 1,
     "subtitle": 0,
     "total": 1
@@ -1599,9 +2149,9 @@
     "subtitle": 0,
     "total": 1
   },
-  "Oriente Medio": {
-    "title": 1,
-    "subtitle": 0,
+  "Opinión": {
+    "title": 0,
+    "subtitle": 1,
     "total": 1
   },
   "Orson Welles": {
@@ -1609,12 +2159,17 @@
     "subtitle": 0,
     "total": 1
   },
+  "OTAN": {
+    "title": 0,
+    "subtitle": 1,
+    "total": 1
+  },
   "PACMA": {
     "title": 1,
     "subtitle": 0,
     "total": 1
   },
-  "Palestina": {
+  "Paraguay": {
     "title": 1,
     "subtitle": 0,
     "total": 1
@@ -1624,24 +2179,24 @@
     "subtitle": 0,
     "total": 1
   },
+  "Paro": {
+    "title": 1,
+    "subtitle": 0,
+    "total": 1
+  },
   "Partido Liberal": {
     "title": 0,
     "subtitle": 1,
     "total": 1
   },
-  "Pedro J. Ramírez": {
-    "title": 0,
-    "subtitle": 1,
+  "Partido Nacionalista Vasco": {
+    "title": 1,
+    "subtitle": 0,
     "total": 1
   },
   "Pensionistas": {
     "title": 1,
     "subtitle": 0,
-    "total": 1
-  },
-  "Petróleo": {
-    "title": 0,
-    "subtitle": 1,
     "total": 1
   },
   "Poesía": {
@@ -1650,16 +2205,6 @@
     "total": 1
   },
   "Pokemon": {
-    "title": 1,
-    "subtitle": 0,
-    "total": 1
-  },
-  "Polonia": {
-    "title": 1,
-    "subtitle": 0,
-    "total": 1
-  },
-  "Pornografía": {
     "title": 1,
     "subtitle": 0,
     "total": 1
@@ -1674,7 +2219,7 @@
     "subtitle": 1,
     "total": 1
   },
-  "Protestas": {
+  "Protección de datos": {
     "title": 0,
     "subtitle": 1,
     "total": 1
@@ -1694,14 +2239,29 @@
     "subtitle": 0,
     "total": 1
   },
+  "Raúl Castro": {
+    "title": 0,
+    "subtitle": 1,
+    "total": 1
+  },
+  "República": {
+    "title": 0,
+    "subtitle": 1,
+    "total": 1
+  },
+  "Ribera Salud": {
+    "title": 1,
+    "subtitle": 0,
+    "total": 1
+  },
   "Robos": {
     "title": 1,
     "subtitle": 0,
     "total": 1
   },
-  "Sanciones": {
-    "title": 1,
-    "subtitle": 0,
+  "Salvador Illa": {
+    "title": 0,
+    "subtitle": 1,
     "total": 1
   },
   "Sanidad Pública": {
@@ -1734,22 +2294,17 @@
     "subtitle": 1,
     "total": 1
   },
-  "Singapur": {
-    "title": 1,
-    "subtitle": 0,
-    "total": 1
-  },
-  "Sito Miñanco": {
-    "title": 1,
-    "subtitle": 0,
-    "total": 1
-  },
-  "Sorteos": {
+  "Servicios de inteligencia": {
     "title": 0,
     "subtitle": 1,
     "total": 1
   },
-  "Talibanes": {
+  "Somalia": {
+    "title": 0,
+    "subtitle": 1,
+    "total": 1
+  },
+  "Somos": {
     "title": 1,
     "subtitle": 0,
     "total": 1
@@ -1764,9 +2319,14 @@
     "subtitle": 0,
     "total": 1
   },
-  "Tormentas": {
-    "title": 1,
-    "subtitle": 0,
+  "Temporal": {
+    "title": 0,
+    "subtitle": 1,
+    "total": 1
+  },
+  "Teresa Rodríguez": {
+    "title": 0,
+    "subtitle": 1,
     "total": 1
   },
   "Tornados": {
@@ -1774,44 +2334,24 @@
     "subtitle": 0,
     "total": 1
   },
-  "Tranvía": {
-    "title": 1,
-    "subtitle": 0,
-    "total": 1
-  },
   "Trenes": {
+    "title": 0,
+    "subtitle": 1,
+    "total": 1
+  },
+  "Tribunal de Cuentas": {
     "title": 1,
     "subtitle": 0,
     "total": 1
   },
-  "Tribunales": {
-    "title": 0,
-    "subtitle": 1,
-    "total": 1
-  },
-  "Ultraderecha": {
+  "Unión Progresista de Fiscales": {
     "title": 1,
     "subtitle": 0,
     "total": 1
   },
-  "UPF": {
-    "title": 0,
-    "subtitle": 1,
-    "total": 1
-  },
-  "Villancicos": {
+  "Vigo": {
     "title": 1,
     "subtitle": 0,
-    "total": 1
-  },
-  "Violación": {
-    "title": 0,
-    "subtitle": 1,
-    "total": 1
-  },
-  "Álvaro García Ortiz": {
-    "title": 0,
-    "subtitle": 1,
     "total": 1
   },
   "\"Cloacas del PSOE\"": {
@@ -1819,7 +2359,17 @@
     "subtitle": 0,
     "total": 0
   },
+  "A Cañiza": {
+    "title": 0,
+    "subtitle": 0,
+    "total": 0
+  },
   "A Coruña ciudad": {
+    "title": 0,
+    "subtitle": 0,
+    "total": 0
+  },
+  "Abel Caballero": {
     "title": 0,
     "subtitle": 0,
     "total": 0
@@ -1834,12 +2384,32 @@
     "subtitle": 0,
     "total": 0
   },
-  "ACB": {
+  "Accidente autobús": {
+    "title": 0,
+    "subtitle": 0,
+    "total": 0
+  },
+  "Accidente marítimo.": {
     "title": 0,
     "subtitle": 0,
     "total": 0
   },
   "Accidente tren Adamuz": {
+    "title": 0,
+    "subtitle": 0,
+    "total": 0
+  },
+  "Accidente tren Toledo": {
+    "title": 0,
+    "subtitle": 0,
+    "total": 0
+  },
+  "Accidentes de Tráfico": {
+    "title": 0,
+    "subtitle": 0,
+    "total": 0
+  },
+  "Accidentes deportivos": {
     "title": 0,
     "subtitle": 0,
     "total": 0
@@ -1854,12 +2424,7 @@
     "subtitle": 0,
     "total": 0
   },
-  "Ada Colau": {
-    "title": 0,
-    "subtitle": 0,
-    "total": 0
-  },
-  "Aeropuerto El Prat-Barcelona": {
+  "AEMET": {
     "title": 0,
     "subtitle": 0,
     "total": 0
@@ -1899,6 +2464,11 @@
     "subtitle": 0,
     "total": 0
   },
+  "Alienígenas": {
+    "title": 0,
+    "subtitle": 0,
+    "total": 0
+  },
   "Alquileres viviendas": {
     "title": 0,
     "subtitle": 0,
@@ -1910,6 +2480,11 @@
     "total": 0
   },
   "América Latina.": {
+    "title": 0,
+    "subtitle": 0,
+    "total": 0
+  },
+  "América.": {
     "title": 0,
     "subtitle": 0,
     "total": 0
@@ -1939,7 +2514,27 @@
     "subtitle": 0,
     "total": 0
   },
+  "Arabia Saudita": {
+    "title": 0,
+    "subtitle": 0,
+    "total": 0
+  },
   "Aragón.": {
+    "title": 0,
+    "subtitle": 0,
+    "total": 0
+  },
+  "Armas de fuego": {
+    "title": 0,
+    "subtitle": 0,
+    "total": 0
+  },
+  "Arqueología": {
+    "title": 0,
+    "subtitle": 0,
+    "total": 0
+  },
+  "Arquitectura": {
     "title": 0,
     "subtitle": 0,
     "total": 0
@@ -1954,17 +2549,17 @@
     "subtitle": 0,
     "total": 0
   },
+  "Ataques informáticos": {
+    "title": 0,
+    "subtitle": 0,
+    "total": 0
+  },
   "Ataques militares": {
     "title": 0,
     "subtitle": 0,
     "total": 0
   },
-  "Autónomos": {
-    "title": 0,
-    "subtitle": 0,
-    "total": 0
-  },
-  "AVE": {
+  "Atletismo": {
     "title": 0,
     "subtitle": 0,
     "total": 0
@@ -1989,6 +2584,11 @@
     "subtitle": 0,
     "total": 0
   },
+  "B30M": {
+    "title": 0,
+    "subtitle": 0,
+    "total": 0
+  },
   "B50M": {
     "title": 0,
     "subtitle": 0,
@@ -1999,7 +2599,7 @@
     "subtitle": 0,
     "total": 0
   },
-  "Badalona": {
+  "Badajoz (Provincia)": {
     "title": 0,
     "subtitle": 0,
     "total": 0
@@ -2019,6 +2619,11 @@
     "subtitle": 0,
     "total": 0
   },
+  "Barcos": {
+    "title": 0,
+    "subtitle": 0,
+    "total": 0
+  },
   "Bienestar emocional": {
     "title": 0,
     "subtitle": 0,
@@ -2034,12 +2639,22 @@
     "subtitle": 0,
     "total": 0
   },
+  "Bono cultura": {
+    "title": 0,
+    "subtitle": 0,
+    "total": 0
+  },
   "Branded Content": {
     "title": 0,
     "subtitle": 0,
     "total": 0
   },
   "Breaking News": {
+    "title": 0,
+    "subtitle": 0,
+    "total": 0
+  },
+  "Buques mercantes": {
     "title": 0,
     "subtitle": 0,
     "total": 0
@@ -2059,12 +2674,27 @@
     "subtitle": 0,
     "total": 0
   },
+  "California": {
+    "title": 0,
+    "subtitle": 0,
+    "total": 0
+  },
   "Camp de Tarragona": {
     "title": 0,
     "subtitle": 0,
     "total": 0
   },
+  "Canarias.": {
+    "title": 0,
+    "subtitle": 0,
+    "total": 0
+  },
   "Canciones": {
+    "title": 0,
+    "subtitle": 0,
+    "total": 0
+  },
+  "Carballeda de Valdeorras": {
     "title": 0,
     "subtitle": 0,
     "total": 0
@@ -2079,12 +2709,22 @@
     "subtitle": 0,
     "total": 0
   },
-  "Carlos Cuerpo": {
+  "Carlos Mazón": {
     "title": 0,
     "subtitle": 0,
     "total": 0
   },
-  "Carlos Mazón": {
+  "Carolina del Norte": {
+    "title": 0,
+    "subtitle": 0,
+    "total": 0
+  },
+  "Carolina del Sur": {
+    "title": 0,
+    "subtitle": 0,
+    "total": 0
+  },
+  "Cartagena": {
     "title": 0,
     "subtitle": 0,
     "total": 0
@@ -2100,6 +2740,11 @@
     "total": 0
   },
   "Cataluña.": {
+    "title": 0,
+    "subtitle": 0,
+    "total": 0
+  },
+  "Catarroja": {
     "title": 0,
     "subtitle": 0,
     "total": 0
@@ -2144,12 +2789,12 @@
     "subtitle": 0,
     "total": 0
   },
-  "Ciberataque": {
+  "Ciberseguridad": {
     "title": 0,
     "subtitle": 0,
     "total": 0
   },
-  "Ciberseguridad": {
+  "Cine de terror": {
     "title": 0,
     "subtitle": 0,
     "total": 0
@@ -2184,17 +2829,17 @@
     "subtitle": 0,
     "total": 0
   },
-  "Colonia": {
-    "title": 0,
-    "subtitle": 0,
-    "total": 0
-  },
-  "Columna desviada.": {
-    "title": 0,
-    "subtitle": 0,
-    "total": 0
-  },
   "Columnas de Opinión": {
+    "title": 0,
+    "subtitle": 0,
+    "total": 0
+  },
+  "Combustibles": {
+    "title": 0,
+    "subtitle": 0,
+    "total": 0
+  },
+  "Comedia": {
     "title": 0,
     "subtitle": 0,
     "total": 0
@@ -2214,6 +2859,11 @@
     "subtitle": 0,
     "total": 0
   },
+  "Conflicto árabe-israelí": {
+    "title": 0,
+    "subtitle": 0,
+    "total": 0
+  },
   "Conflictos internacionales": {
     "title": 0,
     "subtitle": 0,
@@ -2224,12 +2874,17 @@
     "subtitle": 0,
     "total": 0
   },
-  "Consejo de Administración de RTVE": {
+  "Congreso EEUU": {
     "title": 0,
     "subtitle": 0,
     "total": 0
   },
-  "Consejo de Ministros": {
+  "Connecticut": {
+    "title": 0,
+    "subtitle": 0,
+    "total": 0
+  },
+  "Consejo de Administración de RTVE": {
     "title": 0,
     "subtitle": 0,
     "total": 0
@@ -2294,12 +2949,27 @@
     "subtitle": 0,
     "total": 0
   },
+  "Crónica.": {
+    "title": 0,
+    "subtitle": 0,
+    "total": 0
+  },
+  "Cuarteles": {
+    "title": 0,
+    "subtitle": 0,
+    "total": 0
+  },
   "Cuca Gamarra": {
     "title": 0,
     "subtitle": 0,
     "total": 0
   },
   "Culturas": {
+    "title": 0,
+    "subtitle": 0,
+    "total": 0
+  },
+  "Curas": {
     "title": 0,
     "subtitle": 0,
     "total": 0
@@ -2324,12 +2994,22 @@
     "subtitle": 0,
     "total": 0
   },
+  "Defensa.": {
+    "title": 0,
+    "subtitle": 0,
+    "total": 0
+  },
   "Delitos tráfico": {
     "title": 0,
     "subtitle": 0,
     "total": 0
   },
-  "Derechos de los trabajadores": {
+  "Denuncias": {
+    "title": 0,
+    "subtitle": 0,
+    "total": 0
+  },
+  "Deportes": {
     "title": 0,
     "subtitle": 0,
     "total": 0
@@ -2340,6 +3020,26 @@
     "total": 0
   },
   "Desalambre": {
+    "title": 0,
+    "subtitle": 0,
+    "total": 0
+  },
+  "Desaparición forzada": {
+    "title": 0,
+    "subtitle": 0,
+    "total": 0
+  },
+  "Desastres": {
+    "title": 0,
+    "subtitle": 0,
+    "total": 0
+  },
+  "Desastres naturales": {
+    "title": 0,
+    "subtitle": 0,
+    "total": 0
+  },
+  "Detenciones": {
     "title": 0,
     "subtitle": 0,
     "total": 0
@@ -2365,11 +3065,6 @@
     "total": 0
   },
   "Dinamarca": {
-    "title": 0,
-    "subtitle": 0,
-    "total": 0
-  },
-  "Diplomacia": {
     "title": 0,
     "subtitle": 0,
     "total": 0
@@ -2404,7 +3099,12 @@
     "subtitle": 0,
     "total": 0
   },
-  "Documentos": {
+  "Disturbios": {
+    "title": 0,
+    "subtitle": 0,
+    "total": 0
+  },
+  "Economía.": {
     "title": 0,
     "subtitle": 0,
     "total": 0
@@ -2424,7 +3124,17 @@
     "subtitle": 0,
     "total": 0
   },
+  "Ejercito mexicano": {
+    "title": 0,
+    "subtitle": 0,
+    "total": 0
+  },
   "Ejército EEUU": {
+    "title": 0,
+    "subtitle": 0,
+    "total": 0
+  },
+  "Ejército español": {
     "title": 0,
     "subtitle": 0,
     "total": 0
@@ -2464,12 +3174,12 @@
     "subtitle": 0,
     "total": 0
   },
-  "Electricidad": {
+  "Elecciones Generales 10-N 2019": {
     "title": 0,
     "subtitle": 0,
     "total": 0
   },
-  "Electrónica": {
+  "Electricidad": {
     "title": 0,
     "subtitle": 0,
     "total": 0
@@ -2509,6 +3219,11 @@
     "subtitle": 0,
     "total": 0
   },
+  "Energía eléctrica": {
+    "title": 0,
+    "subtitle": 0,
+    "total": 0
+  },
   "Ennio Morricone": {
     "title": 0,
     "subtitle": 0,
@@ -2524,12 +3239,22 @@
     "subtitle": 0,
     "total": 0
   },
+  "Esquíi": {
+    "title": 0,
+    "subtitle": 0,
+    "total": 0
+  },
   "Estados Unidos (EEUU)": {
     "title": 0,
     "subtitle": 0,
     "total": 0
   },
-  "Europa en Guerra.": {
+  "Europa en guerra.": {
+    "title": 0,
+    "subtitle": 0,
+    "total": 0
+  },
+  "Extremadura": {
     "title": 0,
     "subtitle": 0,
     "total": 0
@@ -2554,11 +3279,6 @@
     "subtitle": 0,
     "total": 0
   },
-  "Famosos": {
-    "title": 0,
-    "subtitle": 0,
-    "total": 0
-  },
   "Farmacias": {
     "title": 0,
     "subtitle": 0,
@@ -2579,6 +3299,11 @@
     "subtitle": 0,
     "total": 0
   },
+  "Fenómeno El Niño": {
+    "title": 0,
+    "subtitle": 0,
+    "total": 0
+  },
   "Fernando López Miras": {
     "title": 0,
     "subtitle": 0,
@@ -2589,12 +3314,7 @@
     "subtitle": 0,
     "total": 0
   },
-  "Filtración documentos": {
-    "title": 0,
-    "subtitle": 0,
-    "total": 0
-  },
-  "Fiscalía General Estado": {
+  "Fiestas.": {
     "title": 0,
     "subtitle": 0,
     "total": 0
@@ -2615,6 +3335,11 @@
     "total": 0
   },
   "Francia Insumisa": {
+    "title": 0,
+    "subtitle": 0,
+    "total": 0
+  },
+  "Francisco Martínez": {
     "title": 0,
     "subtitle": 0,
     "total": 0
@@ -2649,27 +3374,12 @@
     "subtitle": 0,
     "total": 0
   },
-  "Gabriel Rufián": {
-    "title": 0,
-    "subtitle": 0,
-    "total": 0
-  },
   "Gadgets": {
     "title": 0,
     "subtitle": 0,
     "total": 0
   },
-  "Gadi Eisenkot": {
-    "title": 0,
-    "subtitle": 0,
-    "total": 0
-  },
   "Gadi Eisenkot​": {
-    "title": 0,
-    "subtitle": 0,
-    "total": 0
-  },
-  "Galicia": {
     "title": 0,
     "subtitle": 0,
     "total": 0
@@ -2704,6 +3414,11 @@
     "subtitle": 0,
     "total": 0
   },
+  "Georgia": {
+    "title": 0,
+    "subtitle": 0,
+    "total": 0
+  },
   "Giorgia Meloni": {
     "title": 0,
     "subtitle": 0,
@@ -2719,6 +3434,11 @@
     "subtitle": 0,
     "total": 0
   },
+  "Guardia Nacional México": {
+    "title": 0,
+    "subtitle": 0,
+    "total": 0
+  },
   "Guerra de Rusia en Ucrania": {
     "title": 0,
     "subtitle": 0,
@@ -2729,17 +3449,17 @@
     "subtitle": 0,
     "total": 0
   },
-  "Guerra en Irán": {
+  "Guerra Irak": {
+    "title": 0,
+    "subtitle": 0,
+    "total": 0
+  },
+  "Guerra Israel - Irán": {
     "title": 0,
     "subtitle": 0,
     "total": 0
   },
   "Guerra Rusia-Ucrania": {
-    "title": 0,
-    "subtitle": 0,
-    "total": 0
-  },
-  "Guerra.": {
     "title": 0,
     "subtitle": 0,
     "total": 0
@@ -2759,7 +3479,22 @@
     "subtitle": 0,
     "total": 0
   },
+  "Hemeroteca de ABC": {
+    "title": 0,
+    "subtitle": 0,
+    "total": 0
+  },
+  "Hermanos de Italia": {
+    "title": 0,
+    "subtitle": 0,
+    "total": 0
+  },
   "Heroína": {
+    "title": 0,
+    "subtitle": 0,
+    "total": 0
+  },
+  "Historia.": {
     "title": 0,
     "subtitle": 0,
     "total": 0
@@ -2769,17 +3504,17 @@
     "subtitle": 0,
     "total": 0
   },
-  "Hogar": {
-    "title": 0,
-    "subtitle": 0,
-    "total": 0
-  },
   "Holanda": {
     "title": 0,
     "subtitle": 0,
     "total": 0
   },
-  "Hollywood.": {
+  "Hollywood": {
+    "title": 0,
+    "subtitle": 0,
+    "total": 0
+  },
+  "Homicidios": {
     "title": 0,
     "subtitle": 0,
     "total": 0
@@ -2799,7 +3534,12 @@
     "subtitle": 0,
     "total": 0
   },
-  "ICE": {
+  "Howard Lutnick": {
+    "title": 0,
+    "subtitle": 0,
+    "total": 0
+  },
+  "Hungría": {
     "title": 0,
     "subtitle": 0,
     "total": 0
@@ -2809,7 +3549,7 @@
     "subtitle": 0,
     "total": 0
   },
-  "Iglesia Católica": {
+  "Iglesia católica": {
     "title": 0,
     "subtitle": 0,
     "total": 0
@@ -2825,6 +3565,11 @@
     "total": 0
   },
   "Impotencia": {
+    "title": 0,
+    "subtitle": 0,
+    "total": 0
+  },
+  "Impuestos": {
     "title": 0,
     "subtitle": 0,
     "total": 0
@@ -2854,7 +3599,12 @@
     "subtitle": 0,
     "total": 0
   },
-  "INE - Instituto Nacional de Estadística": {
+  "INE": {
+    "title": 0,
+    "subtitle": 0,
+    "total": 0
+  },
+  "Inflación": {
     "title": 0,
     "subtitle": 0,
     "total": 0
@@ -2870,6 +3620,11 @@
     "total": 0
   },
   "Inmigración ilegal": {
+    "title": 0,
+    "subtitle": 0,
+    "total": 0
+  },
+  "Inmigración irregular": {
     "title": 0,
     "subtitle": 0,
     "total": 0
@@ -2904,7 +3659,17 @@
     "subtitle": 0,
     "total": 0
   },
+  "Islas Baleares": {
+    "title": 0,
+    "subtitle": 0,
+    "total": 0
+  },
   "Islas Canarias": {
+    "title": 0,
+    "subtitle": 0,
+    "total": 0
+  },
+  "Italia.": {
     "title": 0,
     "subtitle": 0,
     "total": 0
@@ -2929,17 +3694,12 @@
     "subtitle": 0,
     "total": 0
   },
-  "JD Vance": {
-    "title": 0,
-    "subtitle": 0,
-    "total": 0
-  },
   "Jean-Luc Mélenchon": {
     "title": 0,
     "subtitle": 0,
     "total": 0
   },
-  "Jorge Fernandez Diaz": {
+  "Jorge Fernández Díaz": {
     "title": 0,
     "subtitle": 0,
     "total": 0
@@ -2969,6 +3729,16 @@
     "subtitle": 0,
     "total": 0
   },
+  "Juan Jesús Vivas": {
+    "title": 0,
+    "subtitle": 0,
+    "total": 0
+  },
+  "Juan Manuel Moreno Bonilla": {
+    "title": 0,
+    "subtitle": 0,
+    "total": 0
+  },
   "Juan Pablo II": {
     "title": 0,
     "subtitle": 0,
@@ -2989,12 +3759,22 @@
     "subtitle": 0,
     "total": 0
   },
+  "Julio Martínez Martínez": {
+    "title": 0,
+    "subtitle": 0,
+    "total": 0
+  },
   "Junta de Andalucía": {
     "title": 0,
     "subtitle": 0,
     "total": 0
   },
   "Justicia.": {
+    "title": 0,
+    "subtitle": 0,
+    "total": 0
+  },
+  "Karol Nawrocki": {
     "title": 0,
     "subtitle": 0,
     "total": 0
@@ -3009,7 +3789,17 @@
     "subtitle": 0,
     "total": 0
   },
+  "La Palma": {
+    "title": 0,
+    "subtitle": 0,
+    "total": 0
+  },
   "La Tercera de ABC": {
+    "title": 0,
+    "subtitle": 0,
+    "total": 0
+  },
+  "Las Palmas": {
     "title": 0,
     "subtitle": 0,
     "total": 0
@@ -3044,12 +3834,27 @@
     "subtitle": 0,
     "total": 0
   },
+  "LGTBIQ+": {
+    "title": 0,
+    "subtitle": 0,
+    "total": 0
+  },
   "Libertad expresión": {
     "title": 0,
     "subtitle": 0,
     "total": 0
   },
   "Librerías": {
+    "title": 0,
+    "subtitle": 0,
+    "total": 0
+  },
+  "Licencia armas": {
+    "title": 0,
+    "subtitle": 0,
+    "total": 0
+  },
+  "Liga ACB": {
     "title": 0,
     "subtitle": 0,
     "total": 0
@@ -3074,7 +3879,17 @@
     "subtitle": 0,
     "total": 0
   },
+  "Loterías": {
+    "title": 0,
+    "subtitle": 0,
+    "total": 0
+  },
   "Loterías y Apuestas del Estado": {
+    "title": 0,
+    "subtitle": 0,
+    "total": 0
+  },
+  "Luis Algorri": {
     "title": 0,
     "subtitle": 0,
     "total": 0
@@ -3099,11 +3914,6 @@
     "subtitle": 0,
     "total": 0
   },
-  "Líbano": {
-    "title": 0,
-    "subtitle": 0,
-    "total": 0
-  },
   "Macroeconomía.": {
     "title": 0,
     "subtitle": 0,
@@ -3119,11 +3929,6 @@
     "subtitle": 0,
     "total": 0
   },
-  "Mar Caribe": {
-    "title": 0,
-    "subtitle": 0,
-    "total": 0
-  },
   "Mar Menor": {
     "title": 0,
     "subtitle": 0,
@@ -3134,17 +3939,42 @@
     "subtitle": 0,
     "total": 0
   },
-  "Marco Rubio": {
-    "title": 0,
-    "subtitle": 0,
-    "total": 0
-  },
-  "Mariano Rajoy": {
+  "Margarita Robles": {
     "title": 0,
     "subtitle": 0,
     "total": 0
   },
   "Mark Zuckerberg": {
+    "title": 0,
+    "subtitle": 0,
+    "total": 0
+  },
+  "Markwayne Mullin": {
+    "title": 0,
+    "subtitle": 0,
+    "total": 0
+  },
+  "María Tardón": {
+    "title": 0,
+    "subtitle": 0,
+    "total": 0
+  },
+  "Matteo Salvini": {
+    "title": 0,
+    "subtitle": 0,
+    "total": 0
+  },
+  "Medicamentos": {
+    "title": 0,
+    "subtitle": 0,
+    "total": 0
+  },
+  "Medio ambiente": {
+    "title": 0,
+    "subtitle": 0,
+    "total": 0
+  },
+  "Mercados": {
     "title": 0,
     "subtitle": 0,
     "total": 0
@@ -3155,6 +3985,11 @@
     "total": 0
   },
   "Mesa Congreso": {
+    "title": 0,
+    "subtitle": 0,
+    "total": 0
+  },
+  "Meta Platforms": {
     "title": 0,
     "subtitle": 0,
     "total": 0
@@ -3184,11 +4019,6 @@
     "subtitle": 0,
     "total": 0
   },
-  "Migraciones": {
-    "title": 0,
-    "subtitle": 0,
-    "total": 0
-  },
   "Miguel Díaz-Canel": {
     "title": 0,
     "subtitle": 0,
@@ -3200,6 +4030,16 @@
     "total": 0
   },
   "Militares carrera": {
+    "title": 0,
+    "subtitle": 0,
+    "total": 0
+  },
+  "Million Dollar Baby": {
+    "title": 0,
+    "subtitle": 0,
+    "total": 0
+  },
+  "Minería": {
     "title": 0,
     "subtitle": 0,
     "total": 0
@@ -3234,7 +4074,12 @@
     "subtitle": 0,
     "total": 0
   },
-  "Monarquía": {
+  "Misiones internacionales": {
+    "title": 0,
+    "subtitle": 0,
+    "total": 0
+  },
+  "Morena": {
     "title": 0,
     "subtitle": 0,
     "total": 0
@@ -3249,7 +4094,27 @@
     "subtitle": 0,
     "total": 0
   },
+  "Movilidad": {
+    "title": 0,
+    "subtitle": 0,
+    "total": 0
+  },
+  "Multas tráfico": {
+    "title": 0,
+    "subtitle": 0,
+    "total": 0
+  },
+  "Mystic River": {
+    "title": 0,
+    "subtitle": 0,
+    "total": 0
+  },
   "Málaga.": {
+    "title": 0,
+    "subtitle": 0,
+    "total": 0
+  },
+  "Naciones Unidas.": {
     "title": 0,
     "subtitle": 0,
     "total": 0
@@ -3269,7 +4134,17 @@
     "subtitle": 0,
     "total": 0
   },
-  "Nueva York": {
+  "Nueva Jersey": {
+    "title": 0,
+    "subtitle": 0,
+    "total": 0
+  },
+  "Nvidia Corporation": {
+    "title": 0,
+    "subtitle": 0,
+    "total": 0
+  },
+  "Obituario": {
     "title": 0,
     "subtitle": 0,
     "total": 0
@@ -3289,7 +4164,7 @@
     "subtitle": 0,
     "total": 0
   },
-  "Océano Pacífico": {
+  "Ocupación militar": {
     "title": 0,
     "subtitle": 0,
     "total": 0
@@ -3309,12 +4184,12 @@
     "subtitle": 0,
     "total": 0
   },
-  "Operación Lezo": {
+  "OpenAI.": {
     "title": 0,
     "subtitle": 0,
     "total": 0
   },
-  "Opinión": {
+  "Operación Lezo": {
     "title": 0,
     "subtitle": 0,
     "total": 0
@@ -3324,12 +4199,17 @@
     "subtitle": 0,
     "total": 0
   },
-  "Oposición venezolana": {
+  "Oporto": {
     "title": 0,
     "subtitle": 0,
     "total": 0
   },
-  "Organizaciones internacionales": {
+  "Oposición política": {
+    "title": 0,
+    "subtitle": 0,
+    "total": 0
+  },
+  "Oposición venezolana": {
     "title": 0,
     "subtitle": 0,
     "total": 0
@@ -3359,7 +4239,7 @@
     "subtitle": 0,
     "total": 0
   },
-  "OTAN": {
+  "Otros Deportes": {
     "title": 0,
     "subtitle": 0,
     "total": 0
@@ -3384,17 +4264,32 @@
     "subtitle": 0,
     "total": 0
   },
+  "PAN": {
+    "title": 0,
+    "subtitle": 0,
+    "total": 0
+  },
   "Pandemia": {
     "title": 0,
     "subtitle": 0,
     "total": 0
   },
-  "Papa León XiV": {
+  "Papa León XIV": {
+    "title": 0,
+    "subtitle": 0,
+    "total": 0
+  },
+  "Parlamento Británico": {
     "title": 0,
     "subtitle": 0,
     "total": 0
   },
   "Partido Demócrata Estados Unidos": {
+    "title": 0,
+    "subtitle": 0,
+    "total": 0
+  },
+  "Partido Republicano": {
     "title": 0,
     "subtitle": 0,
     "total": 0
@@ -3409,12 +4304,37 @@
     "subtitle": 0,
     "total": 0
   },
+  "Paterna": {
+    "title": 0,
+    "subtitle": 0,
+    "total": 0
+  },
+  "Pau Gasol Sáez": {
+    "title": 0,
+    "subtitle": 0,
+    "total": 0
+  },
   "País Valenciano": {
     "title": 0,
     "subtitle": 0,
     "total": 0
   },
   "País Vasco": {
+    "title": 0,
+    "subtitle": 0,
+    "total": 0
+  },
+  "Pedro J. Ramírez": {
+    "title": 0,
+    "subtitle": 0,
+    "total": 0
+  },
+  "Peleas": {
+    "title": 0,
+    "subtitle": 0,
+    "total": 0
+  },
+  "Pena de muerte": {
     "title": 0,
     "subtitle": 0,
     "total": 0
@@ -3474,12 +4394,32 @@
     "subtitle": 0,
     "total": 0
   },
+  "Políticas culturales": {
+    "title": 0,
+    "subtitle": 0,
+    "total": 0
+  },
+  "Ponteareas": {
+    "title": 0,
+    "subtitle": 0,
+    "total": 0
+  },
   "Pop": {
     "title": 0,
     "subtitle": 0,
     "total": 0
   },
+  "Populismo": {
+    "title": 0,
+    "subtitle": 0,
+    "total": 0
+  },
   "PP Catalunya": {
+    "title": 0,
+    "subtitle": 0,
+    "total": 0
+  },
+  "PP-Vox.": {
     "title": 0,
     "subtitle": 0,
     "total": 0
@@ -3499,6 +4439,11 @@
     "subtitle": 0,
     "total": 0
   },
+  "PRI": {
+    "title": 0,
+    "subtitle": 0,
+    "total": 0
+  },
   "Primer Plano.": {
     "title": 0,
     "subtitle": 0,
@@ -3509,12 +4454,7 @@
     "subtitle": 0,
     "total": 0
   },
-  "Producto Interior Bruto (PIB)": {
-    "title": 0,
-    "subtitle": 0,
-    "total": 0
-  },
-  "Protección de datos": {
+  "Privatizaciones": {
     "title": 0,
     "subtitle": 0,
     "total": 0
@@ -3544,12 +4484,27 @@
     "subtitle": 0,
     "total": 0
   },
+  "Puy du Fou": {
+    "title": 0,
+    "subtitle": 0,
+    "total": 0
+  },
+  "Quironsalud": {
+    "title": 0,
+    "subtitle": 0,
+    "total": 0
+  },
   "Rafael Simancas": {
     "title": 0,
     "subtitle": 0,
     "total": 0
   },
-  "Rebeca Grynspan": {
+  "Real Madrid Baloncesto": {
+    "title": 0,
+    "subtitle": 0,
+    "total": 0
+  },
+  "Recep Tayyip Erdogan": {
     "title": 0,
     "subtitle": 0,
     "total": 0
@@ -3559,17 +4514,22 @@
     "subtitle": 0,
     "total": 0
   },
-  "Recursos judiciales": {
-    "title": 0,
-    "subtitle": 0,
-    "total": 0
-  },
   "Registro Mercantil": {
     "title": 0,
     "subtitle": 0,
     "total": 0
   },
+  "Región de Murcia": {
+    "title": 0,
+    "subtitle": 0,
+    "total": 0
+  },
   "Región de Murcia (Comunidad)": {
+    "title": 0,
+    "subtitle": 0,
+    "total": 0
+  },
+  "Relaciones internacionales": {
     "title": 0,
     "subtitle": 0,
     "total": 0
@@ -3589,17 +4549,32 @@
     "subtitle": 0,
     "total": 0
   },
-  "Republica Democratica del Congo": {
+  "Republica Democrática del Congo": {
     "title": 0,
     "subtitle": 0,
     "total": 0
   },
-  "Revelación secretos": {
+  "República de Irlanda": {
     "title": 0,
     "subtitle": 0,
     "total": 0
   },
   "Revolución cubana": {
+    "title": 0,
+    "subtitle": 0,
+    "total": 0
+  },
+  "Riada Nepal 2026": {
+    "title": 0,
+    "subtitle": 0,
+    "total": 0
+  },
+  "Ribadavia": {
+    "title": 0,
+    "subtitle": 0,
+    "total": 0
+  },
+  "Ricardo Monreal": {
     "title": 0,
     "subtitle": 0,
     "total": 0
@@ -3629,6 +4604,11 @@
     "subtitle": 0,
     "total": 0
   },
+  "San Javier": {
+    "title": 0,
+    "subtitle": 0,
+    "total": 0
+  },
   "Sanae Takaichi": {
     "title": 0,
     "subtitle": 0,
@@ -3640,6 +4620,16 @@
     "total": 0
   },
   "Santo Domingo de Silos": {
+    "title": 0,
+    "subtitle": 0,
+    "total": 0
+  },
+  "Seguridad internet": {
+    "title": 0,
+    "subtitle": 0,
+    "total": 0
+  },
+  "Semiconductores y Sistemas": {
     "title": 0,
     "subtitle": 0,
     "total": 0
@@ -3659,27 +4649,17 @@
     "subtitle": 0,
     "total": 0
   },
-  "Servicios de inteligencia": {
-    "title": 0,
-    "subtitle": 0,
-    "total": 0
-  },
   "Sindicatos": {
     "title": 0,
     "subtitle": 0,
     "total": 0
   },
-  "Social Issues": {
+  "Siria.": {
     "title": 0,
     "subtitle": 0,
     "total": 0
   },
-  "Somalia": {
-    "title": 0,
-    "subtitle": 0,
-    "total": 0
-  },
-  "Somos": {
+  "Software": {
     "title": 0,
     "subtitle": 0,
     "total": 0
@@ -3689,7 +4669,22 @@
     "subtitle": 0,
     "total": 0
   },
+  "Submarinos": {
+    "title": 0,
+    "subtitle": 0,
+    "total": 0
+  },
   "Sucesos": {
+    "title": 0,
+    "subtitle": 0,
+    "total": 0
+  },
+  "Sudáfrica.": {
+    "title": 0,
+    "subtitle": 0,
+    "total": 0
+  },
+  "Suecia": {
     "title": 0,
     "subtitle": 0,
     "total": 0
@@ -3714,11 +4709,6 @@
     "subtitle": 0,
     "total": 0
   },
-  "Taiwán": {
-    "title": 0,
-    "subtitle": 0,
-    "total": 0
-  },
   "Tarjetas de crédito": {
     "title": 0,
     "subtitle": 0,
@@ -3729,7 +4719,12 @@
     "subtitle": 0,
     "total": 0
   },
-  "Televisión.": {
+  "Tenerife": {
+    "title": 0,
+    "subtitle": 0,
+    "total": 0
+  },
+  "Tercera Edad": {
     "title": 0,
     "subtitle": 0,
     "total": 0
@@ -3744,7 +4739,7 @@
     "subtitle": 0,
     "total": 0
   },
-  "Texas": {
+  "Terry Gilliam": {
     "title": 0,
     "subtitle": 0,
     "total": 0
@@ -3779,7 +4774,22 @@
     "subtitle": 0,
     "total": 0
   },
+  "Traducción": {
+    "title": 0,
+    "subtitle": 0,
+    "total": 0
+  },
   "Traducción automática": {
+    "title": 0,
+    "subtitle": 0,
+    "total": 0
+  },
+  "Transporte": {
+    "title": 0,
+    "subtitle": 0,
+    "total": 0
+  },
+  "Transporte por carretera": {
     "title": 0,
     "subtitle": 0,
     "total": 0
@@ -3794,7 +4804,12 @@
     "subtitle": 0,
     "total": 0
   },
-  "Tribunal de Cuentas": {
+  "Tregua humanitaria": {
+    "title": 0,
+    "subtitle": 0,
+    "total": 0
+  },
+  "Tribunales": {
     "title": 0,
     "subtitle": 0,
     "total": 0
@@ -3819,7 +4834,17 @@
     "subtitle": 0,
     "total": 0
   },
+  "Twitter": {
+    "title": 0,
+    "subtitle": 0,
+    "total": 0
+  },
   "UCO-Unidad Central Operativa": {
+    "title": 0,
+    "subtitle": 0,
+    "total": 0
+  },
+  "Ucrania.": {
     "title": 0,
     "subtitle": 0,
     "total": 0
@@ -3849,6 +4874,11 @@
     "subtitle": 0,
     "total": 0
   },
+  "Unión Europea (UE)": {
+    "title": 0,
+    "subtitle": 0,
+    "total": 0
+  },
   "Valla de Ceuta": {
     "title": 0,
     "subtitle": 0,
@@ -3864,17 +4894,22 @@
     "subtitle": 0,
     "total": 0
   },
-  "Ventas": {
-    "title": 0,
-    "subtitle": 0,
-    "total": 0
-  },
   "Viajes.": {
     "title": 0,
     "subtitle": 0,
     "total": 0
   },
-  "Videojuegos": {
+  "Vida extraterrestre": {
+    "title": 0,
+    "subtitle": 0,
+    "total": 0
+  },
+  "Vigo ciudad": {
+    "title": 0,
+    "subtitle": 0,
+    "total": 0
+  },
+  "Violencia callejera": {
     "title": 0,
     "subtitle": 0,
     "total": 0
@@ -3885,6 +4920,16 @@
     "total": 0
   },
   "Violencia machista": {
+    "title": 0,
+    "subtitle": 0,
+    "total": 0
+  },
+  "Violencia Policial": {
+    "title": 0,
+    "subtitle": 0,
+    "total": 0
+  },
+  "Washington (Estado)": {
     "title": 0,
     "subtitle": 0,
     "total": 0
@@ -3909,7 +4954,7 @@
     "subtitle": 0,
     "total": 0
   },
-  "Xavier Garcia Albiol": {
+  "Xavier García Albiol": {
     "title": 0,
     "subtitle": 0,
     "total": 0
@@ -3925,6 +4970,16 @@
     "total": 0
   },
   "África": {
+    "title": 0,
+    "subtitle": 0,
+    "total": 0
+  },
+  "África.": {
+    "title": 0,
+    "subtitle": 0,
+    "total": 0
+  },
+  "Álvaro García Ortiz": {
     "title": 0,
     "subtitle": 0,
     "total": 0
