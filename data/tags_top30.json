@@ -1,152 +1,152 @@
 {
-  "Congreso de los Diputados": {
-    "title": 94,
-    "subtitle": 71,
-    "total": 165
-  },
-  "Vox": {
-    "title": 53,
-    "subtitle": 55,
-    "total": 108
+  "Navidad": {
+    "title": 67,
+    "subtitle": 27,
+    "total": 94
   },
   "Partido Popular": {
-    "title": 39,
-    "subtitle": 51,
-    "total": 90
+    "title": 46,
+    "subtitle": 30,
+    "total": 76
   },
-  "España": {
-    "title": 31,
-    "subtitle": 26,
-    "total": 57
-  },
-  "Navidad": {
-    "title": 31,
-    "subtitle": 11,
-    "total": 42
-  },
-  "Cayetana Álvarez de Toledo": {
-    "title": 22,
-    "subtitle": 17,
-    "total": 39
+  "Congreso de los Diputados": {
+    "title": 32,
+    "subtitle": 35,
+    "total": 67
   },
   "Ucrania": {
-    "title": 24,
-    "subtitle": 15,
-    "total": 39
+    "title": 39,
+    "subtitle": 24,
+    "total": 63
   },
-  "Alberto Núñez Feijóo": {
-    "title": 24,
-    "subtitle": 13,
-    "total": 37
+  "España": {
+    "title": 23,
+    "subtitle": 34,
+    "total": 57
+  },
+  "Vox": {
+    "title": 29,
+    "subtitle": 27,
+    "total": 56
   },
   "Rusia": {
-    "title": 25,
-    "subtitle": 11,
-    "total": 36
-  },
-  "Clint Eastwood": {
-    "title": 26,
-    "subtitle": 8,
-    "total": 34
+    "title": 30,
+    "subtitle": 19,
+    "total": 49
   },
   "Donald Trump": {
-    "title": 24,
-    "subtitle": 10,
-    "total": 34
+    "title": 34,
+    "subtitle": 13,
+    "total": 47
   },
-  "Israel": {
-    "title": 25,
-    "subtitle": 9,
-    "total": 34
+  "Alberto Núñez Feijóo": {
+    "title": 28,
+    "subtitle": 13,
+    "total": 41
   },
-  "Diputados": {
-    "title": 16,
-    "subtitle": 17,
-    "total": 33
-  },
-  "Senado": {
-    "title": 17,
-    "subtitle": 16,
-    "total": 33
-  },
-  "Fiscalía General del Estado": {
-    "title": 21,
-    "subtitle": 10,
-    "total": 31
-  },
-  "La Fiscalía": {
-    "title": 21,
-    "subtitle": 10,
-    "total": 31
-  },
-  "PSOE": {
-    "title": 19,
-    "subtitle": 10,
-    "total": 29
+  "Felipe VI": {
+    "title": 23,
+    "subtitle": 15,
+    "total": 38
   },
   "Estados Unidos": {
-    "title": 24,
-    "subtitle": 3,
-    "total": 27
-  },
-  "Constitución": {
-    "title": 16,
-    "subtitle": 10,
-    "total": 26
-  },
-  "Madrid": {
-    "title": 10,
+    "title": 20,
     "subtitle": 16,
-    "total": 26
-  },
-  "Cortes Generales": {
-    "title": 11,
-    "subtitle": 12,
-    "total": 23
+    "total": 36
   },
   "Tregua": {
+    "title": 29,
+    "subtitle": 6,
+    "total": 35
+  },
+  "Toledo": {
+    "title": 21,
+    "subtitle": 9,
+    "total": 30
+  },
+  "PSOE": {
+    "title": 23,
+    "subtitle": 6,
+    "total": 29
+  },
+  "Finlandia": {
     "title": 22,
-    "subtitle": 1,
-    "total": 23
+    "subtitle": 5,
+    "total": 27
   },
-  "Español": {
-    "title": 10,
-    "subtitle": 12,
-    "total": 22
+  "Inteligencia artificial": {
+    "title": 16,
+    "subtitle": 8,
+    "total": 24
   },
-  "Investigación": {
+  "Europa": {
     "title": 12,
+    "subtitle": 9,
+    "total": 21
+  },
+  "Guerra": {
+    "title": 11,
     "subtitle": 10,
-    "total": 22
+    "total": 21
   },
   "China": {
-    "title": 14,
-    "subtitle": 6,
+    "title": 10,
+    "subtitle": 10,
     "total": 20
   },
-  "En directo": {
-    "title": 17,
-    "subtitle": 3,
+  "El Rey": {
+    "title": 12,
+    "subtitle": 8,
     "total": 20
-  },
-  "Investidura": {
-    "title": 14,
-    "subtitle": 5,
-    "total": 19
-  },
-  "Audiencia Nacional": {
-    "title": 13,
-    "subtitle": 5,
-    "total": 18
-  },
-  "Fiscalía Europea": {
-    "title": 13,
-    "subtitle": 5,
-    "total": 18
   },
   "Pedro Sánchez": {
+    "title": 11,
+    "subtitle": 8,
+    "total": 19
+  },
+  "Unión Europea": {
+    "title": 6,
+    "subtitle": 13,
+    "total": 19
+  },
+  "Crisis": {
+    "title": 11,
+    "subtitle": 6,
+    "total": 17
+  },
+  "Cuba": {
+    "title": 14,
+    "subtitle": 3,
+    "total": 17
+  },
+  "Inteligencia": {
+    "title": 12,
+    "subtitle": 4,
+    "total": 16
+  },
+  "Violencia": {
+    "title": 8,
+    "subtitle": 8,
+    "total": 16
+  },
+  "Israel": {
+    "title": 12,
+    "subtitle": 3,
+    "total": 15
+  },
+  "Madrid": {
+    "title": 7,
+    "subtitle": 8,
+    "total": 15
+  },
+  "Nochebuena": {
     "title": 9,
-    "subtitle": 9,
-    "total": 18
+    "subtitle": 6,
+    "total": 15
+  },
+  "Senado": {
+    "title": 8,
+    "subtitle": 7,
+    "total": 15
   }
 }
