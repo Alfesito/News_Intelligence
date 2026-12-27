@@ -1,152 +1,152 @@
 {
-  "Navidad": {
-    "title": 67,
-    "subtitle": 27,
-    "total": 94
-  },
   "Partido Popular": {
-    "title": 46,
-    "subtitle": 30,
-    "total": 76
+    "title": 41,
+    "subtitle": 40,
+    "total": 81
+  },
+  "Navidad": {
+    "title": 43,
+    "subtitle": 29,
+    "total": 72
+  },
+  "Vox": {
+    "title": 37,
+    "subtitle": 32,
+    "total": 69
   },
   "Congreso de los Diputados": {
-    "title": 32,
-    "subtitle": 35,
-    "total": 67
-  },
-  "Ucrania": {
-    "title": 39,
-    "subtitle": 24,
-    "total": 63
+    "title": 28,
+    "subtitle": 30,
+    "total": 58
   },
   "España": {
     "title": 23,
-    "subtitle": 34,
-    "total": 57
-  },
-  "Vox": {
-    "title": 29,
-    "subtitle": 27,
-    "total": 56
-  },
-  "Rusia": {
-    "title": 30,
-    "subtitle": 19,
-    "total": 49
-  },
-  "Donald Trump": {
-    "title": 34,
-    "subtitle": 13,
-    "total": 47
+    "subtitle": 31,
+    "total": 54
   },
   "Alberto Núñez Feijóo": {
-    "title": 28,
+    "title": 40,
     "subtitle": 13,
-    "total": 41
+    "total": 53
   },
-  "Felipe VI": {
-    "title": 23,
+  "Ucrania": {
+    "title": 35,
     "subtitle": 15,
-    "total": 38
+    "total": 50
   },
   "Estados Unidos": {
-    "title": 20,
-    "subtitle": 16,
-    "total": 36
-  },
-  "Tregua": {
     "title": 29,
-    "subtitle": 6,
-    "total": 35
-  },
-  "Toledo": {
-    "title": 21,
-    "subtitle": 9,
-    "total": 30
-  },
-  "PSOE": {
-    "title": 23,
-    "subtitle": 6,
-    "total": 29
-  },
-  "Finlandia": {
-    "title": 22,
-    "subtitle": 5,
-    "total": 27
-  },
-  "Inteligencia artificial": {
-    "title": 16,
-    "subtitle": 8,
-    "total": 24
-  },
-  "Europa": {
-    "title": 12,
-    "subtitle": 9,
-    "total": 21
-  },
-  "Guerra": {
-    "title": 11,
-    "subtitle": 10,
-    "total": 21
-  },
-  "China": {
-    "title": 10,
-    "subtitle": 10,
-    "total": 20
-  },
-  "El Rey": {
-    "title": 12,
-    "subtitle": 8,
-    "total": 20
-  },
-  "Pedro Sánchez": {
-    "title": 11,
-    "subtitle": 8,
-    "total": 19
-  },
-  "Unión Europea": {
-    "title": 6,
-    "subtitle": 13,
-    "total": 19
-  },
-  "Crisis": {
-    "title": 11,
-    "subtitle": 6,
-    "total": 17
+    "subtitle": 18,
+    "total": 47
   },
   "Cuba": {
-    "title": 14,
-    "subtitle": 3,
-    "total": 17
+    "title": 39,
+    "subtitle": 7,
+    "total": 46
   },
-  "Inteligencia": {
-    "title": 12,
-    "subtitle": 4,
-    "total": 16
+  "Donald Trump": {
+    "title": 33,
+    "subtitle": 13,
+    "total": 46
   },
-  "Violencia": {
-    "title": 8,
-    "subtitle": 8,
-    "total": 16
+  "Guerra": {
+    "title": 33,
+    "subtitle": 10,
+    "total": 43
+  },
+  "Rey": {
+    "title": 27,
+    "subtitle": 13,
+    "total": 40
+  },
+  "Rusia": {
+    "title": 29,
+    "subtitle": 9,
+    "total": 38
   },
   "Israel": {
-    "title": 12,
-    "subtitle": 3,
-    "total": 15
+    "title": 21,
+    "subtitle": 10,
+    "total": 31
   },
-  "Madrid": {
-    "title": 7,
-    "subtitle": 8,
-    "total": 15
+  "Felipe VI": {
+    "title": 15,
+    "subtitle": 13,
+    "total": 28
   },
-  "Nochebuena": {
-    "title": 9,
-    "subtitle": 6,
-    "total": 15
+  "PSOE": {
+    "title": 16,
+    "subtitle": 12,
+    "total": 28
   },
-  "Senado": {
+  "Ministerio de Defensa": {
     "title": 8,
+    "subtitle": 17,
+    "total": 25
+  },
+  "Finlandia": {
+    "title": 17,
+    "subtitle": 6,
+    "total": 23
+  },
+  "Pedro Sánchez": {
+    "title": 15,
+    "subtitle": 8,
+    "total": 23
+  },
+  "Unión Europea": {
+    "title": 7,
+    "subtitle": 16,
+    "total": 23
+  },
+  "Crisis": {
+    "title": 15,
     "subtitle": 7,
-    "total": 15
+    "total": 22
+  },
+  "Policía": {
+    "title": 8,
+    "subtitle": 12,
+    "total": 20
+  },
+  "Washington": {
+    "title": 3,
+    "subtitle": 17,
+    "total": 20
+  },
+  "Benjamín Netanyahu": {
+    "title": 13,
+    "subtitle": 6,
+    "total": 19
+  },
+  "Europa": {
+    "title": 10,
+    "subtitle": 9,
+    "total": 19
+  },
+  "Cataluña": {
+    "title": 12,
+    "subtitle": 6,
+    "total": 18
+  },
+  "China": {
+    "title": 11,
+    "subtitle": 7,
+    "total": 18
+  },
+  "Gaza": {
+    "title": 12,
+    "subtitle": 6,
+    "total": 18
+  },
+  "Catalán": {
+    "title": 11,
+    "subtitle": 6,
+    "total": 17
+  },
+  "Andalucía": {
+    "title": 8,
+    "subtitle": 8,
+    "total": 16
   }
 }
