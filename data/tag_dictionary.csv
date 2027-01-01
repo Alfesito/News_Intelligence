@@ -1,368 +1,393 @@
 ﻿tag,title,subtitle,total
-Cuba,70,33,103
-Alberto Núñez Feijóo,70,25,95
-Donald Trump,53,20,73
-Partido Popular,24,44,68
-Estados Unidos,41,24,65
-Vox,32,29,61
-Investidura,28,12,40
-España,18,16,34
-Santiago Abascal,14,15,29
-Seguridad,9,20,29
-Pedro Sánchez,15,9,24
-Guerra,10,13,23
-Inteligencia artificial,12,11,23
-La Habana,3,20,23
-PSOE,13,9,22
-EH Bildu,15,6,21
-Ucrania,16,4,20
-Madrid,14,5,19
-Ceuta,12,5,17
-Año Nuevo,14,2,16
-Drones,11,5,16
-Nochevieja,11,5,16
-Rusia,14,1,15
-Congreso de los Diputados,4,10,14
-Guardia Civil,4,8,12
-Inteligencia,2,10,12
-Vivienda,4,8,12
-China,9,2,11
-Elecciones,3,8,11
-Irán,7,4,11
-BNG,6,4,10
-El Rey,9,1,10
-Galicia,3,7,10
-Marruecos,7,3,10
-Violencia,5,5,10
+Alberto Núñez Feijóo,73,29,102
+Cuba,68,30,98
+Donald Trump,58,22,80
+Partido Popular,30,41,71
+Estados Unidos,43,22,65
+Vox,32,25,57
+Investidura,29,15,44
+España,21,19,40
+Guerra,11,17,28
+EH Bildu,20,6,26
+Santiago Abascal,11,15,26
+Pedro Sánchez,12,13,25
+Ucrania,15,9,24
+Madrid,15,8,23
+Inteligencia artificial,11,11,22
+PSOE,9,12,21
+BNG,13,7,20
+La Habana,3,17,20
+Ceuta,11,8,19
+Esquerra Republicana de Catalunya,14,5,19
+Año Nuevo,17,1,18
+Nochevieja,12,6,18
+Drones,12,5,17
+Compromís,9,7,16
+Congreso de los Diputados,5,11,16
+Irán,13,3,16
+Israel,9,4,13
+Rusia,12,1,13
+Galicia,5,7,12
+Unión Europea,5,6,11
+CIA,9,1,10
+Datos,4,6,10
+Guardia Civil,4,6,10
+Marruecos,6,4,10
+Tiempo,4,6,10
+Violencia,4,6,10
 Víctimas,4,6,10
-CIA,6,3,9
-Compromís,3,6,9
+China,6,3,9
 Crisis,5,4,9
-Esquerra Republicana de Catalunya,7,2,9
-Melilla,7,2,9
-Economía,3,5,8
-Internacional,6,2,8
-Investigación,2,6,8
-Ministerio de Defensa,2,6,8
-Policía,3,5,8
-Unión Europea,4,4,8
-Vladimir Putin,8,0,8
-Cayetana Álvarez de Toledo,2,5,7
+Elecciones,3,6,9
+Investigación,3,6,9
+Pueblo,5,4,9
+Canarias,4,4,8
+Europa,4,4,8
+Internacional,5,3,8
+ONU,3,5,8
+América,5,2,7
+Democracia,2,5,7
+Economía,3,4,7
+El Rey,6,1,7
 Empresas,2,5,7
-Israel,4,3,7
-Navidad,5,2,7
-ONU,2,5,7
-Palacio de la Moncloa,4,3,7
+Francia,5,2,7
+Palacio de la Moncloa,3,4,7
 Agua,5,1,6
-Barcelona,4,2,6
+Barcelona,3,3,6
 Campanadas,3,3,6
+Cayetana Álvarez de Toledo,2,4,6
 Cine,4,2,6
-Democracia,2,4,6
-Era,3,3,6
-Español,2,4,6
-Fiestas,1,5,6
-Imágenes,2,4,6
-Inmigrantes,2,4,6
-Justicia,1,5,6
-OTAN,3,3,6
-Pueblo,4,2,6
-Redes sociales,0,6,6
-Trabajo,1,5,6
+Fin de año,5,1,6
+Ministerio de Defensa,1,5,6
+Trabajo,2,4,6
 Urgencias,2,4,6
-Alerta,3,2,5
+Vivienda,1,5,6
+Vladimir Putin,6,0,6
 Bruselas,3,2,5
 Ciberataques,4,1,5
-Constitución,2,3,5
-DGT,4,1,5
-Extrema derecha,2,3,5
-Finlandia,2,3,5
-Francia,1,4,5
-Fronteras,4,1,5
-Guerras,1,4,5
-Tiempo,2,3,5
+Educación,1,4,5
+Fiesta,3,2,5
+Fiestas,1,4,5
+Imágenes,2,3,5
+Inflación,2,3,5
+Líbano,4,1,5
+Redes sociales,0,5,5
+Teheran,0,5,5
 Vehículos,4,1,5
 Venezuela,4,1,5
 Violencia machista,4,1,5
+Actualidad,1,3,4
 Adif,4,0,4
-América,3,1,4
-Benjamín Netanyahu,3,1,4
-Canarias,3,1,4
+Andalucía,3,1,4
+Bombardeos,2,2,4
+Castilla y León,1,3,4
 Castilla-La Mancha,2,2,4
-Cataluña,1,3,4
 Coches,3,1,4
+Constitución,2,2,4
 Debate de investidura,3,1,4
-Europa,2,2,4
-Felipe VI,3,1,4
-Fin de año,3,1,4
+Familia,2,2,4
+Finlandia,2,2,4
 Gaza,2,2,4
 India,4,0,4
-Lenguas cooficiales,2,2,4
+Marco Rubio,2,2,4
 Menores,1,3,4
-Mongolia,3,1,4
-Niños,2,2,4
+Migrantes,3,1,4
+Navidad,3,1,4
 Noticias,0,4,4
-Pekín,1,3,4
+Precios,2,2,4
 Raúl Castro,0,4,4
-Turquia,3,1,4
+RTVE,1,3,4
+San Silvestre Vallecana,4,0,4
+Tribunales,2,2,4
+Tráfico,3,1,4
+Agricultura,1,2,3
 Amor,2,1,3
 Audiencia Nacional,1,2,3
-Bombardeos,2,1,3
 Borrasca,2,1,3
-Corea del Norte,1,2,3
-Dalai Lama,0,3,3
-Detenciones,2,1,3
+Cataluña,1,2,3
+DGT,2,1,3
 Dictadura,2,1,3
-Fiesta,2,1,3
-Gripe,3,0,3
+Elecciones Generales,0,3,3
+Era,1,2,3
+Felipe VI,3,0,3
+Fronteras,2,1,3
+Gas,3,0,3
+Gobiernos,2,1,3
 Hacienda,3,0,3
-Hijos,2,1,3
 Impuestos,1,2,3
-Inflación,1,2,3
-Internet,2,1,3
-Líbano,3,0,3
-Migrantes,2,1,3
+Internet,3,0,3
+Italia,2,1,3
+Lenguas cooficiales,2,1,3
+Ministerio del Interior,1,2,3
+Muerte,2,1,3
+Muertes,3,0,3
 Música,1,2,3
 Navarra,0,3,3
 Nieve,3,0,3
+Niños,2,1,3
+ONCE,2,1,3
+Oriente Próximo,0,3,3
+OTAN,1,2,3
+Pekín,1,2,3
+Pensiones,2,1,3
+Petróleo,1,2,3
 Políticos,0,3,3
-Rabat,0,3,3
 Regalos,2,1,3
 Senado,2,1,3
 Sevilla,2,1,3
-Tribunal Supremo,3,0,3
-Tribunales,1,2,3
+Turquia,3,0,3
 Valencia,0,3,3
+2026.,0,2,2
+Accidentes,1,1,2
 Al Jazeera,2,0,2
-Andalucía,2,0,2
+Animales,1,1,2
 Arcadi España,0,2,2
+Arnaldo Otegi,0,2,2
 Begoña Gómez,2,0,2
 Belleza,2,0,2
+Bienestar,0,2,2
+Bonoloto,1,1,2
 Bulos,1,1,2
 Carlos Sosa,1,1,2
-Castilla y León,1,1,2
+Carreras,1,1,2
 Chile,1,1,2
 Cine español,2,0,2
-Collado Villalba,2,0,2
+Corea del Norte,1,1,2
 Correos,2,0,2
+Corrupción,1,1,2
 Criptomonedas,2,0,2
+Dalai Lama,0,2,2
 Dulces,1,1,2
-Elecciones Generales,0,2,2
-Elon Musk,1,1,2
-Energía,0,2,2
 Estilo,0,2,2
 Estrecho de Ormuz,1,1,2
-Familia,1,1,2
+Eurodreams,1,1,2
+Frente Amplio,2,0,2
+Funcionarios,1,1,2
 Fútbol,1,1,2
-Gas,2,0,2
-Gobiernos,2,0,2
+Generación del 27,1,1,2
+Gripe,2,0,2
 Grupos parlamentarios,0,2,2
-Guerra Fría,0,2,2
-Guerra Rusia-Ucrania,1,1,2
+Hackers,2,0,2
 Hambre,2,0,2
 Hamás,1,1,2
-Italia,0,2,2
+Hijos,1,1,2
+Indulto,2,0,2
+Inmigración,0,2,2
+Inmigrantes,1,1,2
+Japón,2,0,2
+Juanma Moreno,1,1,2
 Jubilación,0,2,2
 La bola negra,1,1,2
 Leire Díez,1,1,2
-Ley de Memoria Democrática,0,2,2
 Ley de nietos,1,1,2
+Lotería Nacional,1,1,2
 Malagón,0,2,2
-Marco Rubio,1,1,2
 Marine Le Pen,1,1,2
-Menorca,1,1,2
-Miguel Díaz-Canel,1,1,2
-Muerte,2,0,2
-Muertes,2,0,2
-México,2,0,2
+Mohamed VI,2,0,2
+México,1,1,2
 Narcotráfico,2,0,2
 Ocio,1,1,2
+Partido Nacionalista Vasco,2,0,2
+Peajes,1,1,2
 Películas,0,2,2
-Pensiones,2,0,2
-Petróleo,1,1,2
 Portugal,2,0,2
+Primitiva,1,1,2
+Profesores,1,1,2
 Puerto Rico,1,1,2
 Relaciones,0,2,2
-Religión,0,2,2
-RTVE,0,2,2
+Sargadelos,2,0,2
 Sexo,2,0,2
 Sociedad,0,2,2
 Sudán,2,0,2
 Superantipático,1,1,2
 Supermercados,1,1,2
-Tecnología,2,0,2
-Tráfico,1,1,2
+Taiwán,1,1,2
 UPN,0,2,2
 Violencia de género,0,2,2
 Viñetas,1,1,2
-Xi Jinping,2,0,2
-Ángel Víctor Torres,0,2,2
-2026.,0,1,1
 A Estrada,1,0,1
-Accidentes,0,1,1
+Accidentes de tráfico,1,0,1
+Ada Colau,0,1,1
 AEMET,1,0,1
 Aldi,1,0,1
+Alemania,0,1,1
 Aliança Catalana,0,1,1
 Alud,1,0,1
 Amancio Ortega,0,1,1
 Animación,0,1,1
-Animales,1,0,1
 Aragón,1,0,1
 Arte,0,1,1
-Asesinatos,1,0,1
+Asesinatos,0,1,1
 Ataque de EEUU a Cuba.,0,1,1
 Atresmedia,0,1,1
 Audasa,0,1,1
 Autopistas,1,0,1
 Bebidas,0,1,1
+Benjamín Netanyahu,1,0,1
 Bernard Arnault,0,1,1
-Bienestar,0,1,1
-Boeing,0,1,1
 Botellón,1,0,1
 Brasil,1,0,1
 Café,0,1,1
 Camboya,1,0,1
 Carburantes,1,0,1
 Carrefour,1,0,1
-Carreras,1,0,1
-Cartagena,1,0,1
+Carreteras,0,1,1
 Caso Negreira,1,0,1
+Castellano,1,0,1
 Cayucos,1,0,1
 Censura,0,1,1
 Ciberseguridad,1,0,1
 Ciencia,0,1,1
 Colombia,0,1,1
-Comisión Europea,0,1,1
+Comunidad de Madrid,0,1,1
 Comunismo,0,1,1
 Conciertos,0,1,1
-Crisis migratoria,1,0,1
-Cruceros,1,0,1
+Conflictos,1,0,1
+Consejo de Ministros,0,1,1
 Cuba.,0,1,1
 Cultura,1,0,1
+Cupón diario de la ONCE,1,0,1
 Cádiz,1,0,1
+Cáncer,1,0,1
+Cáncer de páncreas,1,0,1
 Cócteles,1,0,1
 DANA,1,0,1
 Delitos,0,1,1
 Delitos Sexuales,0,1,1
+Desastres Naturales,0,1,1
+Detenciones,1,0,1
 Diana Quer,1,0,1
 Diplomacia,1,0,1
+EEUU.,0,1,1
+El Hierro,1,0,1
+Elon Musk,0,1,1
 Emiratos Arabes Unidos,0,1,1
 Empleo,0,1,1
+Energía,0,1,1
+Enfermedades,0,1,1
+ERE,1,0,1
 España.,0,1,1
+Estrasburgo,1,0,1
+Extrema derecha,1,0,1
+FIFA,1,0,1
 Financiación autonómica,1,0,1
 Francina Armengol,1,0,1
-Frente Amplio,0,1,1
 Frío,1,0,1
-Funcionarios,1,0,1
-Generalitat valenciana,0,1,1
+Ganadería,1,0,1
+Generalitat Valenciana,0,1,1
 Gente,0,1,1
 Georgia,0,1,1
 Giorgia Meloni,1,0,1
 Globalización,0,1,1
 Golfo Pérsico,0,1,1
-Google,1,0,1
 Gripe A,1,0,1
 Guadalajara,1,0,1
-Hackers,1,0,1
+Guerra Rusia-Ucrania,0,1,1
 Helena Maleno,1,0,1
-Hospitales,1,0,1
 Incendios,1,0,1
-Indulto,1,0,1
-Inmigración,0,1,1
 Instagram,0,1,1
-Japón,1,0,1
-Juan Jesús Vivas,1,0,1
-Jueces,1,0,1
+Izquierdas,0,1,1
+Laboral.,0,1,1
 Lidl,1,0,1
 Madres,0,1,1
+Manchester United,1,0,1
 Mar Menor,1,0,1
 Maratones,1,0,1
-Marcas,0,1,1
-María Jesús Montero,1,0,1
 Medio Ambiente,1,0,1
 Mercadona,1,0,1
-Migración,0,1,1
-Ministerio del Interior,1,0,1
+Migración,1,0,1
 Moda,1,0,1
+Mongolia,1,0,1
 Mujeres,0,1,1
 Música clásica,1,0,1
+Nigeria,1,0,1
 Obispos,0,1,1
-Oriente Próximo,0,1,1
+Pacto de Gobierno,1,0,1
 Palestina,0,1,1
 Panamá,1,0,1
-Papa León XiV,1,0,1
-Parlamento europeo,0,1,1
-Paro,0,1,1
-Partido Nacionalista Vasco,0,1,1
-Peajes,0,1,1
 Pensionistas,0,1,1
-Polonia,1,0,1
+Pentágono,1,0,1
 Política exterior,1,0,1
 Política.,0,1,1
 Presos políticos,0,1,1
 Puerto de Vigo,1,0,1
-Quemaduras,0,1,1
+Ramadán,1,0,1
 Reino Unido,0,1,1
+Religión,0,1,1
 Salud,0,1,1
 San Javier,1,0,1
-San Silvestre Vallecana,1,0,1
 Santander,1,0,1
-Sargadelos,1,0,1
+Seguridad Social,0,1,1
+Senegal,1,0,1
+Sorteos,0,1,1
+Sueldos,0,1,1
 Sílvia Orriols,1,0,1
+Tecnología,1,0,1
+Tel Aviv,0,1,1
+Telediario,1,0,1
 Televisión,1,0,1
 Temporales,1,0,1
 Tendencias,1,0,1
+Terremoto,0,1,1
+Tomate,0,1,1
+Tradiciones,0,1,1
 Trenes,1,0,1
+Tribunal Supremo,1,0,1
 UEFA,1,0,1
+Ultraderecha,0,1,1
+Urda,1,0,1
 Viena,0,1,1
+Viviendas,0,1,1
+Xi Jinping,1,0,1
 Xunta de Galicia,1,0,1
 Yemen,1,0,1
-Zaporiyia,1,0,1
+África,0,1,1
 """Cloacas del PSOE""",0,0,0
 A Coruña ciudad,0,0,0
 A Laracha,0,0,0
+A Mariña,0,0,0
 Accidentes fiestas,0,0,0
 Accidentes tráfico,0,0,0
-ACS,0,0,0
 Activismo,0,0,0
 Actores,0,0,0
 Actrices,0,0,0
 AD ABC,0,0,0
 Administración Pública,0,0,0
 Adolescencia,0,0,0
+AFD Alternativa para Alemania,0,0,0
 AG-55,0,0,0
 Agencia Tributaria,0,0,0
-Agenda.,0,0,0
 Agolada,0,0,0
 Agresiones sexuales,0,0,0
 Alba Carrillo,0,0,0
 Alberto Chicote,0,0,0
 Alberto González Amador,0,0,0
-Alemania,0,0,0
 Alicante (Provincia),0,0,0
 Almacenamiento de datos,0,0,0
-Alquiler de viviendas,0,0,0
 Alvise Pérez,0,0,0
 América.,0,0,0
 Ana Botella,0,0,0
 Anne Igartiburu,0,0,0
 Antas de Ulla,0,0,0
 Antena 3,0,0,0
+António Guterres,0,0,0
 Análisis.,0,0,0
 AP Madrid,0,0,0
 Arabia Saudí,0,0,0
+Argentina,0,0,0
 Armamento,0,0,0
 Arteixo,0,0,0
 As Neves,0,0,0
 Asesinadas por violencia de género,0,0,0
 Asia,0,0,0
 Asia.,0,0,0
+Astronomía,0,0,0
 AT&T Mobility,0,0,0
 Ataque contra Irán,0,0,0
 Ataque Estados Unidos a Cuba,0,0,0
 Ataques a personas,0,0,0
 Ataques militares,0,0,0
 Atletismo,0,0,0
-Audiencia Nacional.,0,0,0
 Audiencia Provincial,0,0,0
 Autobuses,0,0,0
 Automoción,0,0,0
@@ -371,10 +396,9 @@ AVE Madrid - Sevilla,0,0,0
 B30M,0,0,0
 B50M,0,0,0
 B51M,0,0,0
+Balance.,0,0,0
 Banco Central Europeo,0,0,0
-Banco Santander,0,0,0
 Bancos Centrales,0,0,0
-Barcelona (Provincia),0,0,0
 Bares,0,0,0
 Bebidas alcohólicas,0,0,0
 Begoña Gómez Fernández,0,0,0
@@ -386,89 +410,97 @@ Bloqueo israelí,0,0,0
 BNG - Bloque Nacionalista Galego,0,0,0
 Bolsa de Madrid,0,0,0
 Branded Content,0,0,0
-Bucarest,0,0,0
 Cacao,0,0,0
 Cachemira (región),0,0,0
 Caixabank,0,0,0
 Cambio climático,0,0,0
-Canadá,0,0,0
 Carballo municipio,0,0,0
-Cardenales,0,0,0
 Caribe,0,0,0
 Caribe.,0,0,0
+Carlos del amor,0,0,0
 Carlos Mazón,0,0,0
 Carlos Slim,0,0,0
 Carmen Sevilla,0,0,0
 Carnota,0,0,0
+Carreras populares,0,0,0
 Casa Real,0,0,0
 Caso Ático,0,0,0
-Castellano,0,0,0
+Castilla-La Mancha.,0,0,0
 Cataluña.,0,0,0
 Catedral de Santiago,0,0,0
 Catástrofes medioambientales,0,0,0
+CC. OO.,0,0,0
+Cebolla,0,0,0
 Cerceda,0,0,0
+Cervo,0,0,0
 Chema R. Morais,0,0,0
 Christian galvez,0,0,0
 Ciberataque.,0,0,0
 Ciencia.,0,0,0
-Ciudad del año.,0,0,0
 CNI,0,0,0
+COAG Coordinadora de Agricultores y Ganaderos,0,0,0
 Coctelería,0,0,0
 Columnas de Opinión,0,0,0
 Combustibles,0,0,0
 Combustibles fósiles,0,0,0
 Comercio,0,0,0
-Comunidad de Madrid,0,0,0
 Comunidades Autónomas,0,0,0
 Comunitat Valenciana,0,0,0
 Conferencia episcopal,0,0,0
 Conflicto árabe-israelí,0,0,0
-Conflictos,0,0,0
 Conflictos armados,0,0,0
 Conflictos internacionales,0,0,0
 Congreso Diputados,0,0,0
 Congreso EEUU,0,0,0
-Consejo de Ministros,0,0,0
 "Consellería de Educación, Ciencia, Universidades e FP",0,0,0
+"Consellería de Emprego, Comercio e Emigración",0,0,0
 Consellería de Medio Ambiente e Cambio Climático,0,0,0
+Construcción,0,0,0
 Contaminación,0,0,0
 Copernicus Servicing,0,0,0
 Corea del Sur,0,0,0
+Cotización a la Seguridad Social,0,0,0
 Crecimiento económico,0,0,0
 Crianza hijos,0,0,0
 Crimen organizado,0,0,0
+Crisis migratoria,0,0,0
 Cristianismo,0,0,0
 Cristina Pedroche,0,0,0
 Crónica.,0,0,0
-Cáncer,0,0,0
+Cuca Gamarra,0,0,0
 Código penal,0,0,0
 Dani Alves,0,0,0
+Defensa - Fuerzas Armadas,0,0,0
 Denuncias falsas,0,0,0
 Deportación,0,0,0
 Deportes,0,0,0
 Derecho a la intimidad,0,0,0
 Derecho penal,0,0,0
-Desastres Naturales,0,0,0
 Desigualdad de género,0,0,0
 DGT - Dirección General de Tráfico,0,0,0
 DI-ABC,0,0,0
 Directo.,0,0,0
 Directores cine,0,0,0
 Diáspora de 9 millones.,0,0,0
+Eclipses,0,0,0
 Editoriales de Opinión,0,0,0
 Educación pública,0,0,0
+El Panel.,0,0,0
+El Programa de Ana Rosa,0,0,0
 El tiempo,0,0,0
-El último escaño.,0,0,0
 ELA,0,0,0
 Elecciones anticipadas,0,0,0
 Elecciones europeas,0,0,0
 Emergencia climática,0,0,0
+Emigración,0,0,0
 Emiliano García Page,0,0,0
 Emiliano García-Page,0,0,0
 Emociones tóxicas,0,0,0
 Encarna Samitier,0,0,0
+Encuestas,0,0,0
 Energías renovables,0,0,0
 Entrevistas,0,0,0
+Esclavitud,0,0,0
 Escultura,0,0,0
 Especial fin de año 2026,0,0,0
 Estados Unidos (EEUU),0,0,0
@@ -479,7 +511,11 @@ Etiopía,0,0,0
 Europa en guerra.,0,0,0
 Extremadura.,0,0,0
 Facebook,0,0,0
+Factura de la luz,0,0,0
+Factura del gas,0,0,0
+Farmacias,0,0,0
 FC Barcelona,0,0,0
+Federacion Española de Atletismo,0,0,0
 Federico García Lorca,0,0,0
 Felicidad,0,0,0
 Felipe de Borbón y Grecia,0,0,0
@@ -487,33 +523,35 @@ Fenómeno El Niño,0,0,0
 Fernando Grande-Marlaska,0,0,0
 Festival Cannes,0,0,0
 Festivales cine,0,0,0
+Fichajes,0,0,0
 Fidel Castro,0,0,0
-Fiestas.,0,0,0
 Financiación electoral,0,0,0
-Financiación ilegal,0,0,0
 Fiscalidad,0,0,0
 Fiscalía Anticorrupción,0,0,0
 Fisioterapia,0,0,0
 Fraudes,0,0,0
+Friedrich Merz,0,0,0
 Fuerzas Armadas,0,0,0
 Félix Bolaños,0,0,0
 Gabriel Rufián,0,0,0
 Gadgets,0,0,0
 Gadi Eisenkot,0,0,0
 Galicia.,0,0,0
-Ganadería,0,0,0
 Gaspar Zarrías,0,0,0
 Gastronomía,0,0,0
 Gautam Adani,0,0,0
-Generalitat de Cataluña,0,0,0
 Genocidios,0,0,0
 Geopolítica,0,0,0
+Gianni Infantino,0,0,0
 Gobierno de Castilla La Mancha,0,0,0
+Gonzalo Jácome,0,0,0
+Granada (Provincia),0,0,0
 Grandes fortunas,0,0,0
 Guerra civil,0,0,0
 Guerra Civil española,0,0,0
 Guerra en Europa.,0,0,0
 Hambruna,0,0,0
+Hezbolá,0,0,0
 Hipotecas,0,0,0
 Horarios de supermercados,0,0,0
 Huevos,0,0,0
@@ -521,7 +559,7 @@ Huthi,0,0,0
 Ian de la Rosa,0,0,0
 Ibex 35,0,0,0
 ICE,0,0,0
-Iglesia católica,0,0,0
+Iglesia Católica,0,0,0
 Iglesia Católica española,0,0,0
 Iglesias,0,0,0
 Imserso,0,0,0
@@ -535,18 +573,14 @@ Inmigración irregular,0,0,0
 Inmigración irregular España,0,0,0
 Inmigrantes africanos,0,0,0
 Inmigrantes Ceuta,0,0,0
-Internacional.,0,0,0
-Interpol,0,0,0
 Invasiones,0,0,0
 Ion aramendi,0,0,0
 IPC,0,0,0
 Isabel Díaz Ayuso,0,0,0
 Islam,0,0,0
-Islas Baleares,0,0,0
 Islas Canarias,0,0,0
 Iustitia Europa,0,0,0
 Izquierda (ideología),0,0,0
-Izquierdas,0,0,0
 Javier Ambrossi,0,0,0
 Javier Bardem,0,0,0
 Javier Calvo,0,0,0
@@ -560,21 +594,24 @@ Jorge Azcón,0,0,0
 José Antonio Kast,0,0,0
 José Luis Rodríguez Zapatero,0,0,0
 José Manuel Albares,0,0,0
-José María Aznar,0,0,0
 José María Enríquez Negreira,0,0,0
+Juan Jesús Vivas,0,0,0
+Juan Manuel Moreno,0,0,0
+Juan Manuel Moreno Bonilla,0,0,0
 Jubilación anticipada,0,0,0
+Jueces,0,0,0
+Juicio al fiscal general,0,0,0
 Juicios,0,0,0
+Junta de Andalucía,0,0,0
 Junta de Castilla y León,0,0,0
-Junta Electoral Central,0,0,0
+JuntsxCat,0,0,0
 Justicia internacional,0,0,0
 Justicia.,0,0,0
 Juzgados,0,0,0
 Karate,0,0,0
 Kim Jong-un,0,0,0
-Kurt Cobain,0,0,0
 La Palma,0,0,0
 La Tercera de ABC,0,0,0
-Laboral.,0,0,0
 Larry Ellison,0,0,0
 Larry Page,0,0,0
 Latinoamérica,0,0,0
@@ -582,26 +619,27 @@ Latinoamérica.,0,0,0
 Lawfare,0,0,0
 Leapmotor,0,0,0
 Lencería,0,0,0
+Ley de Memoria Democrática,0,0,0
 Ley violencias sexuales,0,0,0
 LGTBI,0,0,0
 Libros,0,0,0
 Literatura,0,0,0
 Lobo ibérico,0,0,0
 Los Javis,0,0,0
+Loterías,0,0,0
+Loterías y Apuestas del Estado,0,0,0
 Lotus,0,0,0
 Lugo ciudad,0,0,0
-Lujo,0,0,0
+Luis Menor,0,0,0
 Machismo,0,0,0
 Madrid (ciudad),0,0,0
-Madrid.,0,0,0
 Malestar social,0,0,0
+Mango.,0,0,0
 Manuel Azaña,0,0,0
 Manuel Bustos,0,0,0
 Manuel carrasco,0,0,0
 Mar Rojo,0,0,0
-Marbella,0,0,0
 Marcas Ñ,0,0,0
-Marga Prohens,0,0,0
 Margarita Robles,0,0,0
 Mark Zuckerberg,0,0,0
 Markwayne Mullin,0,0,0
@@ -612,67 +650,68 @@ María Tardón,0,0,0
 Maternidad,0,0,0
 Mediaset,0,0,0
 Meg Ryan,0,0,0
+Mejor vivir,0,0,0
 Memoria Pública,0,0,0
+Mensaje de Navidad,0,0,0
 Mensajes de Año Nuevo.,0,0,0
 Mercados,0,0,0
 Mercados.,0,0,0
 Meteorología,0,0,0
 Mi Bolsillo,0,0,0
 Migraciones,0,0,0
+Miguel Díaz-Canel,0,0,0
 Miguel Ángel Aguilar,0,0,0
 Minería,0,0,0
 "Ministerio de Inclusión, Seguridad Social y Migraciones",0,0,0
+Ministerio de Trabajo y Economía Social,0,0,0
 Ministerio Transición Ecológica y Reto Demográfico,0,0,0
 Ministerios,0,0,0
-Mohamed VI,0,0,0
-Mohamed Vi de Marruecos,0,0,0
 Monarquía,0,0,0
 Movilización 8-M,0,0,0
 MUFACE,0,0,0
-México.,0,0,0
+Mundial de fútbol 2030,0,0,0
+Málaga (Provincia),0,0,0
 Música electrónica,0,0,0
 Nacionalismo,0,0,0
 Nayib Bukele,0,0,0
-Nirvana,0,0,0
 Niñas,0,0,0
 "Objetivo 16: Paz, Justicia e instituciones sólidas",0,0,0
 Objetivo 17: Alianzas para lograr los objetivos,0,0,0
-Objetivo 4: Educación de calidad,0,0,0
 OEI Iberoamérica en democracia,0,0,0
+Oncología,0,0,0
 ONU - Organización de las Naciones Unidas,0,0,0
 Operación Spider,0,0,0
 Opinión,0,0,0
-Opus Dei,0,0,0
 Orden de alejamiento,0,0,0
 Organización de las Naciones Unidas,0,0,0
 Oriente Medio,0,0,0
 Oriente Próximo.,0,0,0
 Ourense ciudad,0,0,0
 Pacto de Estado contra la violencia de género,0,0,0
-Pacto de Gobierno,0,0,0
 Pactos electorales,0,0,0
 Pactos políticos,0,0,0
 Pactos postelectorales,0,0,0
 Padres,0,0,0
-Papa Francisco,0,0,0
+Papa León XiV,0,0,0
 Parentesco,0,0,0
-Parlamento andaluz,0,0,0
+Parlamento europeo,0,0,0
 Partidos políticos,0,0,0
 Pasqual Maragall,0,0,0
 Pastelerías,0,0,0
+Patatas,0,0,0
 Pateras,0,0,0
 Pateras Canarias,0,0,0
 País Valenciano,0,0,0
-País Vasco.,0,0,0
+Pedro J. Ramírez,0,0,0
 Pedro Rollán,0,0,0
 Perfumes,0,0,0
 Perú,0,0,0
+Pobreza,0,0,0
 Poesía,0,0,0
 Poio,0,0,0
 Policía Nacional,0,0,0
 Politics,0,0,0
 Pontevedra ciudad,0,0,0
-Pop,0,0,0
 Pornografía,0,0,0
 Postres,0,0,0
 PP.,0,0,0
@@ -688,18 +727,17 @@ Presupuestos Generales del Estado,0,0,0
 Primera Guerra Mundial,0,0,0
 Protección de datos,0,0,0
 Proyecto Wake Up! Europe,0,0,0
+Psicología,0,0,0
 PSN,0,0,0
 PSOE (Partido Socialista Obrero Español),0,0,0
-PSOE Andalucía,0,0,0
 PSOE Castilla La Mancha,0,0,0
 Puerta del Sol,0,0,0
 Puerto de Valencia,0,0,0
-Puertos,0,0,0
+Quemaduras,0,0,0
 Queso,0,0,0
-Radares,0,0,0
 Ramon García,0,0,0
-RCP,0,0,0
 Real Federación Española de Fútbol,0,0,0
+Real Madrid Castilla Club de Fútbol,0,0,0
 Real Madrid CF,0,0,0
 Reforma Administración,0,0,0
 Regularización inmigrantes,0,0,0
@@ -711,15 +749,14 @@ RFEF,0,0,0
 Riad,0,0,0
 Robos,0,0,0
 Rodrigo Sorogoyen,0,0,0
-Roma,0,0,0
 RTVE Radio Television Española,0,0,0
 Running,0,0,0
 Rusia acusa Ucrania violar tregua Año Nuevo Moscú y Kyiv completan mayor canje de prisioneros de la guerra,0,0,0
 Sabadell,0,0,0
 Salas cine,0,0,0
-SALF - Se Acabó La Fiesta,0,0,0
 Salvador Alba,0,0,0
 Salvador Illa,0,0,0
+Salvamento Marítimo,0,0,0
 Sanae Takaichi,0,0,0
 Sanciones económicas,0,0,0
 Sanidad,0,0,0
@@ -733,53 +770,46 @@ Saná,0,0,0
 Sara Aagesen,0,0,0
 Se Acabó la Fiesta (SALF),0,0,0
 Sector y mercado,0,0,0
-Segunda República 1931-1936,0,0,0
-Seguridad Social,0,0,0
-Seguridad.,0,0,0
+Seguridad vial,0,0,0
 SEPI - Sociedad Estatal de Participaciones Industriales,0,0,0
+Sergas,0,0,0
 Sergey Brin,0,0,0
-Servicio militar,0,0,0
 Servicios de inteligencia,0,0,0
 Servicios inteligencia,0,0,0
 Sexualidad,0,0,0
 Silvia abril,0,0,0
-Sociedad Estatal de Participaciones Industriales (SEPI),0,0,0
+SocioMétrica,0,0,0
 Steve Ballmer,0,0,0
 Sucesos,0,0,0
+Sucesos Málaga,0,0,0
 Sucesos.,0,0,0
 Sueldo de los funcionarios,0,0,0
-Sueldos,0,0,0
 Suiza,0,0,0
+Suiza.,0,0,0
 Taquilla cine,0,0,0
-Tel Aviv,0,0,0
+Tecnología.,0,0,0
+Telecinco,0,0,0
 Telefónica,0,0,0
 Televisión Española (TVE),0,0,0
 Teléfono móvil,0,0,0
 Temperaturas máximas,0,0,0
 Tequila (bebida),0,0,0
-Terremoto,0,0,0
-Testamento,0,0,0
 Testigo directo.,0,0,0
 The Economist,0,0,0
 The Guardian,0,0,0
 Tipos de interés,0,0,0
-Tradiciones,0,0,0
 Transporte público,0,0,0
 Transportes,0,0,0
 Trasplantes,0,0,0
 Trasvase Tajo Segura,0,0,0
-Tribuna.,0,0,0
 Tribunal Constitucional,0,0,0
 Tribunas de Opinión,0,0,0
 TSXG,0,0,0
 Turismo,0,0,0
 Tíbet,0,0,0
 UH ABC,0,0,0
-Ultraderecha,0,0,0
-Urda,0,0,0
+Unión Europea (UE),0,0,0
 Valais,0,0,0
-Varsovia,0,0,0
-Vaticano,0,0,0
 Vicky Luengo,0,0,0
 Vigo ciudad,0,0,0
 Vino Jerez,0,0,0
@@ -789,6 +819,6 @@ Volodímir Zelenski,0,0,0
 Volvo,0,0,0
 Washington D.C.,0,0,0
 Xacobeo 2027,0,0,0
-África,0,0,0
 Álvaro García Ortiz,0,0,0
+Ángel Víctor Torres,0,0,0
 Óliver Laxe,0,0,0
