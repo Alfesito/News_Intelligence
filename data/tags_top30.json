@@ -1,152 +1,152 @@
 {
   "Cuba": {
-    "title": 92,
-    "subtitle": 38,
-    "total": 130
-  },
-  "Estados Unidos": {
-    "title": 43,
-    "subtitle": 42,
-    "total": 85
-  },
-  "Donald Trump": {
-    "title": 62,
-    "subtitle": 18,
-    "total": 80
-  },
-  "Vox": {
-    "title": 35,
-    "subtitle": 41,
-    "total": 76
+    "title": 61,
+    "subtitle": 26,
+    "total": 87
   },
   "Alberto Núñez Feijóo": {
-    "title": 41,
-    "subtitle": 31,
-    "total": 72
+    "title": 62,
+    "subtitle": 21,
+    "total": 83
   },
-  "Partido Popular": {
-    "title": 33,
-    "subtitle": 35,
+  "Donald Trump": {
+    "title": 52,
+    "subtitle": 16,
     "total": 68
   },
-  "Pedro Sánchez": {
-    "title": 33,
-    "subtitle": 11,
-    "total": 44
+  "Estados Unidos": {
+    "title": 41,
+    "subtitle": 22,
+    "total": 63
   },
-  "España": {
-    "title": 19,
-    "subtitle": 16,
-    "total": 35
+  "Partido Popular": {
+    "title": 23,
+    "subtitle": 32,
+    "total": 55
   },
-  "Inteligencia artificial": {
-    "title": 17,
-    "subtitle": 13,
-    "total": 30
-  },
-  "Santiago Abascal": {
-    "title": 15,
-    "subtitle": 13,
-    "total": 28
-  },
-  "Vivienda": {
-    "title": 10,
-    "subtitle": 18,
-    "total": 28
-  },
-  "La Habana": {
-    "title": 12,
-    "subtitle": 15,
-    "total": 27
+  "Vox": {
+    "title": 29,
+    "subtitle": 26,
+    "total": 55
   },
   "Ucrania": {
-    "title": 16,
-    "subtitle": 11,
-    "total": 27
+    "title": 21,
+    "subtitle": 16,
+    "total": 37
   },
-  "PSOE": {
-    "title": 16,
+  "España": {
+    "title": 20,
+    "subtitle": 14,
+    "total": 34
+  },
+  "Investidura": {
+    "title": 20,
     "subtitle": 10,
+    "total": 30
+  },
+  "EH Bildu": {
+    "title": 21,
+    "subtitle": 5,
     "total": 26
   },
-  "Elecciones": {
-    "title": 11,
-    "subtitle": 13,
-    "total": 24
-  },
-  "Rusia": {
-    "title": 17,
-    "subtitle": 6,
-    "total": 23
-  },
-  "Seguridad": {
-    "title": 4,
-    "subtitle": 19,
-    "total": 23
-  },
-  "Congreso de los Diputados": {
-    "title": 9,
-    "subtitle": 13,
-    "total": 22
-  },
-  "China": {
-    "title": 15,
-    "subtitle": 6,
-    "total": 21
+  "PSOE": {
+    "title": 14,
+    "subtitle": 12,
+    "total": 26
   },
   "Guerra": {
+    "title": 10,
+    "subtitle": 15,
+    "total": 25
+  },
+  "Pedro Sánchez": {
+    "title": 16,
+    "subtitle": 9,
+    "total": 25
+  },
+  "Seguridad": {
+    "title": 5,
+    "subtitle": 19,
+    "total": 24
+  },
+  "Año nuevo": {
+    "title": 21,
+    "subtitle": 2,
+    "total": 23
+  },
+  "Irán": {
+    "title": 15,
+    "subtitle": 8,
+    "total": 23
+  },
+  "Campanadas": {
+    "title": 17,
+    "subtitle": 5,
+    "total": 22
+  },
+  "BNG": {
+    "title": 13,
+    "subtitle": 8,
+    "total": 21
+  },
+  "Drones": {
+    "title": 14,
+    "subtitle": 7,
+    "total": 21
+  },
+  "Madrid": {
+    "title": 11,
+    "subtitle": 10,
+    "total": 21
+  },
+  "Ceuta": {
     "title": 10,
     "subtitle": 10,
     "total": 20
   },
-  "Policía": {
-    "title": 8,
-    "subtitle": 11,
+  "Esquerra Republicana de Catalunya": {
+    "title": 14,
+    "subtitle": 6,
+    "total": 20
+  },
+  "Inteligencia artificial": {
+    "title": 11,
+    "subtitle": 9,
+    "total": 20
+  },
+  "Nochevieja": {
+    "title": 11,
+    "subtitle": 8,
     "total": 19
   },
-  "Investidura": {
-    "title": 9,
-    "subtitle": 9,
+  "Rusia": {
+    "title": 16,
+    "subtitle": 3,
+    "total": 19
+  },
+  "La Habana": {
+    "title": 5,
+    "subtitle": 13,
     "total": 18
   },
-  "Drones": {
-    "title": 7,
-    "subtitle": 10,
-    "total": 17
-  },
-  "Palacio de la Moncloa": {
+  "Compromís": {
     "title": 9,
     "subtitle": 8,
     "total": 17
   },
-  "DGT": {
-    "title": 14,
-    "subtitle": 2,
-    "total": 16
-  },
-  "EE.UU.": {
-    "title": 15,
-    "subtitle": 1,
-    "total": 16
-  },
-  "Violencia": {
+  "Santiago Abascal": {
     "title": 8,
     "subtitle": 8,
     "total": 16
   },
-  "Año Nuevo": {
-    "title": 12,
-    "subtitle": 3,
-    "total": 15
-  },
-  "Militares": {
-    "title": 4,
+  "Trabajo": {
+    "title": 3,
     "subtitle": 11,
-    "total": 15
-  },
-  "En directo": {
-    "title": 13,
-    "subtitle": 1,
     "total": 14
+  },
+  "Europa": {
+    "title": 9,
+    "subtitle": 4,
+    "total": 13
   }
 }
