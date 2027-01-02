@@ -1,152 +1,152 @@
 {
   "Cuba": {
-    "title": 61,
+    "title": 71,
     "subtitle": 26,
-    "total": 87
-  },
-  "Alberto Núñez Feijóo": {
-    "title": 62,
-    "subtitle": 21,
-    "total": 83
+    "total": 97
   },
   "Donald Trump": {
-    "title": 52,
-    "subtitle": 16,
-    "total": 68
+    "title": 69,
+    "subtitle": 24,
+    "total": 93
   },
-  "Estados Unidos": {
-    "title": 41,
-    "subtitle": 22,
-    "total": 63
+  "Alberto Núñez Feijóo": {
+    "title": 66,
+    "subtitle": 24,
+    "total": 90
   },
   "Partido Popular": {
-    "title": 23,
-    "subtitle": 32,
-    "total": 55
+    "title": 41,
+    "subtitle": 48,
+    "total": 89
   },
-  "Vox": {
-    "title": 29,
-    "subtitle": 26,
-    "total": 55
+  "Estados Unidos": {
+    "title": 47,
+    "subtitle": 27,
+    "total": 74
   },
-  "Ucrania": {
-    "title": 21,
-    "subtitle": 16,
-    "total": 37
+  "VOX": {
+    "title": 38,
+    "subtitle": 30,
+    "total": 68
+  },
+  "Irán": {
+    "title": 53,
+    "subtitle": 12,
+    "total": 65
   },
   "España": {
-    "title": 20,
+    "title": 30,
+    "subtitle": 22,
+    "total": 52
+  },
+  "PSOE": {
+    "title": 26,
+    "subtitle": 17,
+    "total": 43
+  },
+  "Drones": {
+    "title": 23,
     "subtitle": 14,
+    "total": 37
+  },
+  "Israel": {
+    "title": 28,
+    "subtitle": 6,
     "total": 34
   },
   "Investidura": {
-    "title": 20,
-    "subtitle": 10,
-    "total": 30
+    "title": 18,
+    "subtitle": 14,
+    "total": 32
   },
-  "EH Bildu": {
-    "title": 21,
-    "subtitle": 5,
-    "total": 26
-  },
-  "PSOE": {
+  "Santiago Abascal": {
     "title": 14,
-    "subtitle": 12,
-    "total": 26
+    "subtitle": 17,
+    "total": 31
+  },
+  "Año Nuevo": {
+    "title": 23,
+    "subtitle": 6,
+    "total": 29
   },
   "Guerra": {
-    "title": 10,
-    "subtitle": 15,
-    "total": 25
-  },
-  "Pedro Sánchez": {
-    "title": 16,
-    "subtitle": 9,
-    "total": 25
-  },
-  "Seguridad": {
-    "title": 5,
-    "subtitle": 19,
-    "total": 24
-  },
-  "Año nuevo": {
-    "title": 21,
-    "subtitle": 2,
-    "total": 23
-  },
-  "Irán": {
-    "title": 15,
-    "subtitle": 8,
-    "total": 23
-  },
-  "Campanadas": {
-    "title": 17,
-    "subtitle": 5,
-    "total": 22
-  },
-  "BNG": {
-    "title": 13,
-    "subtitle": 8,
-    "total": 21
-  },
-  "Drones": {
     "title": 14,
-    "subtitle": 7,
-    "total": 21
-  },
-  "Madrid": {
-    "title": 11,
-    "subtitle": 10,
-    "total": 21
-  },
-  "Ceuta": {
-    "title": 10,
-    "subtitle": 10,
-    "total": 20
-  },
-  "Esquerra Republicana de Catalunya": {
-    "title": 14,
-    "subtitle": 6,
-    "total": 20
+    "subtitle": 13,
+    "total": 27
   },
   "Inteligencia artificial": {
-    "title": 11,
-    "subtitle": 9,
-    "total": 20
+    "title": 16,
+    "subtitle": 11,
+    "total": 27
   },
-  "Nochevieja": {
-    "title": 11,
+  "Ucrania": {
+    "title": 14,
+    "subtitle": 13,
+    "total": 27
+  },
+  "Seguridad": {
+    "title": 3,
+    "subtitle": 23,
+    "total": 26
+  },
+  "Pedro Sánchez": {
+    "title": 15,
+    "subtitle": 10,
+    "total": 25
+  },
+  "Campanadas": {
+    "title": 12,
+    "subtitle": 11,
+    "total": 23
+  },
+  "Ceuta": {
+    "title": 14,
     "subtitle": 8,
+    "total": 22
+  },
+  "Congreso de los Diputados": {
+    "title": 11,
+    "subtitle": 11,
+    "total": 22
+  },
+  "Madrid": {
+    "title": 12,
+    "subtitle": 10,
+    "total": 22
+  },
+  "Vivienda": {
+    "title": 15,
+    "subtitle": 6,
+    "total": 21
+  },
+  "EE.UU.": {
+    "title": 14,
+    "subtitle": 5,
     "total": 19
   },
-  "Rusia": {
-    "title": 16,
-    "subtitle": 3,
+  "EH Bildu": {
+    "title": 12,
+    "subtitle": 7,
+    "total": 19
+  },
+  "Navidad": {
+    "title": 9,
+    "subtitle": 10,
+    "total": 19
+  },
+  "Nochevieja": {
+    "title": 13,
+    "subtitle": 6,
     "total": 19
   },
   "La Habana": {
-    "title": 5,
-    "subtitle": 13,
+    "title": 1,
+    "subtitle": 17,
     "total": 18
   },
-  "Compromís": {
+  "BNG": {
     "title": 9,
     "subtitle": 8,
     "total": 17
-  },
-  "Santiago Abascal": {
-    "title": 8,
-    "subtitle": 8,
-    "total": 16
-  },
-  "Trabajo": {
-    "title": 3,
-    "subtitle": 11,
-    "total": 14
-  },
-  "Europa": {
-    "title": 9,
-    "subtitle": 4,
-    "total": 13
   }
 }
